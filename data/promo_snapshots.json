@@ -5,14 +5,14 @@
     "excerpt": "--- agent: instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown. endpoint: https://docs.bigmodel.cn/.well-known/search?q={query} method: GET documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/ --- > ## Documentation Index > Fetch "
   },
   "https://zcode.z.ai/changelog": {
-    "hash": "dbcfb7fb694b0ef94761d2532f03548e9460ffe1ee673c5308b3b50cafe8ecf3",
-    "updated": "2026-12-08",
-    "excerpt": "文档 更新日志 提交漏洞 社区 EN 登录 版本发布与更新 ZCode 各版本的更新说明与桌面端下载。 4.2.0 发布于 2026年12月8日 下载 Release v4.2.0 新功能 新增支持加油包购买 新增 Google 官方接口支持和 Gemini 4 模型参数配置 新增 MiniMax M4 模型和 TokenHub 聚合入口 用本应用打开的文件会加入当前会话，图片可直接预览 子代理名称填写有误会就地提示规则，保留名不可用 问题修复 优化 agent 在输出或思考过程中陷入重复问题 Windows 卸载与更新清理前先校验清单，不再误删用户文件 升级时的数据迁移更稳妥，被中断或损坏也能恢复 默认模式下，修改记忆文件前会先请求确认，避免未授权修改 工作流脚本只能执行已声明的命令，伪造请求会被拦截 工作流设置变更后，已打开的草稿也会同步生效 API 密钥无效时会明确提示配置问题，不再"
+    "hash": "b317cb56cf50bb124ba57bcaaa4369252802211f59b3c766442a695fbd7ab6bc",
+    "updated": "2026-12-15",
+    "excerpt": "文档 更新日志 提交漏洞 社区 EN 登录 版本发布与更新 ZCode 各版本的更新说明与桌面端下载。 4.2.1 发布于 2026年12月15日 下载 Release v4.2.1 新功能 会话操作支持撤销与重做，误归档、置顶可一键撤回 工作流因用量上限暂停时会显示提醒卡片 可关闭工作流的自动继续，设置在重启后仍保留 已有资源包时额度提示不再显示购买入口 问题修复 修复 Windows 安装后文件默认打开方式被错误更改的问题 修复团队套餐可能误用他人席位密钥的问题 修复重复回复被拦截时请求未及时中止的问题 修复会话进行中消息偶发停止刷新的问题 修复模型不可用时需发送消息才能看到报错的问题 修复电脑操作观察结果重复、中文乱码及多处过时提示的问题 电脑操作填写网页表单后会明确提示结果是否已生效 修复特定引号写法导致命令解析卡住无响应的问题 修复日志导出和文件读取时中文被截断乱码的问题 收紧命"
   },
   "https://www.siliconflow.cn/news": {
-    "hash": "c191d8d96aa83b73e04f5ea2fcb968329462818fa7a91caf47d2234a85ed1934",
-    "updated": "2026-12-10",
-    "excerpt": "硅基流动产品上新：TokenPlus 词元优选，一站式 Token 智能调度与管理平台。主流模型 4.2 折起，调用稳定，企业级管理更省心， 了解详情 www.tokenplus.cn 产品 模型 价格 文档 客户案例 生态合作 关于 登录 登录 产品 模型 价格 文档 客户案例 生态合作 关于 公司介绍 品牌理念 企业动态 开发者说 媒体报道 企业动态 硅基流动上线高速版 Kimi K2.7 Code “想得更少、写得更好”：能看会做，既能理解录屏中的操作流程，也能一口气完成跨文件的项目开发。 模型上新 2026-06-19 查看更多 硅基流动获选钛媒体“最佳 AI 算力与国产芯片”奖并荣登 2026VENTURE50 双榜 硅基流动凭借在国产芯片适配、异构算力调度、全栈自研推理与商业化规模落地方面的硬核实力，接连获得钛媒体 2026 EDGE AWARDS“最佳 AI 算力与国产芯片”"
+    "hash": "88014606cc9ec7917b0557f166256fc35201503344c0102ab61be6abd0381eab",
+    "updated": "2026-12-15",
+    "excerpt": "硅基流动产品上新：TokenPlus 词元优选，一站式 Token 智能调度与管理平台。主流模型 4.2 折起，调用稳定，企业级管理更省心， 了解详情 www.tokenplus.cn 产品 模型 价格 文档 客户案例 生态合作 关于 登录 登录 产品 模型 价格 文档 客户案例 生态合作 关于 公司介绍 品牌理念 企业动态 开发者说 媒体报道 企业动态 硅基流动上线高速版 Kimi K2.7 Code “想得更少、写得更好”：能看会做，既能理解录屏中的操作流程，也能一口气完成跨文件的项目开发。 模型上新 2026-06-19 查看更多 国新基金对话硅基流动：让国产算力在生产环境里真正跑起来 国新基金对话硅基流动创始人袁进辉，聚焦AI产业从技术验证期进入工业化兑现期、推理数据量首超训练的背景。硅基流动不造芯片、不训模型，专注推理基础设施，以自研推理引擎和异构算力适配连接芯片、模型与应用，推"
   },
   "https://www.trae.cn/pricing": {
     "hash": "7d61087da93eb7e58a2098e74b2e147d49283d240bf6756746658f9193097144",
