@@ -5,9 +5,9 @@
     "excerpt": "--- agent: instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown. endpoint: https://docs.bigmodel.cn/.well-known/search?q={query} method: GET documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/ --- > ## Documentation Index > Fetch "
   },
   "https://zcode.z.ai/changelog": {
-    "hash": "bfe6824feea90dd8b63162589f3ef66695a11b0556cf47a127c1e73d5aa7caf0",
-    "updated": "2026-12-29",
-    "excerpt": "文档 更新日志 提交漏洞 社区 EN 登录 版本发布与更新 ZCode 各版本的更新说明与桌面端下载。 4.2.3 发布于 2026年12月29日 下载 Release v4.2.3 新功能 在消息或目标任意位置输入 /workflow 即可启用工作流。 会话操作支持撤销与重做，远程和 WSL 会话同样适用。 待办任务显示完成进度，点击可固定清单预览。 多个文件预览自动排成卡片网格，布局自适应。 输入框光标移动更平滑，中文输入时保持可见。 额度不足提示条新增「不再提示」，各窗口同步生效。 新增静默轮提醒开关，默认开启，可在设置中关闭。 界面加载与状态切换新增平滑动画，长文字自动收起。 发给 AI 的图片更清晰了，截图和文档里的小字也更容易看清。 第三方工具返回的图片现在会直接展示给 AI，不再只给文件路径。 问题修复 修复注释草稿跨页丢失、多窗口撤销互相覆盖的问题。 表格批注跟随横向滚动，"
+    "hash": "89a42f79c767f2344f1b0c710267963b9e645855117509b82e0803f27e3f21ac",
+    "updated": "2026-12-30",
+    "excerpt": "文档 更新日志 提交漏洞 社区 EN 登录 版本发布与更新 ZCode 各版本的更新说明与桌面端下载。 4.2.4 发布于 2026年12月30日 下载 Release v4.2.4 问题修复 修复了远程控制的相关问题 4.2.3 发布于 2026年12月29日 Release v4.2.3 新功能 在消息或目标任意位置输入 /workflow 即可启用工作流。 会话操作支持撤销与重做，远程和 WSL 会话同样适用。 待办任务显示完成进度，点击可固定清单预览。 多个文件预览自动排成卡片网格，布局自适应。 输入框光标移动更平滑，中文输入时保持可见。 额度不足提示条新增「不再提示」，各窗口同步生效。 新增静默轮提醒开关，默认开启，可在设置中关闭。 界面加载与状态切换新增平滑动画，长文字自动收起。 发给 AI 的图片更清晰了，截图和文档里的小字也更容易看清。 第三方工具返回的图片现在会直接展示给"
   },
   "https://www.siliconflow.cn/news": {
     "hash": "65a5e18190e7a6833f2ac2ad35a10c98a341ecc26627919f762876c42fb04422",
