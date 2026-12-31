@@ -81,17 +81,28 @@
     .ev-list { list-style: none; display: flex; flex-direction: column; }
     .ev { padding: 12px 0; border-bottom: 1px solid var(--border); }
     .ev:last-child { border-bottom: 0; }
+    .ev-extra { display: none; }
+    .events.is-expanded .ev-extra { display: list-item; }
+    .events.is-filtering .ev-extra { display: list-item; }
+    .ev.is-hidden { display: none !important; }
+    .ev-filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 4px; }
+    .ev-select, .ev-search { font-size: .78rem; padding: 7px 10px; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; font-family: inherit; }
+    .ev-select { max-width: 220px; }
+    .ev-search { flex: 1 1 180px; min-width: 140px; max-width: 300px; }
+    .ev-select:focus, .ev-search:focus { outline: none; border-color: var(--accent); }
+    .ev-count { font-size: .72rem; color: var(--text-dim); margin-left: auto; }
+    .ev-toggle { margin-top: 12px; background: none; border: 1px solid var(--border); color: var(--accent); font-size: .78rem; padding: 7px 14px; border-radius: 6px; cursor: pointer; font-family: inherit; }
+    .ev-toggle:hover { border-color: var(--accent); }
     .ev-title { display: block; font-size: .9rem; font-weight: 550; color: var(--text); text-decoration: none; line-height: 1.45; }
     .ev-title:hover { color: var(--accent); text-decoration: underline; }
     .ev-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
-    .ev-plat { font-size: .7rem; font-weight: 650; color: var(--text); }
+    .ev-plat { font-size: .7rem; font-weight: 650; color: var(--text); cursor: pointer; }
+    .ev-plat:hover { color: var(--accent); text-decoration: underline; }
     .ev-tag { font-size: .68rem; color: var(--text-dim); border: 1px solid var(--border); padding: 1px 6px; white-space: nowrap; }
     .ev-tag-ok { color: oklch(45% 0.12 150); border-color: oklch(70% 0.1 150); }
     .ev-tag-warn { color: var(--warn); border-color: oklch(from var(--warn) 75% 0.08 h); }
     .ev-dl { font-size: .68rem; font-weight: 650; color: var(--text-mid); margin-left: auto; white-space: nowrap; }
     .ev-dl-urgent { color: var(--warn); }
-    .ev-more { margin-top: 12px; }
-    .ev-more summary { cursor: pointer; font-size: .78rem; color: var(--accent); padding: 8px 0; user-select: none; }
     html[data-theme="dark"] .ev-tag-ok { color: oklch(75% 0.12 150); border-color: oklch(45% 0.08 150); }
     /* Empty state */
     .empty { padding: 40px 24px; text-align: center; color: var(--text-dim); }
@@ -283,6 +294,63 @@ clearEl.addEventListener('click', function(){
   renderList('');
   searchEl.focus();
 });
+
+// Events filter: 优惠动态按平台 / 关键词筛选
+(function(){
+  var sec = document.getElementById('evSection');
+  if (!sec) return;
+  var list = document.getElementById('evList');
+  if (!list) return;
+  var plat = document.getElementById('evPlat');
+  var input = document.getElementById('evSearch');
+  var countEl = document.getElementById('evCount');
+  var toggle = document.getElementById('evToggle');
+  var items = Array.prototype.slice.call(list.children);
+  var expanded = false;
+  var PREVIEW = 30;
+
+  function apply() {
+    var pv = plat ? plat.value : '';
+    var q = input ? input.value.trim().toLowerCase() : '';
+    var filtering = !!(pv || q);
+    sec.classList.toggle('is-filtering', filtering);
+    var shown = 0;
+    for (var i = 0; i < items.length; i++) {
+      var li = items[i];
+      var ok = true;
+      if (pv && li.getAttribute('data-plat') !== pv) ok = false;
+      if (ok && q && (li.getAttribute('data-q') || '').indexOf(q) < 0) ok = false;
+      var visible = ok && (filtering || expanded || i < PREVIEW);
+      li.classList.toggle('is-hidden', !visible);
+      if (ok) shown++;
+    }
+    if (countEl) {
+      countEl.textContent = filtering
+        ? '匹配 ' + shown + ' / ' + items.length + ' 条'
+        : '显示 ' + (expanded ? items.length : Math.min(items.length, PREVIEW)) + ' / ' + items.length + ' 条';
+    }
+    if (toggle) toggle.hidden = filtering;
+  }
+
+  if (plat) plat.addEventListener('change', apply);
+  if (input) input.addEventListener('input', apply);
+  if (toggle) {
+    toggle.addEventListener('click', function(){
+      expanded = !expanded;
+      sec.classList.toggle('is-expanded', expanded);
+      toggle.textContent = expanded ? '收起' : '展开全部 ' + items.length + ' 条';
+      apply();
+    });
+  }
+  list.addEventListener('click', function(e){
+    var t = e.target.closest ? e.target.closest('.ev-plat') : null;
+    if (!t || !plat) return;
+    var p = t.getAttribute('data-plat') || '';
+    plat.value = (plat.value === p) ? '' : p;
+    apply();
+  });
+  apply();
+})();
 
 // Toast
 var toast = document.getElementById('toast');

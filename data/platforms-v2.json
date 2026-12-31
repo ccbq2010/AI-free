@@ -552,5 +552,5131 @@
     "status": "active",
     "note": "2026-11-10 人工核验收录（源自 PR #72 自动候选，已按官方文档重写）。官方依据：腾讯云文档《新人免费体验包》（tencentcloud.com/zh/document/product/1300/80423）原文「TokenHub 当前为每个主账号提供一次免费体验额度……所有语言模型均提供 100 万 Tokens 的免费体验额度，有效期 1 年」「本期活动时间截至 2026 年 12 月 31 日」。⚠️ 两个必须提醒的坑：① **每个模型要预冻结 10 美元**——「每领取一个模型的免费资源包或开启一个模型的后付费服务，将自动冻结您账户中 10 美金」，余额/授信不足会领取失败；解冻需在「在线推理」页删除该模型的所有 endpoint（默认 endpoint 要联系客服），删除后该模型服务即不可用，别乱删。② 额度按主账号维度、全模型共享，每个账号每个模型只能领一次，未用部分到期自动失效，建议只领近期真要用的模型。计费顺序：先扣免费额度，额度用尽且未开按量付费则服务直接停止（不会自动扣费）。地域差异：国际站文档明确覆盖上述模型清单，中国站（cloud.tencent.com）模型清单与「100 万/模型」口径基本一致，具体以控制台展示为准。",
     "verified_at": "2026-11-10"
+  },
+  {
+    "id": "50x",
+    "name": "50X",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "注册送 $100 API 额度",
+    "benefit_highlight": [],
+    "url": "https://ai.50x.energy/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：50X 注册送 $100 额度，DeepSeek V4.1 Flash 输入 $0.064/1M｜详情 https://jidan.si/free/318-50x-ai-100-usd-deepseek-v41-flash",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "aihubmix",
+    "name": "AIHubMix",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "未充值共试用 10 次；充值至少 $1 后每天 100 次、100 万 Tokens，每分钟 10 次",
+    "benefit_highlight": [],
+    "url": "https://aihubmix.com/models/free",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：AIHubMix Qwen3.8 Max / Flash API 限免：试用 10 次，充值 $1 解锁每日额度｜详情 https://jidan.si/free/99-aihubmix-qwen38-max-flash-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "apinex",
+    "name": "APInex",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 300 万 token 免费额度，9 个免费模型可用",
+    "benefit_highlight": [],
+    "url": "https://apinex.bond/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：APInex 每天 300 万 Token 免费额度：9 个免费模型 API，标称 1M 长上下文｜详情 https://jidan.si/free/85-apinex-daily-3m-tokens-free-models",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "注册即得 $100，完成控制台任务最多再得 $100，合计最高 $200；免费计划 6 个月内有效",
+    "benefit_highlight": [],
+    "url": "https://aws.amazon.com/free/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 5 条相关优惠）：AWS 新用户最高送 $200：注册领 $100，做任务再领 $100｜详情 https://jidan.si/free/3-aws-200-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "acestes",
+    "name": "Acestes",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "7 天免费试用，Pro 每月 50 美元 AI 额度",
+    "benefit_highlight": [],
+    "url": "https://tryacestes.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Acestes Cloud Pro 免费试用 7 天：云电脑加 GPT 6.3 Astra、Opus 5.6 额度｜详情 https://jidan.si/free/665-acestes-cloud-pro-7-day-free-trial-50-usd-ai-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "agentscope",
+    "name": "AgentScope",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费 2 核 4G 云主机；首次成功部署 QwenPaw 送 200 Credits",
+    "benefit_highlight": [],
+    "url": "https://platform.agentscope.io/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：AgentScope 免费云主机部署 QwenPaw：2 核 4G + 首次成功部署送 200 Credits｜详情 https://jidan.si/free/167-agentscope-platform-qwenpaw-free-host-200-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "akamai-cloud",
+    "name": "Akamai Cloud",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新用户 100 美元额度，激活后 60 天内有效",
+    "benefit_highlight": [],
+    "url": "https://www.akamai.com/lp/free-credit-100-5000",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Akamai Cloud（Linode）新用户送 100 美元云额度，60 天内可用｜详情 https://jidan.si/free/551-akamai-cloud-linode-new-user-100-usd-credit-60-days",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "alquim-ia",
+    "name": "Alquim-IA",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "上线期全部课程免费，终身版约 19.99 美元",
+    "benefit_highlight": [],
+    "url": "https://cursos.alquim-ia.cloud/en/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Alquim-IA 全部 AI 课程上线期免费，含 Claude 认证备考五条线｜详情 https://jidan.si/free/666-alquim-ia-all-ai-courses-free-launch-period",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "Max 5x $100/月、Max 20x $200/月；Team每席$20或$100，合计最高$500/月",
+    "benefit_highlight": [],
+    "url": "https://claude.ai/settings/billing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 6 条相关优惠）：Claude Max每月赠$100–$200 API额度，Team最高$500｜详情 https://jidan.si/free/62-claude-max-team-monthly-api-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "antinuous",
+    "name": "Antinuous",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "Pro 免费试用 1 周（原价 20 美元/月）",
+    "benefit_highlight": [],
+    "url": "https://antinuous.com/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Antinuous Pro 免费试用 1 周，全模型加沙盒计算｜详情 https://jidan.si/free/620-antinuous-pro-1-week-free-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "articul8",
+    "name": "Articul8",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "前 1 万名早期用户最高送 10 亿 Token，无需订阅",
+    "benefit_highlight": [],
+    "url": "https://articul8.ai/bivia",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Articul8 Bivia：前 1 万名用户最高送 10 亿 Token，无需订阅｜详情 https://jidan.si/free/184-articul8-bivia-1b-tokens-first-10000",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "asari-ai",
+    "name": "Asari AI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "20 美元免费推理额度，约 1400 万输出 Tokens",
+    "benefit_highlight": [],
+    "url": "https://platform.asari.ai",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Asari AI 新用户送 20 美元额度：500+ Tokens/秒调 DeepSeek V4.1 Flash｜详情 https://jidan.si/free/533-asari-ai-new-user-20-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "botkeep",
+    "name": "Botkeep",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费托管 3 个月，3 席位 / 1.5 GB 内存",
+    "benefit_highlight": [],
+    "url": "https://botkeep.cloud/christmas-free",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2027-01-01",
+    "deadline_iso": "2027-01-01",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Botkeep 圣诞免费托管 3 个月，3 个服务席位 1.5 GB 内存免绑卡｜详情 https://jidan.si/free/642-botkeep-christmas-free-hosting-3-months-christmas2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ccode",
+    "name": "CCode",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "每月 10 美元额度，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://app.ccode.si/signup",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CCode 终端编程助手免费版每月送 10 美元额度，可用 GLM 5.4 与 Kimi K3.1 Pro｜详情 https://jidan.si/free/446-ccode-free-plan-10-usd-monthly-credits-github",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "caffeine",
+    "name": "Caffeine",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "优惠码免费用一个月付费功能（Studio 档价值 20 美元）",
+    "benefit_highlight": [],
+    "url": "https://caffeine.ai/invite?caffeine_ref=7iyxfukv2zl5",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Caffeine AI 优惠码 BLACKFRIDAY：付费功能免费用一个月，一句话生成应用｜详情 https://jidan.si/free/375-caffeine-blackfriday-paid-features-free-month",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "callmissed",
+    "name": "CallMissed",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户注册送 1000 积分（约 10.4 美元），额度永不过期",
+    "benefit_highlight": [],
+    "url": "https://console.callmissed.com",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CallMissed 新用户送 1000 积分，免费调 DeepSeek 等模型｜详情 https://jidan.si/free/336-callmissed-new-user-1000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费 30000 CapCut AI 积分，奖金池 34000 美元",
+    "benefit_highlight": [],
+    "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-03-05",
+    "deadline_iso": "2027-03-05",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CapCut AI 免费参赛送 30000 积分，ADC 奖金池 34000 美元至 3 月 5 日｜详情 https://jidan.si/free/623-adc-capcut-ai-filmmaking-free-30000-credits-34000-usd-prizes",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "capy",
+    "name": "Capy",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "DeepSeek V4.1 Flash、GLM-5.3-Flash 免费不限量，不用订阅",
+    "benefit_highlight": [],
+    "url": "https://capy.ai/pricing",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Capy 免费不限量用 DeepSeek V4.1 Flash 与 GLM-5.3-Flash 写代码｜详情 https://jidan.si/free/354-capy-free-deepseek-v4-1-flash-glm-5-3-flash",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "一次性 $5 试用金，激活后 30 天内有效；试用期每模型每分钟 5 次、每天 100 万 Tokens",
+    "benefit_highlight": [],
+    "url": "https://cloud.cerebras.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Cerebras API 送 $5 试用金：绑卡领取，30 天有效｜详情 https://jidan.si/free/13-cerebras-free-tier",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "chroma-awards",
+    "name": "Chroma Awards",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "伙伴包总值超 100 万美元",
+    "benefit_highlight": [],
+    "url": "https://submit.chromaawards.com/pack",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Chroma Awards 参赛伙伴包：Floyo 五折最高 12,000 美元、Reactor 150 美元等工具额度｜详情 https://jidan.si/free/661-chroma-awards-partner-pack-free-trials-promotions",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "学生免费享 Pro 套餐（$240/年），与 Pro 同等用量",
+    "benefit_highlight": [],
+    "url": "https://clerk.com/github-student-developer-pack",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Clerk Pro 学生免费：GitHub 学生认证享 $240/年登录套餐｜详情 https://jidan.si/free/401-clerk-pro-student-free-github-pack",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "三款模型在 Cline 免费名单内按 0 元调用，受账号免费额度上限约束；额度用尽后可转 ClinePass（$9.99/月）或按量计费",
+    "benefit_highlight": [],
+    "url": "https://cline.bot/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 4 条相关优惠）：Cline 免费开放三款开源编程模型：Nemotron 3.5 Lightning、Laguna S 2.1 与 Beam 1.0｜详情 https://jidan.si/free/113-cline-open-weight-coding-models-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "clixad",
+    "name": "Clixad",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "每天 30 万 credits 免费额度，UTC 0 点重置",
+    "benefit_highlight": [],
+    "url": "https://clixad.io",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Clixad 终端编程智能体每天 30 万 credits 免费：Haiku 5.5、DeepSeek V4.1 Flash 与 Gemini｜详情 https://jidan.si/free/660-clixad-free-daily-coding-agent-haiku-deepseek-gemini",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cloady",
+    "name": "Cloady",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费：0.5C1G + 5GB SSD，每月 200G 流量",
+    "benefit_highlight": [],
+    "url": "https://cloady.com/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Cloady 免费容器：0.5C1G + 每月 200G 流量，日本区可选｜详情 https://jidan.si/free/196-cloady-free-container-05c-1g-200gb",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "Workers 免费版给验证地址发邮件免费，不计额度与每日限额",
+    "benefit_highlight": [],
+    "url": "https://dash.cloudflare.com/?to=/:account/email-service/sending",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Cloudflare Workers 免费版可发邮件：给验证地址发告警不计额度｜详情 https://jidan.si/free/420-cloudflare-workers-free-email-sending-verified-addresses",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cloudzyro",
+    "name": "Cloudzyro",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "免费版每站 512MB 内存、1 核、100GB 流量/月，5 个自定义域名免费",
+    "benefit_highlight": [],
+    "url": "https://cloudzyro.com/deploy/free",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Cloudzyro 免费版：AI 做的网站直接上线，100GB 流量/月可商用｜详情 https://jidan.si/free/312-cloudzyro-launch-free-hosting",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "coarena",
+    "name": "Coarena",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 1 美元免费额度，4 个免费模型",
+    "benefit_highlight": [],
+    "url": "https://coarena.ai/docs",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Coarena 免费 API 每天 1 美元额度：可用 GPT-6 Luna、DeepSeek V4.1 Flash，免绑卡｜详情 https://jidan.si/free/511-coarena-free-model-api-no-card",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "coderabbit",
+    "name": "CodeRabbit",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每月 50 Carrot 额度（50 美元），免绑卡",
+    "benefit_highlight": [],
+    "url": "https://www.coderabbit.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CodeRabbit 个人开发者每月免费 50 美元评审额度，免绑卡｜详情 https://jidan.si/free/676-coderabbit-individual-developer-50-usd-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "coderouter",
+    "name": "CodeRouter",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天免费 100 次请求，至 2027 年 1 月 5 日",
+    "benefit_highlight": [],
+    "url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2027-01-05",
+    "deadline_iso": "2027-01-05",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CodeRouter 免费调 Qwen3.8-27B 与 Qwen3.6-35B 编程模型 API，至 1 月 5 日｜详情 https://jidan.si/free/673-coderouter-qwen38-27b-qwen36-free-jan5",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cognition",
+    "name": "Cognition",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "起步 1337 美元，发视频再得 7500 美元，成长型工作室最高 6.5 万美元",
+    "benefit_highlight": [],
+    "url": "https://devin.ai/gaming-credits",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 5 条相关优惠）：Devin 独立游戏开发者计划：起步 1337 美元额度，发视频再得 7500 美元｜详情 https://jidan.si/free/497-devin-indie-devs-gaming-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "试用密钥（trial key）免费调用：Chat 端点 20 次/分钟、每月 1,000 次 API 调用；生产密钥对该模型同样免费至触发限流（500 次/分钟）",
+    "benefit_highlight": [],
+    "url": "https://docs.cohere.com/docs/north-mini-code-1.0",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Cohere North Mini Code（30B 开源代码模型）免费 API：试用密钥免绑卡，每月 1,000 次调用｜详情 https://jidan.si/free/128-cohere-north-mini-code-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "conductor",
+    "name": "Conductor",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "本地工作区免费使用 Muse Ember 模型",
+    "benefit_highlight": [],
+    "url": "https://apps.apple.com/us/app/conductor-build/id6791228564",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Conductor 本地工作区免费使用 Meta Muse Ember，无需 Meta 订阅｜详情 https://jidan.si/free/503-conductor-muse-ember-free-local-workspace",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cottage",
+    "name": "Cottage",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新账号验证邮箱得 5 美元试用金，90 天内有效",
+    "benefit_highlight": [],
+    "url": "https://cottage.host",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Cottage 新账号送 5 美元试用金：免绑卡托管开源应用，低至每月 1.50 美元｜详情 https://jidan.si/free/436-cottage-new-account-5-usd-trial-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "dahl-inference",
+    "name": "Dahl Inference",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户注册送 1 亿 Tokens 免费额度，可调用 MiniMax M2.7 等开源模型",
+    "benefit_highlight": [],
+    "url": "https://inference.dahl.global",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Dahl Inference 新用户送 1 亿 Tokens：MiniMax M2.7 等开源模型免费调｜详情 https://jidan.si/free/258-dahl-inference-newuser-100m-free-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "最高 400 美元额度",
+    "benefit_highlight": [],
+    "url": "https://www.databricks.com/try-databricks",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Databricks 试用最高送 400 美元额度免绑卡，个人免费版永久免费｜详情 https://jidan.si/free/662-databricks-trial-400-usd-credits-free-edition",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "day-ai",
+    "name": "Day AI",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "优惠码首月免费 Professional 智能体（价值 75 美元），第二个月起 75 美元/月",
+    "benefit_highlight": [],
+    "url": "https://day.ai/login",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Day AI 优惠码送 Professional 销售智能体首月免费，价值 75 美元｜详情 https://jidan.si/free/229-day-ai-professional-agent-first-month-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "daytona",
+    "name": "Daytona",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户送 200 美元 CPU 沙箱算力额度",
+    "benefit_highlight": [],
+    "url": "https://www.daytona.io/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Daytona AI 沙箱新用户送 200 美元算力额度｜详情 https://jidan.si/free/212-daytona-ai-sandbox-200-usd-free-compute",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "deepai",
+    "name": "DeepAI",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "每天 250 Theos 免费额度，12 个模型不限量",
+    "benefit_highlight": [],
+    "url": "https://deepai.org/chat/ai-code",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：DeepAI Code 免费编程客户端：28 个模型，12 个不限量免费调｜详情 https://jidan.si/free/407-deepai-code-free-coding-agent",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "模型调用时触发的服务端搜索、网页抓取不再按次收费（原 ¥5/1,000 次成功请求），只按模型 Token 计费",
+    "benefit_highlight": [],
+    "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：深度求索 DeepSeek 模型调用时服务端搜索抓取免按次收费，只算 Token 费用｜详情 https://jidan.si/free/366-deepseek-server-search-fetch-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "deepgram",
+    "name": "Deepgram",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "200 美元免费额度，约 43000 分钟 Nova-3 转录",
+    "benefit_highlight": [],
+    "url": "https://deepgram.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Deepgram 新用户送 200 美元额度：语音转文字、文字转语音、语音 Agent 都能做｜详情 https://jidan.si/free/529-deepgram-new-user-200-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "devsky",
+    "name": "Devsky",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "1 台 4 vCPU / 8 GB / 30 GB 虚拟机",
+    "benefit_highlight": [],
+    "url": "https://devsky.cloud/signup",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Devsky 免费 VPS 4 核 8 GB：每账号一台巴黎机免绑卡空闲 30 分钟回收｜详情 https://jidan.si/free/648-devsky-free-vps-4vcpu-8gb-paris-no-card",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "一次性 $250 云沙盒计算额度，兑换后 6 个月有效",
+    "benefit_highlight": [],
+    "url": "https://www.docker.com/c/sbx-promo/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-01-31",
+    "deadline_iso": "2027-01-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Docker 云沙盒新用户送 $250 额度：兑换后 6 个月有效｜详情 https://jidan.si/free/31-docker-cloud-sandbox-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "exaone",
+    "name": "EXAONE",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "K-EXAONE 2.5 免费 API，编程媲美 DeepSeek V4.1 Flash",
+    "benefit_highlight": [],
+    "url": "https://docs.exaone.ai/en/docs/overview",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：韩国LG K-EXAONE 2.5 免费 API：编程媲美 DeepSeek V4.1 Flash｜详情 https://jidan.si/free/235-k-exaone-2-5-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "edgeone",
+    "name": "EdgeOne",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每账号每月 50 万 Tokens，9 款内置模型免 Key 调用",
+    "benefit_highlight": [],
+    "url": "https://pages.edgeone.ai/zh",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：腾讯 EdgeOne Makers 每月 50 万免费 Tokens｜详情 https://jidan.si/free/209-edgeone-makers-500k-tokens-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "免费版每月 10,000 credits，首月订阅 1 美元起",
+    "benefit_highlight": [],
+    "url": "https://try.elevenlabs.io/aplrst6qrcu3",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：ElevenLabs 语音合成免费版每月 1 万 credits，首月订阅 1 美元起｜详情 https://jidan.si/free/470-elevenlabs-free-10k-credits-first-month-1-usd",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "entire",
+    "name": "Entire",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "每个账单账号一次性 100 美元 Agent 试用额度，90 天内有效或用完即止",
+    "benefit_highlight": [],
+    "url": "https://entire.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Entire 新账号一次性送 100 美元 Agent 额度：Claude Opus 5.5 代码评审 90 天免绑卡试用｜详情 https://jidan.si/free/168-entire-newuser-100-usd-agent-trial-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "entrim",
+    "name": "Entrim",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户绑卡送 10 美元 API 额度",
+    "benefit_highlight": [],
+    "url": "https://entrim.ai/llm-inference/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Entrim 新用户绑卡送 10 美元 API 额度，可调 DeepSeek V4.1 Flash 1214 与 GLM-5.3｜详情 https://jidan.si/free/575-entrim-new-user-10-usd-api-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "epochal",
+    "name": "Epochal",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "学生 100 美元 API 额度，研究人员最高 1000 美元",
+    "benefit_highlight": [],
+    "url": "https://epochal.com/education",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Epochal 学生送 100 美元 API 额度，研究人员最高 1000 美元｜详情 https://jidan.si/free/651-epochal-student-100-usd-api-credits-researcher-1000",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "exa",
+    "name": "Exa",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "EXA50API 送 $50；双码另可叠加 $40",
+    "benefit_highlight": [],
+    "url": "https://dashboard.exa.ai/billing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Exa 搜索 API 优惠码 EXA50API：兑换送 $50，约 30 天有效｜详情 https://jidan.si/free/138-exa-search-api-40usd-credits-promo-codes",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每月 1,000 credits",
+    "benefit_highlight": [],
+    "url": "https://www.firecrawl.dev/signin?view=signup",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Firecrawl 网页抓取 API 免费版：每月 1,000 credits 免绑卡｜详情 https://jidan.si/free/415-firecrawl-api-free-1000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "fireworks-ai",
+    "name": "Fireworks AI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新账号 $1 免费额度；未添加付款方式时整个账户每分钟 10 次请求",
+    "benefit_highlight": [],
+    "url": "https://app.fireworks.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：Fireworks AI 新用户送 $1：免绑卡调用开源模型 API｜详情 https://jidan.si/free/14-fireworks-1-dollar-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "fish-audio",
+    "name": "Fish Audio",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "S3 Pro 免费使用一个月",
+    "benefit_highlight": [],
+    "url": "https://fish.audio/?aff=2OVEYMN7DO4BG",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Fish Audio S3 Pro TTS 语音合成 API 限免一个月｜详情 https://jidan.si/free/466-fish-audio-s3-pro-tts-free-one-month",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "fly-io",
+    "name": "Fly.io",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "新账号免费套餐：不绑卡得 1 美元一次性额度（7 天有效）；绑卡后每月 5 美元托管额度，按月重置",
+    "benefit_highlight": [],
+    "url": "https://fly.io/app/sign-up",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Fly.io 新推免费套餐：每月 5 美元额度可跑 3 台小应用｜详情 https://jidan.si/free/404-flyio-free-plan-5-usd-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "fortytwo",
+    "name": "Fortytwo",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 300 万输入、100 万输出 Tokens",
+    "benefit_highlight": [],
+    "url": "https://engine.fortytwo.network/?model=deepseek&tier=free",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Fortytwo 免费 API 可用 DeepSeek V4.1 Flash：每天 300 万输入、100 万输出 Tokens｜详情 https://jidan.si/free/498-fortytwo-deepseek-v41-flash-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "freebuff",
+    "name": "Freebuff",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "完整模式下 DeepSeek V4.1 Flash、GLM 5.3 Flash 等多款模型不限量；受限模式每天 5 小时额度（VPN 4 小时）",
+    "benefit_highlight": [],
+    "url": "https://freebuff.com",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Freebuff 免费编程 Agent 上新：DeepSeek V4.1 Flash 10/17 版免费用，完整模式不限量｜详情 https://jidan.si/free/136-freebuff-deepseek-v41-flash-free-coding-agent",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "freepi",
+    "name": "Freepi",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "Particle-1 限时无限量（CLI/桌面端）；每天 4000 credits",
+    "benefit_highlight": [],
+    "url": "https://freepi.ai/sign-in",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Freepi 免费编程 Agent：Particle-1 限时无限量，每天 4000 credits 免绑卡｜详情 https://jidan.si/free/609-freepi-unlimited-deepseek-v4-1-flash-free-limited",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "freestyle",
+    "name": "Freestyle",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "每月200 vCPU小时、400 GiB内存小时、60000 GiB存储小时、50 GB流量",
+    "benefit_highlight": [],
+    "url": "https://www.freestyle.sh/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Freestyle 每月免费200小时vCPU：AI Agent云虚拟机沙盒｜详情 https://jidan.si/free/59-freestyle-vm-200-vcpu-hours",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "gladia",
+    "name": "Gladia",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新号送 50 欧元转写额度",
+    "benefit_highlight": [],
+    "url": "https://www.gladia.io/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Gladia 新号送 50 欧元转文字额度：不绑卡，批量约转 312 小时｜详情 https://jidan.si/free/461-gladia-new-account-50-eur-transcription-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "google-antigravity",
+    "name": "Google Antigravity",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "$0/月；无限 Tab 补全、无限 Command 请求，Agent 使用受基础每周限额约束",
+    "benefit_highlight": [],
+    "url": "https://antigravity.google",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 9 条相关优惠）：谷歌 Google Antigravity 免费计划 $0/月：不限 Tab 补全，Agent 按周限额｜详情 https://jidan.si/free/35-antigravity-free-ide",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "h-company",
+    "name": "H Company",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "限时免费至 2026-12-31",
+    "benefit_highlight": [],
+    "url": "https://platform.hcompany.ai",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：H Company Hover 限时免费至 12 月 31 日：语音操控 Mac 的 Holo4 27B 桌面助手｜详情 https://jidan.si/free/629-h-company-hover-free-until-dec-31",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hpc-ai",
+    "name": "HPC-AI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "模型 API 上线赠送 $2 试用额度，约合 430 万输入 + 107 万输出 Tokens",
+    "benefit_highlight": [],
+    "url": "https://www.hpc-ai.com/model-apis",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：HPC-AI 模型 API 上线送 $2 额度：免费调 Kimi K2.5、MiniMax M2.5｜详情 https://jidan.si/free/297-hpc-ai-model-apis-2-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hark",
+    "name": "Hark",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "全部功能免费开放；具体免费用量上限未公开",
+    "benefit_highlight": [],
+    "url": "https://hark.com/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Hark Pro个人AI助理免费使用：云浏览器与日程邮件管理｜详情 https://jidan.si/free/64-hark-pro-personal-agent-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "heybob",
+    "name": "HeyBob",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新工作区免费试用 50,000 Credits，约 100 美元，14 天",
+    "benefit_highlight": [],
+    "url": "https://www.heybob.ai/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：HeyBob AI 员工新工作区试用 50,000 Credits 约 100 美元，绑卡验证解锁｜详情 https://jidan.si/free/677-heybob-new-workspace-50000-credits-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "higgsfield",
+    "name": "Higgsfield",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "免费 60 秒；黑五另有付费秒数包",
+    "benefit_highlight": [],
+    "url": "https://higgsfield.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Higgsfield：Seedance 2.5 免费 60 秒，黑五另有秒数包｜详情 https://jidan.si/free/392-higgsfield-seedance-2-5-free-seconds-60",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hive",
+    "name": "Hive",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "最高 20 美元额度（先领 5 美元，做 15 个任务再得 15 美元）",
+    "benefit_highlight": [],
+    "url": "https://hive.codes",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Hive 云端编程 Agent 最高送 20 美元额度：Gemini 3.8 Flash 与 Claude 模型免费跑｜详情 https://jidan.si/free/674-hive-starter-credits-20-usd-gemini-claude",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hoonify",
+    "name": "Hoonify",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "10 美元额度",
+    "benefit_highlight": [],
+    "url": "https://app.hoonify.ai",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Hoonify 注册送 10 美元额度，免绑卡调用 GLM-5.3｜详情 https://jidan.si/free/547-hoonify-signup-10-usd-glm-53",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "howtofix",
+    "name": "HowToFix",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "注册送 50 美元额度，不需要绑卡",
+    "benefit_highlight": [],
+    "url": "https://howtofix.id/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：HowToFix 注册送 50 美元额度：免绑卡调用 grok-4.7 与 DeepSeek V4.1 Flash｜详情 https://jidan.si/free/450-howtofix-register-50-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "2 vCPU / 16 GB，同时最多 8 个",
+    "benefit_highlight": [],
+    "url": "https://huggingface.co/spaces/launch",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Hugging Face Spaces：免费 2 核 16 GB，用来挂公开服务｜详情 https://jidan.si/free/175-huggingface-spaces-free-cpu-zerogpu",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hypit",
+    "name": "Hypit",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "免费版每天 1 条 Bach 1.0 Pro 视频",
+    "benefit_highlight": [],
+    "url": "https://hypit.ai/lab/agentsky/?new=1",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Hypit 免费版每天免费生成 1 条 Bach 1.0 Pro 视频｜详情 https://jidan.si/free/554-hypit-bach-10-pro-daily-free-video",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ibm",
+    "name": "IBM",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "200 美元云积分，注册后自动到账，30 天内可用",
+    "benefit_highlight": [],
+    "url": "https://cloud.ibm.com/registration",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：IBM Cloud 新用户 200 美元云积分，可跑 watsonx AI｜详情 https://jidan.si/free/206-ibm-cloud-newuser-200-usd-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "inception",
+    "name": "Inception",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号一次性赠送 1 亿 Tokens，输入与输出共用；无需付款信息",
+    "benefit_highlight": [],
+    "url": "https://platform.inceptionlabs.ai",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Inception 注册送 1 亿 Tokens：免绑卡调用 Mercury 3 API｜详情 https://jidan.si/free/108-inception-mercury-3-100m-free-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "inferx",
+    "name": "InferX",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Basic 端点输入/输出/缓存输入全 $0，上下文 262,144 Tokens",
+    "benefit_highlight": [],
+    "url": "https://inferx.net/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：InferX DeepSeek-V4.1 Flash-1017 Basic 端点免费，输入输出缓存全 0 元｜详情 https://jidan.si/free/191-inferx-deepseek-v4-1-flash-1017-basic-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "inferaft",
+    "name": "Inferaft",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天免费 1000 万 Token（5 小时内最多 400 万），至 1 月 8 日",
+    "benefit_highlight": [],
+    "url": "https://inferaft.com/models/deepseek-v4.1-flash",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2027-01-08",
+    "deadline_iso": "2027-01-08",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Inferaft 每天免费 1000 万 Token 调 DeepSeek V4.1 Flash API，至 1 月 8 日｜详情 https://jidan.si/free/672-inferaft-deepseek-v41-flash-free-10m-daily-jan8",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "infinall",
+    "name": "Infinall",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "年末活动期间免费版生成不限量、0 积分",
+    "benefit_highlight": [],
+    "url": "https://infinall.ai/pricing",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Infinall 年末活动免费版不限量：GPT Image 2 与 Kling 等视频模型 0 积分生成｜详情 https://jidan.si/free/552-infinall-year-end-free-unlimited-zero-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "instabox",
+    "name": "InstaBox",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费 1 台 4 核 8GB 云端 Linux 机器，20GB 盘，5 个快照，每月 100GB 流量",
+    "benefit_highlight": [],
+    "url": "https://instabox.sh/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：InstaBox 免费版：4 核 8GB 云端 Linux 机器，给 AI Agent 的专属电脑｜详情 https://jidan.si/free/309-instabox-free-cloud-linux-machine-agent",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "isaacus",
+    "name": "Isaacus",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户送 100 美元 API 额度，两个月内用完",
+    "benefit_highlight": [],
+    "url": "https://platform.isaacus.com/accounts/signup/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Isaacus 法律 AI 新用户送 100 美元 API 额度：Kanon 2 模型免费试用两个月｜详情 https://jidan.si/free/348-isaacus-100-free-credits-new-users",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "Pro 套餐 7 天免费试用（月付 $69/席位）",
+    "benefit_highlight": [],
+    "url": "https://www.jasper.ai/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Jasper Pro 免费试用 7 天：AI 写作套餐全功能免费用｜详情 https://jidan.si/free/400-jasper-pro-7-day-free-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "jetbrains",
+    "name": "JetBrains",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "免费编程智能体 Junie Lite：GPT-6 Luna 驱动，几乎不限量",
+    "benefit_highlight": [],
+    "url": "https://www.jetbrains.com/junie/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：JetBrains Junie Lite 免费编程智能体，GPT-6 Luna 驱动几乎不限量｜详情 https://jidan.si/free/281-jetbrains-junie-lite-free-coding-agent",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "jina-ai",
+    "name": "Jina AI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新 API Key 送 1000 万 Tokens，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://jina.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Jina AI 新 API Key 送 1000 万免费 Tokens，Reader 搜索向量重排共用｜详情 https://jidan.si/free/601-jina-ai-new-api-key-10m-free-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "julius-ai",
+    "name": "Julius AI",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费版每天 25 Credits，新账号送 75 Credits",
+    "benefit_highlight": [],
+    "url": "https://julius.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Julius AI 免费版每天送 25 Credits，新账号再送 75 Credits 做数据分析｜详情 https://jidan.si/free/602-julius-ai-free-daily-25-credits-welcome-75",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "krafton",
+    "name": "KRAFTON",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Raon-1 mini Preview API 限时免费（发布庆祝，暂不收费）",
+    "benefit_highlight": [],
+    "url": "https://raon-mini.krafton.ai/en",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：KRAFTON Raon-1 mini 免费 API：新模型发布限时免费｜详情 https://jidan.si/free/217-krafton-raon-1-mini-preview-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "kado",
+    "name": "Kado",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每用户每天最多 1000 次请求、200 万 tokens",
+    "benefit_highlight": [],
+    "url": "https://kado.so/sign-up",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Kado 免费调用 DeepSeek-V4.1-Flash API：每天 200 万 tokens｜详情 https://jidan.si/free/471-kado-deepseek-v41-flash-free-api-2m-tokens-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "kaggle",
+    "name": "Kaggle",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "每周 30 小时免费 GPU（双 T4），另有每周 20 小时免费 TPU",
+    "benefit_highlight": [],
+    "url": "https://www.kaggle.com/code",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Kaggle 免费 GPU：每周 30 小时双 T4，不用绑卡｜详情 https://jidan.si/free/234-kaggle-free-gpu-30-hours-weekly-t4x2",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "kilo-code",
+    "name": "Kilo Code",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "免费模型调用费用为 0；匿名每 IP 每小时限 200 次请求",
+    "benefit_highlight": [],
+    "url": "https://kilo.ai",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Kilo Code 免费模型 API 免登录：匿名每 IP 每小时 200 次，支持编程工具｜详情 https://jidan.si/free/34-kilo-code-free-models",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户送 15 元代金券，实名认证后发放，3 个月内有效",
+    "benefit_highlight": [],
+    "url": "https://platform.kimi.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Kimi 开放平台新用户送 15 元代金券，3 个月内抵 API 调用｜详情 https://jidan.si/free/321-kimi-open-platform-new-user-15-yuan-voucher",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "krisp",
+    "name": "Krisp",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号送 30 美元额度，有效期 12 个月",
+    "benefit_highlight": [],
+    "url": "https://developers.krisp.ai",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Krisp 语音隔离 API 新账号送 30 美元额度，够处理约 166 小时音频｜详情 https://jidan.si/free/658-krisp-voice-isolation-api-new-account-30-usd-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "landingai",
+    "name": "LandingAI",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "新账号送 1000 Credits（约 10 美元），90 天内有效",
+    "benefit_highlight": [],
+    "url": "https://ade.landing.ai/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：LandingAI 文档解析 API 新账号送 1000 Credits，可用 DPT-3 Pro｜详情 https://jidan.si/free/488-landingai-ade-1000-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新升级 Plus 含 1 个免费席位至 12 月 31 日（原价 39 美元/席位/月）；Engine 每月免费 1,000 LSU 至 12 月 31 日",
+    "benefit_highlight": [],
+    "url": "https://www.langchain.com/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：LangSmith Plus 新用户免费用到年底，Engine 每月免费 1,000 LSU｜详情 https://jidan.si/free/558-langsmith-plus-free-seat-engine-1000-lsu-year-end",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "liberclaw",
+    "name": "LiberClaw",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费版：1 个智能体，每天约 30 条消息，500MB 存储",
+    "benefit_highlight": [],
+    "url": "https://app.liberclaw.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：LiberClaw 免费部署 AI 智能体：24 小时在线，免绑卡，不用 API Key｜详情 https://jidan.si/free/380-liberclaw-free-ai-agent-24-7",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "lightvela",
+    "name": "LightVela",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "中国站新用户首单免费 1 个月启航 AI 套餐，每月含 4500 AI 积分（5 Bot、2 核 8 GB、50 GB 存储）",
+    "benefit_highlight": [],
+    "url": "https://lightvela.com/?ref=UPNYAUG42H",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：LightVela 中国站新用户首单免费 1 个月：启航 AI 套餐含 4500 积分｜详情 https://jidan.si/free/165-lightvela-cn-launch-ai-first-month-free-4500-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "liveswap",
+    "name": "LiveSwap",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "新用户注册送 30 积分，X-Max 2.1 约 60 秒实时换脸",
+    "benefit_highlight": [],
+    "url": "https://liveswap.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：LiveSwap 新用户免费领 30 积分，浏览器实时换脸约 60 秒｜详情 https://jidan.si/free/228-liveswap-signup-30-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "logicc",
+    "name": "Logicc",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "免费试用 7 天完整 Max 计划，到期自动结束不扣费",
+    "benefit_highlight": [],
+    "url": "https://app.logicc.com/register",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Logicc 免费试用 7 天：免绑卡体验 GPT-6.1 与 Claude 5.5 等顶尖模型｜详情 https://jidan.si/free/82-logicc-7-day-free-trial-top-models",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "loomy",
+    "name": "Loomy",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册领 5000 积分，邀请码再得永久 5000，每天登录再领 5000",
+    "benefit_highlight": [],
+    "url": "https://loomy.xunfei.cn/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：讯飞 Loomy 注册领 5000 积分，每天登录再领 5000 可用DeepSeek V4.1 Flash｜详情 https://jidan.si/free/248-loomy-register-5000-points-invite-daily-5000",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "首次添加手机应用的那条消息最高免 20 Credits，每账号一次",
+    "benefit_highlight": [],
+    "url": "https://lovable.dev/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Lovable 首次给项目加手机应用最高免 20 Credits，免费版可用至 12 月 31 日｜详情 https://jidan.si/free/634-lovable-mobile-app-first-message-20-free-credits-dec2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "mara",
+    "name": "MARA",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新账号送 $5 免费 API 额度，30 天内有效",
+    "benefit_highlight": [],
+    "url": "https://cloud.mara.com/plans",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：MARA 推理云新账号送 $5 额度，免绑卡调 MiniMax-M2.7｜详情 https://jidan.si/free/313-mara-inference-new-account-5-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "moss",
+    "name": "MOSS",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "注册送 30 积分，MOVA-1.1 限时免费",
+    "benefit_highlight": [],
+    "url": "https://platform.moss.cn/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：MOSS-MOVA-1.1 音视频生成限时免费，注册送 30 积分｜详情 https://jidan.si/free/618-moss-mova-1-1-video-generation-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "抢先体验期凭邀请码免费使用（官方未公布截止时间和之后的价格）",
+    "benefit_highlight": [],
+    "url": "https://cue.im",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Manus Cue 免费个人 Agent：凭邀请码体验邮箱、电话与云电脑｜详情 https://jidan.si/free/23-manus-cue-meetcue-plus",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "maritaca",
+    "name": "Maritaca",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "S5-free 限时免费，Token 零收费；每分钟 60 次请求，输入输出各 256K TPM",
+    "benefit_highlight": [],
+    "url": "https://plataforma.maritaca.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：巴西 Maritaca S5-free API 限时免费，百万上下文推理模型零 Token 收费｜详情 https://jidan.si/free/208-maritaca-s5-free-api-limited",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "maxlayer",
+    "name": "Maxlayer",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "新用户免费 100 美元平台额度，30 天内用完",
+    "benefit_highlight": [],
+    "url": "https://maxlayer.cloud/campaign/try-max",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Maxlayer 新用户免费 100 美元额度：应用与数据库托管，不用绑卡｜详情 https://jidan.si/free/595-maxlayer-free-100-credits-new-users",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "megaseek",
+    "name": "MegaSeek",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 1 亿 Token 免费，00:00 UTC 重置，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://megaseek.dev/login",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：MegaSeek 免费 API 每天 1 亿 Token：DeepSeek V4.1 Flash 免绑卡调用｜详情 https://jidan.si/free/596-megaseek-free-100m-tokens-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "meshy",
+    "name": "Meshy",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费领 1000 积分，相当于 Pro 套餐一个月的额度",
+    "benefit_highlight": [],
+    "url": "https://www.meshy.ai/z-axis-awards",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-01-24",
+    "deadline_iso": "2027-01-24",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Meshy Z-Axis 大赛免费领 1000 积分，相当于 Pro 一个月生成量｜详情 https://jidan.si/free/355-meshy-z-axis-awards-1000-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "minimax",
+    "name": "MiniMax",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每天签到领 400 积分，第 4、7 天 1000",
+    "benefit_highlight": [],
+    "url": "https://code.minimax.io/docs/code/account/usage",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：MiniMax Code 每天签到领 400 积分：第 4、7 天 1000，周满 4000｜详情 https://jidan.si/free/242-minimax-code-daily-checkin-points",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "mistral-ai",
+    "name": "Mistral AI",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "Free mode 每月含免费用量，按模型限制每秒请求数和每分钟 Tokens（具体数值以控制台 Limits 页为准，官方未公开）",
+    "benefit_highlight": [],
+    "url": "https://console.mistral.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 4 条相关优惠）：Mistral AI 免费模型 API：每月含用量，注册即可创建 Key｜详情 https://jidan.si/free/12-mistral-experiment-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "modal",
+    "name": "Modal",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "Starter 套餐每月含 30 美元免费算力额度（含 CPU/GPU/内存，按秒计费），另含每月 1 TiB 免费网络流量",
+    "benefit_highlight": [],
+    "url": "https://modal.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Modal Serverless 云算力 Starter 套餐：每月 30 美元免费算力额度，可跑 GPU 推理与训练｜详情 https://jidan.si/free/131-modal-starter-30-free-credits-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "musicbuddy",
+    "name": "MusicBuddy",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "注册送 10000 积分，每日登录送 1000 积分",
+    "benefit_highlight": [],
+    "url": "https://www.musicbuddy.cn/?inviteCode=K2SMQ0",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：腾讯音乐 MusicBuddy 注册免费领 10000 积分，每日登录再送 1000 积分｜详情 https://jidan.si/free/510-musicbuddy-register-10000-points-daily-login",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nameocean",
+    "name": "NameOcean",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "1 核 1 GB 服务器免费 12 个月（每账号一次，须绑卡）",
+    "benefit_highlight": [],
+    "url": "https://www.nameocean.net/hosting/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：NameOcean 免费服务器 12 个月：1 核 1 GB 带 root 与每日备份，须绑卡｜详情 https://jidan.si/free/675-nameocean-free-server-12-months-1gb",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nebius",
+    "name": "Nebius",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "AI Cloud 25 美元 + Token Factory 25 美元 + Tavily 25 美元 + Toloka 50 美元额度",
+    "benefit_highlight": [],
+    "url": "https://dev.nebius.com/builders",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Nebius Builder 免费加入送额度：AI Cloud、Token Factory、Tavily 各 25 美元，Toloka 50 美元｜详情 https://jidan.si/free/562-nebius-builder-program-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "100 个项目 × 每项目每月 100 CU 小时算力 + 1GB 存储（全账号 20GB 上限）",
+    "benefit_highlight": [],
+    "url": "https://neon.com/faqs/free-plan-limits-and-quotas",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Neon 免费版 Serverless Postgres：100 个项目，每项目每月 100 CU 小时算力 + 1GB 存储｜详情 https://jidan.si/free/84-neon-free-plan-serverless-postgres",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "免费版每月 300 Credits，全花在 AI 调用约合 1.67 美元模型用量；不限量 Deploy Previews",
+    "benefit_highlight": [],
+    "url": "https://app.netlify.com/signup",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Netlify 免费版每月 300 Credits：托管、数据库与 AI Gateway 一起用｜详情 https://jidan.si/free/594-netlify-free-300-credits-ai-gateway",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nodaroo",
+    "name": "Nodaroo",
+    "provider": "新用户免费活动",
+    "benefit": "免费云服务器：6GB 内存、50GB NVMe 硬盘",
+    "benefit_highlight": [],
+    "url": "https://free.nodaroo.com/invite/TYKRaL0Y3oZCHkz7MZEd-Q",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Nodaroo 免费云服务器：6GB 内存 50GB NVMe，德国与中国节点｜详情 https://jidan.si/free/387-nodaroo-free-vps-6gb-50gb-nvme",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "northflank",
+    "name": "Northflank",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每月 20 美元资源",
+    "benefit_highlight": [],
+    "url": "https://northflank.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Northflank 免费版每月 20 美元资源，可部署自己的 Agent 框架（Harnesses） 须绑卡｜详情 https://jidan.si/free/646-northflank-sandbox-free-20-usd-monthly-deploy-harness",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "学生和教师免费使用 Plus 计划（限 1 名成员）",
+    "benefit_highlight": [],
+    "url": "https://www.notion.com/signup",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Notion 学生和教师免费开 Plus 版：5GB 文件上传与 30 天版本历史｜详情 https://jidan.si/free/332-notion-education-plus-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nous-research",
+    "name": "Nous Research",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "Solar Mini 4.5 免费版输入输出免费",
+    "benefit_highlight": [],
+    "url": "https://portal.nousresearch.com/models",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Nous Portal 免费可用 Solar Mini 4.5：选 :free 版模型，Hermes Agent 里也能用｜详情 https://jidan.si/free/499-nous-portal-solar-mini-4-5-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "novita",
+    "name": "Novita",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号完成设置问卷领 100 美元促销额度；免费档默认 5 个并发沙箱（每个 2 vCPU / 4 GiB，单次最长 1 小时）",
+    "benefit_highlight": [],
+    "url": "https://novita.ai/console",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Novita Sandbox 新账号领 100 美元体验金：5 个并发免费沙箱免绑卡｜详情 https://jidan.si/free/283-novita-sandbox-new-user-100-usd-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nscale",
+    "name": "Nscale",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户可领 $5 免费额度，按量抵扣无服务器推理调用费用；额度用完后需加卡购额续用",
+    "benefit_highlight": [],
+    "url": "https://console.nscale.com",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Nscale 新用户送 $5 额度：可按量调用 GLM-5.3 等推理模型｜详情 https://jidan.si/free/146-nscale-newuser-5-usd-free-inference-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "numes",
+    "name": "Numes",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "7 款模型 $0 免费调用",
+    "benefit_highlight": [],
+    "url": "https://numes.ai/models",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Numes 7 款模型免费调用：DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3 均 $0｜详情 https://jidan.si/free/347-numes-free-models",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "nutrient",
+    "name": "Nutrient",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费档每月 5 美元模型调用额度，按 Token 实际用量扣除",
+    "benefit_highlight": [],
+    "url": "https://www.nutrient.io/api/ai-gateway-api/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Nutrient AI Gateway 免费档每月 5 美元额度，OpenAI 兼容接口调用文档生成与判断模型｜详情 https://jidan.si/free/164-nutrient-ai-gateway-free-5-usd-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "首月 5 个席位全免，省 125 美元",
+    "benefit_highlight": [],
+    "url": "https://chatgpt.com/?promo_campaign=team-1-month-free#pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 18 条相关优惠）：ChatGPT Business 首月免费：5 个席位 125 美元全免｜详情 https://jidan.si/free/414-chatgpt-business-first-month-free-5-seats",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "openference",
+    "name": "Openference",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "GLM 免费至 12 月 4 日，DeepSeek 免费至 12 月 31 日",
+    "benefit_highlight": [],
+    "url": "https://www.openference.com/free-ai-api",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Openference 免费 API：GLM、DeepSeek 免费调｜详情 https://jidan.si/free/408-openference-free-glm-deepseek-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "oumi",
+    "name": "Oumi",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费版最高 50 美元额度，3 个月内用",
+    "benefit_highlight": [],
+    "url": "https://oumi.ai/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Oumi 免费版注册送最高 50 美元额度，可做 LoRA 微调训练｜详情 https://jidan.si/free/653-oumi-free-plan-50-usd-credits-3-months",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pc-place",
+    "name": "PC Place",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "每月 100 小时免费运行，1 GB 内存、10 GB 硬盘",
+    "benefit_highlight": [],
+    "url": "https://pc.place/free",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：PC Place 免费云电脑：GitHub 登录领 1 GB Linux 机器，每月 100 小时免绑卡｜详情 https://jidan.si/free/599-pc-place-free-1gb-linux-pc-100-hours-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "parallel",
+    "name": "Parallel",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户注册送 20 美元额度，每月另有 5 美元免费额度",
+    "benefit_highlight": [],
+    "url": "https://platform.parallel.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Parallel 免费注册送 20 美元额度：AI 搜索引擎，不用绑卡｜详情 https://jidan.si/free/378-parallel-signup-20-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "perfloop",
+    "name": "Perfloop",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "100 美元免费预算（首次连接代码托管平台后到账）",
+    "benefit_highlight": [],
+    "url": "https://app.perfloop.ai/signup",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Perfloop 新工作区送 100 美元免费预算，免绑卡连接仓库自动找 Bug 提 PR｜详情 https://jidan.si/free/632-perfloop-new-workspace-100-usd-free-budget",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "phanthywork",
+    "name": "PhanthyWork",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新用户注册送 3,000 积分，约 3 美元 Token 额度，30 天有效",
+    "benefit_highlight": [],
+    "url": "https://code.phanthy.com/work/activities",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：PhanthyWork 注册送 3,000 积分，可调 GLM-5.3、Kimi K3｜详情 https://jidan.si/free/349-phanthywork-signup-3000-points",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "photon",
+    "name": "Photon",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号首个组织送 15 美元欢迎额度，不过期",
+    "benefit_highlight": [],
+    "url": "https://app.beta.photon.codes",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Photon 新账号送 15 美元额度，消息 API 免费版加美国号码每月 2 美元｜详情 https://jidan.si/free/657-photon-new-account-100-usd-welcome-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pirouter",
+    "name": "PiRouter",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "GPT-6.2 Sol 免费调用至 12 月 31 日，每日额度刷新",
+    "benefit_highlight": [],
+    "url": "https://pirouter.ai/zh/events/newyear",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：PiRouter 新年免费三天：GPT-6.2 Sol 零余额免费调 API 至 12 月 31 日｜详情 https://jidan.si/free/671-pirouter-newyear-gpt-62-sol-free-dec2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费版每模型每月 1,000 万 tokens（原 500 万）",
+    "benefit_highlight": [],
+    "url": "https://www.pinecone.io/pricing/#plan-comparison-table",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Pinecone 嵌入 API 年底翻倍：免费版每模型每月 1000 万 tokens｜详情 https://jidan.si/free/417-pinecone-double-embedding-tokens-dec2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pixai",
+    "name": "PixAI",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "每天免费生成 1 次 + 分享得 3000 Credits/天，贺卡分享一次性 30000 Credits",
+    "benefit_highlight": [],
+    "url": "https://pixai.art/event/christmas-2026",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：PixAI 圣诞活动每天免费生成 1 次，分享作品每天得 3000 Credits｜详情 https://jidan.si/free/633-pixai-christmas-daily-free-generation-share-credits-2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "plivo",
+    "name": "Plivo",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "注册送 10 美元额度，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://console.plivo.com/accounts/register/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Plivo 注册送 10 美元额度免绑卡：可调 Koyal TTS、Mayna STT 与语音 Agent｜详情 https://jidan.si/free/667-plivo-free-10-usd-credits-tts-stt-voice-agent",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pollinations",
+    "name": "Pollinations",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "完成 Quests 可赚取 Pollen；奖励额度按任务显示",
+    "benefit_highlight": [],
+    "url": "https://enter.pollinations.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Pollinations AI 生成 API：领取 Pollen 奖励接入图文模型｜详情 https://jidan.si/free/43-pollinations-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "polyai",
+    "name": "PolyAI",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "开通按量付费送 20 美元入门额度，约可测 210 分钟通话",
+    "benefit_highlight": [],
+    "url": "https://poly.ai/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：PolyAI Dialog Studio 送 20 美元额度，Dialog-RSN-1 语音智能体免费测约 210 分钟｜详情 https://jidan.si/free/553-polyai-dialog-studio-20-usd-starter-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "prior-labs",
+    "name": "Prior Labs",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每日 500 万计算 Token；新账号前 14 天每月 2000 万，之后每月 500 万",
+    "benefit_highlight": [],
+    "url": "https://priorlabs.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Prior Labs 免费 API 可用 TabPFN-4-Plus：新账号前 14 天 2000 万计算 Token｜详情 https://jidan.si/free/492-prior-labs-tabpfn-4-plus-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "privatemode",
+    "name": "Privatemode",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "初始一次性 500 万 Tokens + 每月 100 万 Prompt / 100 万 Completion Tokens + 100 分钟/月语音",
+    "benefit_highlight": [],
+    "url": "https://portal.privatemode.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Privatemode 免费机密 AI：免绑卡送 500 万 Tokens + 每月 100 万，可以使用 GLM-5.3｜详情 https://jidan.si/free/70-privatemode-free-tier-5m-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "prized",
+    "name": "Prized",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "新工作区送 30 美元额度，每人一次，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://prized.dev",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Prized 新用户送 30 美元额度，免绑卡开云端开发机跑编码 Agent｜详情 https://jidan.si/free/458-prized-new-workspace-30-usd-free-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "proofline",
+    "name": "Proofline",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新组织免费一个月托管代码评审，价值 $150",
+    "benefit_highlight": [],
+    "url": "https://proofline.sh/orgs/plan?offer=free_month",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Proofline 新组织免费一个月 AI 代码评审（价值 $150）｜详情 https://jidan.si/free/385-proofline-new-org-free-month-code-review",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "pydantic",
+    "name": "Pydantic",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每月 1000 万条 logs、spans 与 metrics（等值 20 美元）",
+    "benefit_highlight": [],
+    "url": "https://pydantic.dev/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Pydantic Logfire 个人档免费且永久：每月 1000 万条遥测，硬封顶 0 美元｜详情 https://jidan.si/free/182-pydantic-logfire-personal-free-10m-records",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "reducto",
+    "name": "Reducto",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新 Standard 账户送 $150 免费额度，约可解析 1.5 万页 r-1 或 15 万页 r-1 mini",
+    "benefit_highlight": [],
+    "url": "https://studio.reducto.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Reducto 新用户送 $150 额度，1.5 万页文档解析免费｜详情 https://jidan.si/free/306-reducto-new-standard-account-150-usd-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "regolo",
+    "name": "Regolo",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "30 天免费试用，每天 100 万 Tokens（合计约 3000 万 Tokens）",
+    "benefit_highlight": [],
+    "url": "https://regolo.ai/pricing/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Regolo 新用户 30 天免费试用：每天 100 万 Tokens，GLM-5.2 与 Qwen3.8 免费调用｜详情 https://jidan.si/free/160-regolo-newuser-30-day-trial-1m-tokens-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "15 美元工作区额度（兑换后 2 个月有效）",
+    "benefit_highlight": [],
+    "url": "https://dashboard.render.com",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-01-02",
+    "deadline_iso": "2027-01-02",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Render 假期送 15 美元云额度，2027 年 1 月 2 日前兑换可部署应用和数据库｜详情 https://jidan.si/free/630-render-holiday-15-usd-credits-gitpush2027",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "replicas",
+    "name": "Replicas",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每个新组织 100 美元免费额度，免绑卡，无有效期",
+    "benefit_highlight": [],
+    "url": "https://replicas.dev/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Replicas 新组织送 100 美元，云端跑 Claude Code 等编程 Agent｜详情 https://jidan.si/free/211-replicas-new-org-100-usd-free-usage",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "Pro 免费 2 个月，原价 100 美元/月",
+    "benefit_highlight": [],
+    "url": "https://replit.com/holiday-promo-2026",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Replit Pro 企业邮箱新注册免费 2 个月，免绑卡至 12 月 31 日｜详情 https://jidan.si/free/572-replit-pro-two-months-free-business-email",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "respan",
+    "name": "Respan",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Gemini 4 Carbon 与 Muse Ember 输入输出全免费；另有 9 款模型全免费；注册免费账号即可用，无需绑卡",
+    "benefit_highlight": [],
+    "url": "https://platform.respan.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Respan 免费测 Gemini 4 Carbon 与 Muse Ember：输入输出全免费，注册免绑卡｜详情 https://jidan.si/free/279-respan-gemini-4-carbon-muse-ember-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "retell-ai",
+    "name": "Retell AI",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户注册送 10 美元额度，另含 20 路免费并发通话",
+    "benefit_highlight": [],
+    "url": "https://www.retellai.com/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Retell AI 新用户送 10 美元额度，免费做语音智能体｜详情 https://jidan.si/free/335-retell-ai-new-user-10-usd-voice-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "rikyu",
+    "name": "Rikyu",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册即送 3000 积分，无需绑卡（免费档仅限个人使用）",
+    "benefit_highlight": [],
+    "url": "https://rikyu.ai/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Rikyu AI 设计工具注册送 3000 积分：几何作图 Logo、矢量、海报与整套品牌｜详情 https://jidan.si/free/166-rikyu-signup-free-3000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "river",
+    "name": "River",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号注册赠送 $25 API 额度，一次性发放",
+    "benefit_highlight": [],
+    "url": "https://console.river.ai/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：River AI 注册送 $25 API 额度：调用 DeepSeek V4.1 Flash 与 GLM 5.3 Flash｜详情 https://jidan.si/free/110-river-ai-25-usd-signup-api-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "runta",
+    "name": "Runta",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册送 50 美元试用额度，只抵用量",
+    "benefit_highlight": [],
+    "url": "https://runta.com/pricing/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Runta 注册送 50 美元试用额度，免绑卡跑 AI Agent 云端运行时｜详情 https://jidan.si/free/654-runta-signup-50-usd-trial-credit-agent-runtime",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sakana-ai",
+    "name": "Sakana AI",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "登录送 10 美元 Credits，先到先得 5,000 个账号，额度自发放起 1 个月有效",
+    "benefit_highlight": [],
+    "url": "https://sakana.ai/code/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-01-31",
+    "deadline_iso": "2027-01-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Sakana Code 登录送 10 美元 Credits，免费试用 Fugu Max v2，先到先得 5,000 个账号｜详情 https://jidan.si/free/560-sakana-code-login-10-usd-credits-fugu-max-v2",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sandbase",
+    "name": "SandBase",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每天 100 次免费 API 调用",
+    "benefit_highlight": [],
+    "url": "https://www.sandbase.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：SandBase 每天免费 100 次调用：一个 Key 调模型、数据接口和代码沙箱｜详情 https://jidan.si/free/531-sandbase-100-free-api-calls-per-day",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "scaledown",
+    "name": "ScaleDown",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "12 月 1 日至 31 日不限量免费；新账号另送 5000 万 tokens",
+    "benefit_highlight": [],
+    "url": "https://scaledown.ai/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：ScaleDown 12 月 API 不限量免费：Compress、Summarize、Extract、Classify、Toolcall 五个模型全免｜详情 https://jidan.si/free/459-scaledown-december-unlimited-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "移动预览版完全免费、无广告；语音会话单次上限 30 分钟，可立即重开续聊",
+    "benefit_highlight": [],
+    "url": "https://www.sesame.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Sesame 免费个人助理 Agent：每位伙伴自带云端电脑，8 核 15G 虚拟机｜详情 https://jidan.si/free/122-sesame-free-personal-voice-agents",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "simular-box",
+    "name": "Simular box",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费 5,000 积分一次，约 50 小时云电脑，90 天有效",
+    "benefit_highlight": [],
+    "url": "https://box.simular.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Simular box 免费领 5,000 积分，给 Agent 一台云电脑｜详情 https://jidan.si/free/350-simular-box-free-5000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "specstream",
+    "name": "SpecStream",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户 $10 额度，首 30 天可用",
+    "benefit_highlight": [],
+    "url": "https://specstream.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：SpecStream 新用户免费领 10 美元额度，2000 次联网搜索免绑卡｜详情 https://jidan.si/free/225-specstream-signup-10-usd-search-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "speechmatics",
+    "name": "Speechmatics",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "100 美元免费额度，约 625 小时 Melia 1 转录",
+    "benefit_highlight": [],
+    "url": "https://www.speechmatics.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Speechmatics 新用户送 100 美元额度：55 种语言语音转文字，约 625 小时｜详情 https://jidan.si/free/530-speechmatics-new-user-100-usd-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "steel",
+    "name": "Steel",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "Launch 免费版一次性送 30 美元额度，90 天内有效",
+    "benefit_highlight": [],
+    "url": "https://steel.dev",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Steel 浏览器 API 免费版送 30 美元额度，免绑卡够跑约 300 小时｜详情 https://jidan.si/free/659-steel-launch-plan-30-usd-credits-browser-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "subquadratic",
+    "name": "Subquadratic",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "前 10,000 名用户免费送 1 亿输入 Token（价值 $5 额度，输入 $0.05/1M Tokens，输出免费）",
+    "benefit_highlight": [],
+    "url": "https://console.subq.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Subquadratic (SubQ) 决策模型公测：前 1 万名注册赠送 1 亿 Token（$5 额度），单次支持 384K 多模态长上下文｜详情 https://jidan.si/free/75-subq-snap-preview-free-100m-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "substate",
+    "name": "Substate",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "内测期全部功能免费，前 200 个账号终身免费",
+    "benefit_highlight": [],
+    "url": "https://substate.dev/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Substate 多智能体协作工具内测全免费，前 200 个账号终身免费｜详情 https://jidan.si/free/668-substate-alpha-free-first-200-accounts-lifetime",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "surething",
+    "name": "Surething",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "新用户 500 积分免绑卡，每月最多 5 次刷新余额至 150 积分",
+    "benefit_highlight": [],
+    "url": "https://surething.io/invitation?ref=M3EMY2E9&utm_source=invitation&utm_medium=copy_link&utm_campaign=copy_link",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Surething 免费版 500 积分免绑卡：可用 Fable 5.2、Opus 5.5、Sonnet 5.5 与 GPT-6 Luna｜详情 https://jidan.si/free/501-surething-free-500-credits-no-card",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sybil",
+    "name": "Sybil",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "全部开源模型网页对话与 API 免费至 2027 年 1 月 1 日",
+    "benefit_highlight": [],
+    "url": "https://sybil.com/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": "2027-01-01",
+    "deadline_iso": "2027-01-01",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Sybil DeepSeek V4.1 Flash、GLM 5.3 Flash 等全部模型免费，API 0 元至 1 月 1 日｜详情 https://jidan.si/free/635-sybil-all-open-models-free-chat-api-jan2027",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "systalyze",
+    "name": "Systalyze",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "注册送 $1，绑定信用卡再送 $50 API 额度，合计 $51",
+    "benefit_highlight": [],
+    "url": "https://console.systalyze.com/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Systalyze 绑卡送 $50 API 额度：可调用 DeepSeek-V4.1-Flash、Kimi K3、GLM-5.3，注册另送 $1｜详情 https://jidan.si/free/154-systalyze-card-50-usd-api-credit-deepseek-kimi-glm",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "tavily",
+    "name": "Tavily",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "兑换码得 8000 积分，加免费 1000 共 9000 积分",
+    "benefit_highlight": [],
+    "url": "https://app.tavily.com",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Tavily 兑换码送 8000 积分，共 9000 积分｜详情 https://jidan.si/free/315-tavily-geekroom-8000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "teale",
+    "name": "Teale",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "五项任务免费，原价每项 5 美元",
+    "benefit_highlight": [],
+    "url": "https://teale.com/scan-to-word/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Teale 五项文件照片处理限时免费，原价每项 5 美元免注册｜详情 https://jidan.si/free/664-teale-five-file-photo-tasks-free-no-account",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "公测免费下载；模型自带，本地模型零 API 费",
+    "benefit_highlight": [],
+    "url": "https://macos.telegram.org/dictator",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Telegram Dictator 应用公测：Mac 个人 AI 助理，语音输入加 Agent 干活｜详情 https://jidan.si/free/483-telegram-dictator-macos-ai-assistant-beta",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "telnyx",
+    "name": "Telnyx",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户注册送 $25 AI 额度，可调用 Telnyx Inference 的开源模型，免绑卡",
+    "benefit_highlight": [],
+    "url": "https://telnyx.com/sign-up",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Telnyx 新用户送 $25 AI 额度：Kimi K3、GLM-5.3 免费调用｜详情 https://jidan.si/free/305-telnyx-pretrial-25-usd-ai-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "thinking-machines",
+    "name": "Thinking Machines",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Inkling 2 Mini 训练与采样全免费，64K 上下文，限速",
+    "benefit_highlight": [],
+    "url": "https://thinkingmachines.ai/tinker",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Tinker Inkling 2 Mini 免费训练与采样：新模型 64K 上下文｜详情 https://jidan.si/free/412-tinker-inkling-2-mini-free-training-sampling",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "today-ai",
+    "name": "Today AI",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新用户注册送 3 亿 Tokens + 3 个月 Pro 权益，基础版永久免费",
+    "benefit_highlight": [],
+    "url": "https://todayai.cn/login?utm_source=invitation&utm_id=gtBRIuPItznp",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Today AI 新用户注册送 3 亿 Tokens + 3 个月 Pro 权益，基础版永久免费｜详情 https://jidan.si/free/116-today-ai-300m-tokens-3mo-pro",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "token-harbor",
+    "name": "Token Harbor",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "免费档不用绑卡，DeepSeek 与 MiMo 模型免费调",
+    "benefit_highlight": [],
+    "url": "https://tokenharbor.ai/pricing",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Token Harbor 免费 API：DeepSeek、MiMo 模型免费调｜详情 https://jidan.si/free/398-token-harbor-free-api-deepseek-mimo",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ucloud-global",
+    "name": "UCloud Global",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "开发者试用送 $10 云额度，创业团队最高 $100，申请审核后到账",
+    "benefit_highlight": [],
+    "url": "https://www.ucloud-global.com/zh/promotion/cloud-credit-program",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：UCloud Global 新用户送 $10 云额度，创业团队最高 $100｜详情 https://jidan.si/free/311-ucloud-global-new-user-10-100-usd-cloud-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "uppcoder",
+    "name": "Uppcoder",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费 1 个常驻应用 + 1 个数据库，2GB 内存，免卡不限时",
+    "benefit_highlight": [],
+    "url": "https://portal.uppcoder.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Uppcoder Spark 免费开发环境：1 个常驻应用 + 数据库，免卡不限时｜详情 https://jidan.si/free/264-uppcoder-spark-free-dev-environment",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "upstash",
+    "name": "Upstash",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费版每月 5 小时活跃 CPU，最多 10 个并发 Box，免绑卡；内置 Claude Code、Codex、OpenCode、Cursor",
+    "benefit_highlight": [],
+    "url": "https://upstash.com/box",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Upstash Box 免费版：每月 5 小时活跃 CPU，10 个并发云端 Agent 沙箱｜详情 https://jidan.si/free/287-upstash-box-free-tier",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "vlm-run",
+    "name": "VLM Run",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新账号 10 美元免费余额",
+    "benefit_highlight": [],
+    "url": "https://vlm.run/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：VLM Run 新用户注册送 10 美元额度，API 调用 Orion 2 解析文档与视频｜详情 https://jidan.si/free/517-vlm-run-new-user-10-usd-signup-balance",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "vmodel",
+    "name": "VModel",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户注册送 $3 免费调用额度",
+    "benefit_highlight": [],
+    "url": "https://vmodel.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：VModel 新用户注册送 $3 额度：免费试 Seedance 2.5、Kling、Nano Banana 视频图像模型｜详情 https://jidan.si/free/298-vmodel-10-usd-signup-credit-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "vaaya",
+    "name": "Vaaya",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 200,000 Token",
+    "benefit_highlight": [],
+    "url": "https://vaaya.ai/free-llm-api/key",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Vaaya 免费 API 每天 20 万 Token：DeepSeek V4.1 Flash、GPT-OSS 120B 免绑卡｜详情 https://jidan.si/free/647-vaaya-free-llm-api-200k-tokens-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "valyu",
+    "name": "Valyu",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户 1,600 Credits（$10）；企业邮箱 3,200 Credits（$20）",
+    "benefit_highlight": [],
+    "url": "https://platform.valyu.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Valyu 搜索 API 注册送 1600 Credits，企业邮箱送 3200，免绑卡｜详情 https://jidan.si/free/129-valyu-newuser-10-credits-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "隐身测试期内调用完全免费（$0/Token）；支持 1,048,576 Token 上下文与 131,072 输出上限，需绑卡激活",
+    "benefit_highlight": [],
+    "url": "https://vercel.com/ai-gateway/models/cat-jam",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：Vercel AI Gateway 限时免费开放 Cat Jam 隐身编程模型：支持 100 万上下文推理｜详情 https://jidan.si/free/87-vercel-ai-gateway-cat-jam-stealth-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "voyage-ai",
+    "name": "Voyage AI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每账号前 2 亿 tokens 免费：voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-3 文本嵌入，以及 rerank-3、rerank-3-lit…",
+    "benefit_highlight": [],
+    "url": "https://docs.voyageai.com/docs/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Voyage AI（MongoDB）Embedding 与 Rerank API：每账号前 2 亿 tokens 免费｜详情 https://jidan.si/free/133-voyage-ai-200m-free-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "wps",
+    "name": "WPS 灵犀",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每天签到领 100 智点，第 7 天起 200",
+    "benefit_highlight": [],
+    "url": "https://lingxi.wps.cn/signin",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：WPS 灵犀每天签到领智点：前 6 天 100，第 7 天起 200｜详情 https://jidan.si/free/247-wps-lingxi-daily-checkin-points",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "wabi",
+    "name": "Wabi",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "服务当前完全免费，无内购与订阅费；条款写明未来若推出付费功能会提前通知，目前未公布价格",
+    "benefit_highlight": [],
+    "url": "https://wabi.ai/download",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Wabi 免费个人 AI 助手：多线程 Agent 建小应用，iOS / Android / Mac 免费用｜详情 https://jidan.si/free/115-wabi-free-personal-ai-assistant",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "wiro",
+    "name": "Wiro",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "最高 200 美元额度，一次性发放，12 个月有效",
+    "benefit_highlight": [],
+    "url": "https://wiro.ai/student",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Wiro 学生免费领最高 200 美元额度：免绑卡调用 FLUX.2、Nano Banana 与 Seedance｜详情 https://jidan.si/free/514-wiro-students-up-to-200-usd-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "you-com",
+    "name": "You.com",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "注册先得 10 美元，确认身份后再给 90 美元（合计 100 美元）",
+    "benefit_highlight": [],
+    "url": "https://about.you.com/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：You.com API 注册送 100 美元额度：可用于 Web Search、Contents、Answer、Research｜详情 https://jidan.si/free/173-you-com-api-100-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "Professional 试用 14 天，含 1000 Tasks",
+    "benefit_highlight": [],
+    "url": "https://zapier.com",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Zapier 免费账号 12 月登录送 Professional 试用 14 天，含 1000 Tasks｜详情 https://jidan.si/free/638-zapier-december-free-account-professional-trial-14-day",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "Zed Pro 免费 12 个月，含每月 10 美元 AI Token 额度、无限编辑预测与实时多人协作",
+    "benefit_highlight": [],
+    "url": "https://zed.dev/education",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Zed 学生计划：Pro 免费一年，每月 10 美元 AI 额度｜详情 https://jidan.si/free/180-zed-student-pro-free-one-year-10usd-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "zro",
+    "name": "Zro",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费档每日 GLM-5.3 Flash 与 DeepSeek V4.1 Flash 额度；首月订阅 75 折",
+    "benefit_highlight": [],
+    "url": "https://zro.moonmath.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：ZRO 免费档：每天免费跑 GLM-5.3 Flash 和 DeepSeek V4.1 Flash｜详情 https://jidan.si/free/162-zro-pro-max-first-month-25-off",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "agentastic",
+    "name": "agentastic",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费版 Mac IDE 加 Particle-1 免费编码",
+    "benefit_highlight": [],
+    "url": "https://www.agentastic.dev/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Agentastic 免费 Mac 编程 IDE：Particle-1 免费写代码，并行跑 59 个 Agent｜详情 https://jidan.si/free/616-agentastic-free-mac-ide-particle-1",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "agentphone",
+    "name": "agentphone",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新账号送 5 美元额度，够开一个号码首月加约 100 条短信",
+    "benefit_highlight": [],
+    "url": "https://agentphone.ai",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：AgentPhone 注册送 5 美元，给 AI Agent 开美国号码打电话发短信，首月免费｜详情 https://jidan.si/free/587-agentphone-signup-5-usd-credit-agent-phone-number",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "antdigital",
+    "name": "antdigital",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "注册送 1000 Credits，邀请码再送 2000 Credits，共 3000",
+    "benefit_highlight": [],
+    "url": "https://maas.antdigital.com/invite/CWM6YUKM",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：蚂蚁数科大模型注册领 3000 Credits，可调 MiniMax-M4 与 HappyWan视频模型｜详情 https://jidan.si/free/579-antdigital-maas-register-2000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "blitz-cloud",
+    "name": "blitz.cloud",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "永久免费 5 个应用、512MB 共享内存、10GB 存储与 1 个托管数据库（含 7 天备份）",
+    "benefit_highlight": [],
+    "url": "https://blitz.cloud/pricing/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：blitz.cloud 免绑卡永久免费 PaaS：支持 5 个容器应用与 PostgreSQL｜详情 https://jidan.si/free/94-blitz-cloud-free-paas-docker-postgresql",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "bohrium",
+    "name": "bohrium",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "注册送 4000 光子，首次登录客户端再领 10,000 光子",
+    "benefit_highlight": [],
+    "url": "https://bohrium.com",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：玻尔 Bohrium 注册送 4000 光子、客户端首登再领 10000，可调 GLM-5.4 与 Qwen4-Max｜详情 https://jidan.si/free/568-bohrium-register-4000-photons-model-gateway",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "daex",
+    "name": "daex",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费版每月 500 credits",
+    "benefit_highlight": [],
+    "url": "https://ade-app.dev/invite/VFP33EQ4",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：DAEX 免费版每月 500 credits：全 Agent 加免费云端 Mac 与 iPhone｜详情 https://jidan.si/free/628-daex-free-500-credits-monthly-coding-agents",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "deapi",
+    "name": "deAPI",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户注册送 $5 免费额度，可调用 100+ 开源模型",
+    "benefit_highlight": [],
+    "url": "https://app.deapi.ai/register",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：deAPI 新用户送 $5 额度：免费调用 FLUX、MiniMax H3 等 100+ 开源模型｜详情 https://jidan.si/free/296-deapi-5-usd-signup-credit-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "defectly",
+    "name": "defectly",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "公开仓库扫描免费；新账号送 10 美元额度",
+    "benefit_highlight": [],
+    "url": "https://defectly.ai/pricing",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：defectly.ai 公开仓库免费 AI 测试扫描，新账号送 10 美元额度｜详情 https://jidan.si/free/578-defectly-public-repo-free-scan-10-usd-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "dl",
+    "name": "dl.new",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "每周 1000 万 Tokens（按 95.5% 缓存命中折算）",
+    "benefit_highlight": [],
+    "url": "https://dl.new/free",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：dl.new 免费版每周 1000 万 DeepSeek V4.1 Flash Tokens，免绑卡可调 API｜详情 https://jidan.si/free/627-dl-new-free-weekly-10m-deepseek-v41-flash-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "fal",
+    "name": "fal",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "每天免登录生成 1 个 FLUX 3 Max 视频",
+    "benefit_highlight": [],
+    "url": "https://fal.ai/sandbox",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：fal Sandbox 每天免登录生成 1 个 FLUX 3 Max 视频｜详情 https://jidan.si/free/259-fal-sandbox-flux-3-max-daily-free-video",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "freecode",
+    "name": "freecode",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "Gemini Helium 限时免费周额度，DeepSeek 4.1 Flash 每日额度",
+    "benefit_highlight": [],
+    "url": "https://freecode.sh",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：freecode 限时免费 Gemini Helium 编程额度，另有 DeepSeek 4.1 Flash 每日额度｜详情 https://jidan.si/free/639-freecode-gemini-helium-limited-free-deepseek-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "hey-momo",
+    "name": "hey-momo",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "登录送 5000 万 Token，报名通过再得 10 美元",
+    "benefit_highlight": [],
+    "url": "https://hey-momo.com/join/S3mXyu9GYzEQ06tAiYL-GmOEHMfO_N-YZqy0ajlmW68",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Hey Momo 内测送 5000 万 Token：背后模型 Claude Opus 5.5，报名通过再得 10 美元｜详情 https://jidan.si/free/606-hey-momo-beta-login-50m-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ima",
+    "name": "ima",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每天签到领 50 算力",
+    "benefit_highlight": [],
+    "url": "https://ima.qq.com/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：腾讯 ima 每天签到领 50 算力：7 天周期，连续签到有奖励｜详情 https://jidan.si/free/246-ima-daily-checkin-50-compute",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "keenable",
+    "name": "keenable",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每月 100,000 次免费请求",
+    "benefit_highlight": [],
+    "url": "https://keenable.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Keenable 搜索 API 免费版：每月 10 万次请求免绑卡，Agent 直接接 MCP｜详情 https://jidan.si/free/614-keenable-search-api-free-100k-requests-monthly",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "koigrid",
+    "name": "koigrid",
+    "provider": "API + 客户端 · 新用户免费活动",
+    "benefit": "注册送 $25 额度，7 天试用免费 2GB 内存",
+    "benefit_highlight": [],
+    "url": "https://koigrid.com/r/032d1bb0b7",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：koigrid 注册送 $25：免费部署应用、数据库和定时任务｜详情 https://jidan.si/free/388-koigrid-referral-25-credit-free-tier",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "lightning",
+    "name": "lightning",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "免费 4 核 16GB CPU Studio，绑卡再领 25 Credits",
+    "benefit_highlight": [],
+    "url": "https://platform.lightning.ai/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Lightning AI 免费版：免绑卡跑 4 核 16GB CPU Studio，绑卡再领 25 Credits｜详情 https://jidan.si/free/604-lightning-ai-free-cpu-studio-25-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "openhands",
+    "name": "openhands",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "申请通过送 100 美元 OpenHands Cloud 额度",
+    "benefit_highlight": [],
+    "url": "https://www.openhands.dev/freetokens",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：OpenHands Cloud 申请送 100 美元额度：AI 编码 Agent 免费跑开发任务｜详情 https://jidan.si/free/611-openhands-cloud-100-usd-credits-apply",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "openorange",
+    "name": "openorange",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "免费试用含模型与搜索额度",
+    "benefit_highlight": [],
+    "url": "https://app.openorange.ai/r/UUZVD9AP9H",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：OpenOrange 免费试用私有 Agent 电脑：含模型额度，免绑卡｜详情 https://jidan.si/free/626-openorange-free-trial-private-agent-computer",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "runcomputer",
+    "name": "runcomputer",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "输入、输出每百万 Token 均为 0 美元",
+    "benefit_highlight": [],
+    "url": "https://runcomputer.id/models/deepseek-v4.1-flash-1214-free",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Runcomputer 免费开放 DeepSeek V4.1 Flash 1214 API｜详情 https://jidan.si/free/570-runcomputer-deepseek-v4-1-flash-1214-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sim",
+    "name": "sim",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "Pro 14 天免费试用，绑卡开通，含 1000 到 2000 Credits",
+    "benefit_highlight": [],
+    "url": "https://www.sim.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：sim.ai Pro 免费试用 14 天：绑卡开通，实测指纹匹配 Claude Opus 5.5｜详情 https://jidan.si/free/610-sim-ai-pro-14-day-free-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "smol-machines",
+    "name": "smol machines",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "100 美元免费额度",
+    "benefit_highlight": [],
+    "url": "https://smolmachines.com/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：smol machines 注册送 100 美元额度：云端跑隔离 Linux 微型虚拟机｜详情 https://jidan.si/free/555-smol-machines-signup-100-usd-free-usage",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "7 天 US$0；试用后每月 US$260",
+    "benefit_highlight": [],
+    "url": "https://x.ai/pricing",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：Grok iOS 端 Ultra 7 天 US$0 试用：Grok 4.7、Imagine 生图生视频与 Grok Bot｜详情 https://jidan.si/free/161-grok-ios-ultra-7-day-free-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "qiniu",
+    "name": "七牛云",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Kimi K3 Free 与 Nemotron 3 Ultra Free 输入、输出均 0 元；新用户另赠 300 万 Token 全模型资源包，一次性发放",
+    "benefit_highlight": [],
+    "url": "https://www.qiniu.com/ai/models",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：七牛云免费 API：Kimi K3 Free 与 Nemotron 3 Ultra Free 输入输出 0 元｜详情 https://jidan.si/free/111-qiniu-kimi-k3-nemotron-free-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "teleai",
+    "name": "中国电信 TeleAI",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "注册 3000 分＋每月登录 3000 分",
+    "benefit_highlight": [],
+    "url": "https://www.teleai.com.cn/product/teleagent",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：中国电信 TeleAgent 首月领 6000 积分：注册送 3000，每月登录再送｜详情 https://jidan.si/free/119-teleagent-free-6000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "intern-ai-token-plan",
+    "name": "书生端砚",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "测试期间每月 10 墨点，按各模型输入、输出与缓存价格抵扣",
+    "benefit_highlight": [],
+    "url": "https://discovery.intern-ai.org.cn/token-plan",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：书生端砚 Intern InkStone 每月送 10 墨点：测试期模型 API 体验｜详情 https://jidan.si/free/29-intern-inkstone-monthly-10-modian",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "qwenwork-campaign",
+    "name": "千问办公",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "首月免费会员价值 28 元，电商认证送 98 元标准版或 2000 积分，邀请好友每人 200 积分最高 2000",
+    "benefit_highlight": [],
+    "url": "https://qwenwork.cn/campaign/referral/invite/DX6OCKXYGRKZHB7YN5JKMRW2BS?variant=general&utm_source=share",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：千问办公新用户可领首月免费会员可用 MiniMax-M4：电商用户可领2000 积分｜详情 https://jidan.si/free/523-qwenwork-new-user-first-month-free-minimax-m4",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "deveco-code",
+    "name": "华为 DevEco Code",
+    "provider": "客户端 / Web · 免费模型试用",
+    "benefit": "每天约 5 亿 Token 免费额度",
+    "benefit_highlight": [],
+    "url": "https://www.npmjs.com/package/@deveco/deveco-code",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：华为 DevEco Code 免费用 DeepSeek V4.1 Flash，每天 5 亿 Token｜详情 https://jidan.si/free/546-huawei-deveco-code-free-deepseek-v41-flash",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "huaweicloud-officeace-html",
+    "name": "华为云",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册送 300 积分，免费版每天再领 50",
+    "benefit_highlight": [],
+    "url": "https://activity.huaweicloud.com/officeace.html",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 5 条相关优惠）：华为果办 OfficeAce 注册送 300 积分：免费版每天再领 50｜详情 https://jidan.si/free/243-officeace-register-4000-points-daily-100",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "sensenova-token-plan",
+    "name": "商汤",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "通用积分池：5 小时窗口 12 万积分、每周窗口 120 万积分，公测免费",
+    "benefit_highlight": [],
+    "url": "https://www.sensenova.cn/token-plan",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：商汤 SenseNova Token Plan 免费公测额度翻倍：5 小时 12 万积分、每周 120 万积分｜详情 https://jidan.si/free/157-sensenova-token-plan-quota-doubled",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "xiaohuanxiong",
+    "name": "商汤小浣熊",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册 3000＋客户端登录 3000 奖励积分；免费版每日自动发 300 积分，当天登录可保留 7 个自然日",
+    "benefit_highlight": [],
+    "url": "https://xiaohuanxiong.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：商汤小浣熊：注册与客户端共送 6000 积分，每日自动发 300 积分｜详情 https://jidan.si/free/147-sensetime-raccoon-newuser-6000-credits-models-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "scnet-subject",
+    "name": "国家超算互联网",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "新用户免费领 1 亿 Tokens（默认 GLM-5.3-Flash），到账后 30 天有效",
+    "benefit_highlight": [],
+    "url": "https://www.scnet.cn/home/subject/double11/index.html",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：国家超算互联网 11.11 新人礼：新用户免费领 1 亿 GLM-5.3-Flash Tokens｜详情 https://jidan.si/free/260-scnet-double11-newuser-100m-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "tokenrhythm-rf-tr-4s3tsh",
+    "name": "基元律动",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "￥18 Token 额度（注册实名赠送）",
+    "benefit_highlight": [],
+    "url": "https://tokenrhythm.studio/i/rf_tr_4S3TSH?share_id=2db48a54-f8de-40f0-94d8-ae0d1b49cdcf",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：基元律动 TokenRhythm 新用户送 ￥18 额度：实名免绑卡调用全天谷价 DeepSeek-V4.1-Flash｜详情 https://jidan.si/free/97-tokenrhythm-newuser-18-yuan-api-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "qq-miniprogram",
+    "name": "微信云开发",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "10 亿 Token + 10 万张混元生图（申请成功后 6 个月有效，二期至 2026-12-31）",
+    "benefit_highlight": [],
+    "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：微信小程序成长计划送 10 亿 Token：可用 DeepSeek-V4.1-Flash，限小程序与云开发抵扣｜详情 https://jidan.si/free/185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "azure",
+    "name": "微软 Azure",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "$200，注册后 30 天内有效；另有 20+ 热门服务 12 个月免费额度、65+ 项服务长期免费",
+    "benefit_highlight": [],
+    "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0044p",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：微软 Azure 新用户送 $200 云额度：30 天试用，另含免费服务｜详情 https://jidan.si/free/5-azure-200-free-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "autoclaw",
+    "name": "智谱 AutoClaw",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "升级并登录 2.2.0 自动得 5000 积分，约合 5000 万 Tokens，发放后 7 天内有效",
+    "benefit_highlight": [],
+    "url": "https://autoclaw.zhipuai.cn/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：智谱 AutoClaw 客户端升级 2.2.0 领 5000 积分，约合 5000 万 Tokens｜详情 https://jidan.si/free/438-zhipu-autoclaw-2-2-0-upgrade-5000-credits",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "youdao",
+    "name": "有道龙虾",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "注册 300 积分加邀请码加赠 1000，每日签到每月 3000 积分",
+    "benefit_highlight": [],
+    "url": "https://lobsterai.youdao.com",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：有道龙虾 LobsterAI 新用户送积分可用 MiniMax-M4：注册加邀请码共 1300，每日签到每月 3000｜详情 https://jidan.si/free/525-lobsterai-new-user-credits-invite-bonus",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "oracle",
+    "name": "甲骨文云",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "Ampere A1 Arm 每月 1,500 OCPU 小时与 9,000 GB 小时（约 2 核 12GB）；2 台 AMD 1/8 核 1GB 微型机；200GB 块存储；20GB 对象存储；2 个 Autonomous AI D…",
+    "benefit_highlight": [],
+    "url": "https://www.oracle.com/cloud/free/",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：甲骨文 Oracle Always Free：免费 2 核 12GB Arm 云主机与 200GB 存储｜详情 https://jidan.si/free/7-oracle-always-free",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "baichuan-ai",
+    "name": "百川智能",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户注册送 80 元赠送金，约 1000 万 Baichuan2-Turbo Tokens，有效期 3 个月",
+    "benefit_highlight": [],
+    "url": "https://platform.baichuan-ai.com/",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：百川智能 API 新用户注册送 80 元额度，约 1000 万 Tokens｜详情 https://jidan.si/free/394-baichuan-ai-new-user-80-yuan-credit",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "zhihu",
+    "name": "知乎",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "实名后每天 10000 次免费调用",
+    "benefit_highlight": [],
+    "url": "https://developer.zhihu.com/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：知乎搜索 API 实名后每天免费 1 万次，支持 Agent 联网检索｜详情 https://jidan.si/free/319-zhihu-search-api-free-10000-daily",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "meoo",
+    "name": "秒悟",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "邀请好友送 5000 积分，注册再送 5000，每天登录送 2000",
+    "benefit_highlight": [],
+    "url": "https://meoo.com/?inviteCode=85bPUhBy",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：秒悟 Meoo 邀请好友送 5000 积分：注册再送 5000，每天登录送 2000｜详情 https://jidan.si/free/301-meoo-invite-5000-points",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "10086-portal",
+    "name": "移动云",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "首次领取 2500 万 Tokens，30 天内有效",
+    "benefit_highlight": [],
+    "url": "https://ecloud.10086.cn/portal/product/MaaS",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：移动云 MoMA 新用户送 2500 万 Tokens，30 天免费试用｜详情 https://jidan.si/free/371-moma-25m-tokens-free-trial",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "longcat",
+    "name": "美团 LongCat",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "新用户实名领 1000 万 Tokens，老用户 500 万",
+    "benefit_highlight": [],
+    "url": "https://longcat.chat/platform/",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：美团 LongCat-2.5：实名领 1000 万 Tokens，老用户 500 万｜详情 https://jidan.si/free/193-meituan-longcat-25-10m-5m-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "cucloud-bwnnov-html",
+    "name": "联通云",
+    "provider": "客户端 / Web · 新用户免费活动",
+    "benefit": "AI 云桌面 4 核 8G + 80GB 系统盘，0 元试用 1 个月",
+    "benefit_highlight": [],
+    "url": "https://www.cucloud.cn/bwnnov.html",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": "2026-12-31",
+    "deadline_iso": "2026-12-31",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：联通云 AI 云桌面 0 元试用 1 个月：4 核 8G 预置千问办公智能体｜详情 https://jidan.si/free/277-cucloud-ai-desktop-free-trial-1mo",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ant-ling-open",
+    "name": "蚂蚁百灵",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新用户注册立即得 20 元 Token 消费券；历史账户完成新计费平台升级也可领一次，到账后 60 天内有效",
+    "benefit_highlight": [],
+    "url": "https://chat.ant-ling.com/open",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 3 条相关优惠）：蚂蚁百灵新用户送 20 元消费券，Ling 模型调用直接抵扣｜详情 https://jidan.si/free/253-ant-ling-new-user-20-yuan-coupon",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "xfyun-modelsquare",
+    "name": "讯飞",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费体验额度共 10 亿 Tokens",
+    "benefit_highlight": [],
+    "url": "https://maas.xfyun.cn/modelSquare/base/2628905721051136?platform=maas",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：讯飞星火 Spark-X2.6 免费领 10 亿 Tokens：实名认证后在星辰 MaaS 调用｜详情 https://jidan.si/free/125-iflytek-spark-x2-6-1b-free-tokens",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "google-prompts",
+    "name": "谷歌",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "免费版输入、输出、上下文缓存都免费，有速率限制；付费 1.50/7.50 美元每百万 Token",
+    "benefit_highlight": [],
+    "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-helium",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 13 条相关优惠）：Gemini Helium 免费版 API 已开放：1M 上下文，输入输出都免费｜详情 https://jidan.si/free/593-gemini-helium-free-tier-api",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "google-expressmode",
+    "name": "谷歌云",
+    "provider": "API + 客户端 · 免费模型试用",
+    "benefit": "最长90天；Gemini 2.5系列最高10次请求/分钟，部分新模型动态限流",
+    "benefit_highlight": [],
+    "url": "https://console.cloud.google.com/expressmode",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 4 条相关优惠）：谷歌云 Google Cloud 新用户免绑卡试用90天 Gemini API｜详情 https://jidan.si/free/56-vertex-express-90d",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "aliyun-benefit",
+    "name": "阿里云",
+    "provider": "开放 API · 新用户免费活动",
+    "benefit": "新客首购 10 元抵 20 元、50 元抵 100 元、250 元抵 500 元调用费",
+    "benefit_highlight": [],
+    "url": "https://www.aliyun.com/benefit/scene/ai-discount",
+    "tags": [
+      "新用户免费活动"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 5 条相关优惠）：阿里云百炼入门型节省计划新客首购半价：10 元抵 20 元调用费｜详情 https://jidan.si/free/544-aliyun-bailian-starter-savings-plan-first-purchase-half",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "modelbest-console",
+    "name": "面壁智能",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "两款模型输入输出均限时免费，不扣积分",
+    "benefit_highlight": [],
+    "url": "https://platform.modelbest.cn/console/docs/models",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：面壁智能 MiniCPM-V 4.7 视觉模型 API 限时免费：1B 与 35B-A3B 输入输出不扣积分｜详情 https://jidan.si/free/426-modelbest-minicpm-v47-free-api-nov2026",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "modelscope-register",
+    "name": "魔搭",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "CPU 环境 8 核 32G 长期免费；新用户另送 36 小时 GPU（24G 显存）",
+    "benefit_highlight": [],
+    "url": "https://modelscope.cn/register?inviteCode=何必呢5c31&invitorName=joneen",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：魔搭 ModelScope Notebook 免费算力：CPU 8核32G 长期免费，新用户送 36 小时 GPU｜详情 https://jidan.si/free/475-modelscope-notebook-free-cpu-gpu-36-hours",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "system-duo",
+    "name": "System Duo",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "每天 100 亿 Token",
+    "benefit_highlight": [],
+    "url": "https://app.vllm-sr.ai/keys",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：System Duo 每天免费 100 亿 Token API，免注册免绑卡，Qwen4 35B 可用｜详情 https://jidan.si/free/680-system-duo-free-10b-tokens-daily-api-no-signup",
+    "verified_at": "2026-12-31",
+    "tier": "normal",
+    "source": "jidan"
   }
 ]

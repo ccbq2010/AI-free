@@ -170,18 +170,31 @@ jobs:
           fi
           exit 0
 
+      - name: Import new platforms from jidan feed (daily)
+        if: always()
+        run: |
+          # 把 jidan 优惠动态里未收录的平台补成 platforms-v2.json 卡片（幂等）
+          set +e
+          python scripts/v2/import_jidan_platforms.py --write 2>&1 | tee /tmp/jidan-import.log
+          code=${PIPESTATUS[0]}
+          if [ "$code" -ne 0 ]; then
+            echo "::error::jidan 平台导入失败（exit=$code），本轮平台卡片未更新"
+            exit 1
+          fi
+          exit 0
+
       - name: Commit jidan offers if changed
         if: always()
         run: |
           git checkout main 2>/dev/null || git checkout -B main origin/main
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -z "$(git status --porcelain data/jidan-offers.json)" ]; then
-            echo "优惠数据无变化，跳过提交"
+          if [ -z "$(git status --porcelain data/jidan-offers.json data/platforms-v2.json)" ]; then
+            echo "优惠数据与平台卡片均无变化，跳过提交"
             exit 0
           fi
-          git add data/jidan-offers.json
-          git commit -m "chore(jidan): update offers feed [skip ci]"
+          git add data/jidan-offers.json data/platforms-v2.json
+          git commit -m "chore(jidan): update offers feed & platform cards [skip ci]"
           for i in 1 2 3; do
             if git fetch origin main && git rebase origin/main && git push origin main; then
               echo "优惠数据已提交（第 ${i} 次尝试成功）"

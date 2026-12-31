@@ -14,6 +14,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 from datetime import date
 from pathlib import Path
 
@@ -119,10 +120,25 @@ def main() -> None:
         }, ensure_ascii=False, indent=2), encoding="utf-8")
         return
 
-    # 把 v1 模块的数据文件指向 v2，然后复用 scan_all
-    _v1.DATA_FILE = DATA_FILE
+    # 把 v1 模块的数据文件指向 v2，然后复用 scan_all。
+    # 2026-12-31 起从 jidan.si 导入的 230+ 条平台卡片（source=="jidan"）跳过
+    # URL 探活/正文扫描：v1 scan_all 逐条 HEAD+GET 约 2.5s/条，250+ 条就是
+    # 10 分钟级；且这些外链来自第三方聚合，误报噪音大。它们只做 deadline 判定。
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    issues = _v1.scan_all()
+    auto = [p for p in data if p.get("source") == "jidan"]
+    core = [p for p in data if p.get("source") != "jidan"]
+    with tempfile.TemporaryDirectory() as _td:
+        _core_file = Path(_td) / "core.json"
+        _core_file.write_text(json.dumps(core, ensure_ascii=False), encoding="utf-8")
+        _v1.DATA_FILE = _core_file
+        issues = _v1.scan_all()
+    for p in auto:
+        dl_issue = _check_deadline_v2(p)
+        if dl_issue:
+            issues.append({"id": p.get("id", ""), "name": p.get("name", ""),
+                           "issue": "deadline_passed", "detail": dl_issue})
+    if auto:
+        print(f"  [SKIP] {len(auto)} 条 jidan 自动收录平台跳过 URL 探活（只查 deadline）")
 
     # 已下架（status != active）的条目不做 URL/内容告警：它们的链接失效是预期结果
     # 而不是待办。2026-11-09 之前 Dyad（已 expired）的 GitHub 页面偶发 504，

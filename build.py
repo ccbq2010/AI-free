@@ -149,12 +149,17 @@ def _days_left(deadline_iso: str | None) -> int | None:
     return (dt.astimezone(CN_TZ).date() - datetime.now(CN_TZ).date()).days
 
 
-def _event_li(e: dict, days_left: int | None) -> str:
+def _event_li(e: dict, days_left: int | None, extra: bool = False) -> str:
     title = html.escape(e.get("title") or "")
     url = html.escape(e.get("url") or "#")
+    platform = e.get("platform") or ""
     meta = []
-    if e.get("platform"):
-        meta.append(f'<span class="ev-plat">{html.escape(e["platform"])}</span>')
+    if platform:
+        ep = html.escape(platform, quote=True)
+        meta.append(
+            f'<span class="ev-plat" data-plat="{ep}" title="点击按此平台筛选">'
+            f'{html.escape(platform)}</span>'
+        )
     if e.get("category"):
         meta.append(f'<span class="ev-tag">{html.escape(e["category"])}</span>')
     if e.get("kind"):
@@ -168,8 +173,12 @@ def _event_li(e: dict, days_left: int | None) -> str:
         txt = "今天截止" if days_left == 0 else f"剩 {days_left} 天"
         cls = "ev-dl ev-dl-urgent" if days_left <= 3 else "ev-dl"
         meta.append(f'<span class="{cls}">{txt}</span>')
+    plat_attr = html.escape(platform, quote=True)
+    q_attr = html.escape(f"{platform} {e.get('title') or ''}".lower(), quote=True)
+    cls = "ev ev-extra" if extra else "ev"
     return (
-        f'<li class="ev"><a class="ev-title" href="{url}" target="_blank" rel="noopener">{title}</a>'
+        f'<li class="{cls}" data-plat="{plat_attr}" data-q="{q_attr}">'
+        f'<a class="ev-title" href="{url}" target="_blank" rel="noopener">{title}</a>'
         f'<div class="ev-meta">{"".join(meta)}</div></li>'
     )
 
@@ -200,23 +209,43 @@ def build_events_html() -> str:
     if not live:
         return ""
 
-    head_li = "".join(_event_li(e, d) for e, d in live[:EVENT_PREVIEW])
-    rest = live[EVENT_PREVIEW:]
+    lis = "".join(
+        _event_li(e, d, extra=(i >= EVENT_PREVIEW))
+        for i, (e, d) in enumerate(live)
+    )
+    # 平台筛选项：按条数降序，带计数
+    counts: dict[str, int] = {}
+    for e, _ in live:
+        p = e.get("platform") or ""
+        if p:
+            counts[p] = counts.get(p, 0) + 1
+    options = "".join(
+        f'<option value="{html.escape(p, quote=True)}">{html.escape(p)}（{n}）</option>'
+        for p, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    )
     more = ""
-    if rest:
-        rest_li = "".join(_event_li(e, d) for e, d in rest)
+    if len(live) > EVENT_PREVIEW:
         more = (
-            f'<details class="ev-more"><summary>展开全部 {len(live)} 条优惠动态</summary>'
-            f'<ol class="ev-list">{rest_li}</ol></details>'
+            f'<button type="button" class="ev-toggle" id="evToggle" '
+            f'aria-expanded="false">展开全部 {len(live)} 条</button>'
         )
     return (
-        '<section class="events" aria-label="最新优惠动态">'
+        '<section class="events" id="evSection" aria-label="最新优惠动态">'
         '<div class="events-head">'
         '<h2 class="events-title">最新优惠动态</h2>'
         f'<span class="events-meta">共 <b>{len(live)}</b> 条 · 每日同步 · 数据源 '
         '<a href="https://jidan.si/" target="_blank" rel="noopener">jidan.si</a></span>'
         '</div>'
-        f'<ol class="ev-list">{head_li}</ol>'
+        '<div class="ev-filter">'
+        '<label class="sr-only" for="evPlat" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">按平台筛选</label>'
+        '<select class="ev-select" id="evPlat" aria-label="按平台筛选优惠动态">'
+        f'<option value="">全部平台（{len(live)}）</option>{options}'
+        '</select>'
+        '<input class="ev-search" id="evSearch" type="search" '
+        'placeholder="筛选：平台或关键词…" aria-label="搜索优惠动态">'
+        '<span class="ev-count" id="evCount" aria-live="polite"></span>'
+        '</div>'
+        f'<ol class="ev-list" id="evList">{lis}</ol>'
         f'{more}'
         '</section>'
     )

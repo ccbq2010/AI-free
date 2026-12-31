@@ -1,7 +1,7 @@
 {
   "site": "https://ccbq2010.github.io/AI-free",
   "updated_at": "2026-12-31",
-  "count": 19,
+  "count": 252,
   "platforms": [
     {
       "id": "workbuddy",
@@ -211,6 +211,2569 @@
         "Hy4"
       ],
       "tier": "hidden_gem"
+    },
+    {
+      "id": "50x",
+      "name": "50X",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "注册送 $100 API 额度",
+      "url": "https://ai.50x.energy/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "aihubmix",
+      "name": "AIHubMix",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "未充值共试用 10 次；充值至少 $1 后每天 100 次、100 万 Tokens，每分钟 10 次",
+      "url": "https://aihubmix.com/models/free",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "apinex",
+      "name": "APInex",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 300 万 token 免费额度，9 个免费模型可用",
+      "url": "https://apinex.bond/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "注册即得 $100，完成控制台任务最多再得 $100，合计最高 $200；免费计划 6 个月内有效",
+      "url": "https://aws.amazon.com/free/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "acestes",
+      "name": "Acestes",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "7 天免费试用，Pro 每月 50 美元 AI 额度",
+      "url": "https://tryacestes.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "agentscope",
+      "name": "AgentScope",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费 2 核 4G 云主机；首次成功部署 QwenPaw 送 200 Credits",
+      "url": "https://platform.agentscope.io/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "akamai-cloud",
+      "name": "Akamai Cloud",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新用户 100 美元额度，激活后 60 天内有效",
+      "url": "https://www.akamai.com/lp/free-credit-100-5000",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "alquim-ia",
+      "name": "Alquim-IA",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "上线期全部课程免费，终身版约 19.99 美元",
+      "url": "https://cursos.alquim-ia.cloud/en/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "Max 5x $100/月、Max 20x $200/月；Team每席$20或$100，合计最高$500/月",
+      "url": "https://claude.ai/settings/billing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "antinuous",
+      "name": "Antinuous",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "Pro 免费试用 1 周（原价 20 美元/月）",
+      "url": "https://antinuous.com/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "articul8",
+      "name": "Articul8",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "前 1 万名早期用户最高送 10 亿 Token，无需订阅",
+      "url": "https://articul8.ai/bivia",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "asari-ai",
+      "name": "Asari AI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "20 美元免费推理额度，约 1400 万输出 Tokens",
+      "url": "https://platform.asari.ai",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "botkeep",
+      "name": "Botkeep",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费托管 3 个月，3 席位 / 1.5 GB 内存",
+      "url": "https://botkeep.cloud/christmas-free",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ccode",
+      "name": "CCode",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "每月 10 美元额度，免绑卡",
+      "url": "https://app.ccode.si/signup",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "优惠码免费用一个月付费功能（Studio 档价值 20 美元）",
+      "url": "https://caffeine.ai/invite?caffeine_ref=7iyxfukv2zl5",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "callmissed",
+      "name": "CallMissed",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户注册送 1000 积分（约 10.4 美元），额度永不过期",
+      "url": "https://console.callmissed.com",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费 30000 CapCut AI 积分，奖金池 34000 美元",
+      "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "capy",
+      "name": "Capy",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "DeepSeek V4.1 Flash、GLM-5.3-Flash 免费不限量，不用订阅",
+      "url": "https://capy.ai/pricing",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "一次性 $5 试用金，激活后 30 天内有效；试用期每模型每分钟 5 次、每天 100 万 Tokens",
+      "url": "https://cloud.cerebras.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "chroma-awards",
+      "name": "Chroma Awards",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "伙伴包总值超 100 万美元",
+      "url": "https://submit.chromaawards.com/pack",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "学生免费享 Pro 套餐（$240/年），与 Pro 同等用量",
+      "url": "https://clerk.com/github-student-developer-pack",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "三款模型在 Cline 免费名单内按 0 元调用，受账号免费额度上限约束；额度用尽后可转 ClinePass（$9.99/月）或按量计费",
+      "url": "https://cline.bot/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "clixad",
+      "name": "Clixad",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "每天 30 万 credits 免费额度，UTC 0 点重置",
+      "url": "https://clixad.io",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cloady",
+      "name": "Cloady",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费：0.5C1G + 5GB SSD，每月 200G 流量",
+      "url": "https://cloady.com/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "Workers 免费版给验证地址发邮件免费，不计额度与每日限额",
+      "url": "https://dash.cloudflare.com/?to=/:account/email-service/sending",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cloudzyro",
+      "name": "Cloudzyro",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "免费版每站 512MB 内存、1 核、100GB 流量/月，5 个自定义域名免费",
+      "url": "https://cloudzyro.com/deploy/free",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "coarena",
+      "name": "Coarena",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 1 美元免费额度，4 个免费模型",
+      "url": "https://coarena.ai/docs",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "coderabbit",
+      "name": "CodeRabbit",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每月 50 Carrot 额度（50 美元），免绑卡",
+      "url": "https://www.coderabbit.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "coderouter",
+      "name": "CodeRouter",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天免费 100 次请求，至 2027 年 1 月 5 日",
+      "url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cognition",
+      "name": "Cognition",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "起步 1337 美元，发视频再得 7500 美元，成长型工作室最高 6.5 万美元",
+      "url": "https://devin.ai/gaming-credits",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "试用密钥（trial key）免费调用：Chat 端点 20 次/分钟、每月 1,000 次 API 调用；生产密钥对该模型同样免费至触发限流（500 次/分钟）",
+      "url": "https://docs.cohere.com/docs/north-mini-code-1.0",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "conductor",
+      "name": "Conductor",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "本地工作区免费使用 Muse Ember 模型",
+      "url": "https://apps.apple.com/us/app/conductor-build/id6791228564",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cottage",
+      "name": "Cottage",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新账号验证邮箱得 5 美元试用金，90 天内有效",
+      "url": "https://cottage.host",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "dahl-inference",
+      "name": "Dahl Inference",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户注册送 1 亿 Tokens 免费额度，可调用 MiniMax M2.7 等开源模型",
+      "url": "https://inference.dahl.global",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "最高 400 美元额度",
+      "url": "https://www.databricks.com/try-databricks",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "day-ai",
+      "name": "Day AI",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "优惠码首月免费 Professional 智能体（价值 75 美元），第二个月起 75 美元/月",
+      "url": "https://day.ai/login",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户送 200 美元 CPU 沙箱算力额度",
+      "url": "https://www.daytona.io/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "deepai",
+      "name": "DeepAI",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "每天 250 Theos 免费额度，12 个模型不限量",
+      "url": "https://deepai.org/chat/ai-code",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "模型调用时触发的服务端搜索、网页抓取不再按次收费（原 ¥5/1,000 次成功请求），只按模型 Token 计费",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "200 美元免费额度，约 43000 分钟 Nova-3 转录",
+      "url": "https://deepgram.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "devsky",
+      "name": "Devsky",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "1 台 4 vCPU / 8 GB / 30 GB 虚拟机",
+      "url": "https://devsky.cloud/signup",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "一次性 $250 云沙盒计算额度，兑换后 6 个月有效",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "exaone",
+      "name": "EXAONE",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "K-EXAONE 2.5 免费 API，编程媲美 DeepSeek V4.1 Flash",
+      "url": "https://docs.exaone.ai/en/docs/overview",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "edgeone",
+      "name": "EdgeOne",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每账号每月 50 万 Tokens，9 款内置模型免 Key 调用",
+      "url": "https://pages.edgeone.ai/zh",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "免费版每月 10,000 credits，首月订阅 1 美元起",
+      "url": "https://try.elevenlabs.io/aplrst6qrcu3",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "entire",
+      "name": "Entire",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "每个账单账号一次性 100 美元 Agent 试用额度，90 天内有效或用完即止",
+      "url": "https://entire.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "entrim",
+      "name": "Entrim",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户绑卡送 10 美元 API 额度",
+      "url": "https://entrim.ai/llm-inference/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "epochal",
+      "name": "Epochal",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "学生 100 美元 API 额度，研究人员最高 1000 美元",
+      "url": "https://epochal.com/education",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "EXA50API 送 $50；双码另可叠加 $40",
+      "url": "https://dashboard.exa.ai/billing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每月 1,000 credits",
+      "url": "https://www.firecrawl.dev/signin?view=signup",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新账号 $1 免费额度；未添加付款方式时整个账户每分钟 10 次请求",
+      "url": "https://app.fireworks.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "fish-audio",
+      "name": "Fish Audio",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "S3 Pro 免费使用一个月",
+      "url": "https://fish.audio/?aff=2OVEYMN7DO4BG",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "fly-io",
+      "name": "Fly.io",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "新账号免费套餐：不绑卡得 1 美元一次性额度（7 天有效）；绑卡后每月 5 美元托管额度，按月重置",
+      "url": "https://fly.io/app/sign-up",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "fortytwo",
+      "name": "Fortytwo",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 300 万输入、100 万输出 Tokens",
+      "url": "https://engine.fortytwo.network/?model=deepseek&tier=free",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "freebuff",
+      "name": "Freebuff",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "完整模式下 DeepSeek V4.1 Flash、GLM 5.3 Flash 等多款模型不限量；受限模式每天 5 小时额度（VPN 4 小时）",
+      "url": "https://freebuff.com",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "freepi",
+      "name": "Freepi",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "Particle-1 限时无限量（CLI/桌面端）；每天 4000 credits",
+      "url": "https://freepi.ai/sign-in",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "freestyle",
+      "name": "Freestyle",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "每月200 vCPU小时、400 GiB内存小时、60000 GiB存储小时、50 GB流量",
+      "url": "https://www.freestyle.sh/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "gladia",
+      "name": "Gladia",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新号送 50 欧元转写额度",
+      "url": "https://www.gladia.io/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "google-antigravity",
+      "name": "Google Antigravity",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "$0/月；无限 Tab 补全、无限 Command 请求，Agent 使用受基础每周限额约束",
+      "url": "https://antigravity.google",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "h-company",
+      "name": "H Company",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "限时免费至 2026-12-31",
+      "url": "https://platform.hcompany.ai",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hpc-ai",
+      "name": "HPC-AI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "模型 API 上线赠送 $2 试用额度，约合 430 万输入 + 107 万输出 Tokens",
+      "url": "https://www.hpc-ai.com/model-apis",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hark",
+      "name": "Hark",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "全部功能免费开放；具体免费用量上限未公开",
+      "url": "https://hark.com/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "heybob",
+      "name": "HeyBob",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新工作区免费试用 50,000 Credits，约 100 美元，14 天",
+      "url": "https://www.heybob.ai/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "higgsfield",
+      "name": "Higgsfield",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "免费 60 秒；黑五另有付费秒数包",
+      "url": "https://higgsfield.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hive",
+      "name": "Hive",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "最高 20 美元额度（先领 5 美元，做 15 个任务再得 15 美元）",
+      "url": "https://hive.codes",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hoonify",
+      "name": "Hoonify",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "10 美元额度",
+      "url": "https://app.hoonify.ai",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "howtofix",
+      "name": "HowToFix",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "注册送 50 美元额度，不需要绑卡",
+      "url": "https://howtofix.id/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "2 vCPU / 16 GB，同时最多 8 个",
+      "url": "https://huggingface.co/spaces/launch",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hypit",
+      "name": "Hypit",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "免费版每天 1 条 Bach 1.0 Pro 视频",
+      "url": "https://hypit.ai/lab/agentsky/?new=1",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ibm",
+      "name": "IBM",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "200 美元云积分，注册后自动到账，30 天内可用",
+      "url": "https://cloud.ibm.com/registration",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号一次性赠送 1 亿 Tokens，输入与输出共用；无需付款信息",
+      "url": "https://platform.inceptionlabs.ai",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "inferx",
+      "name": "InferX",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Basic 端点输入/输出/缓存输入全 $0，上下文 262,144 Tokens",
+      "url": "https://inferx.net/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "inferaft",
+      "name": "Inferaft",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天免费 1000 万 Token（5 小时内最多 400 万），至 1 月 8 日",
+      "url": "https://inferaft.com/models/deepseek-v4.1-flash",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "infinall",
+      "name": "Infinall",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "年末活动期间免费版生成不限量、0 积分",
+      "url": "https://infinall.ai/pricing",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "instabox",
+      "name": "InstaBox",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费 1 台 4 核 8GB 云端 Linux 机器，20GB 盘，5 个快照，每月 100GB 流量",
+      "url": "https://instabox.sh/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "isaacus",
+      "name": "Isaacus",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户送 100 美元 API 额度，两个月内用完",
+      "url": "https://platform.isaacus.com/accounts/signup/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "Pro 套餐 7 天免费试用（月付 $69/席位）",
+      "url": "https://www.jasper.ai/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "jetbrains",
+      "name": "JetBrains",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "免费编程智能体 Junie Lite：GPT-6 Luna 驱动，几乎不限量",
+      "url": "https://www.jetbrains.com/junie/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "jina-ai",
+      "name": "Jina AI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新 API Key 送 1000 万 Tokens，免绑卡",
+      "url": "https://jina.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "julius-ai",
+      "name": "Julius AI",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费版每天 25 Credits，新账号送 75 Credits",
+      "url": "https://julius.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "krafton",
+      "name": "KRAFTON",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Raon-1 mini Preview API 限时免费（发布庆祝，暂不收费）",
+      "url": "https://raon-mini.krafton.ai/en",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "kado",
+      "name": "Kado",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每用户每天最多 1000 次请求、200 万 tokens",
+      "url": "https://kado.so/sign-up",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "每周 30 小时免费 GPU（双 T4），另有每周 20 小时免费 TPU",
+      "url": "https://www.kaggle.com/code",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "免费模型调用费用为 0；匿名每 IP 每小时限 200 次请求",
+      "url": "https://kilo.ai",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户送 15 元代金券，实名认证后发放，3 个月内有效",
+      "url": "https://platform.kimi.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "krisp",
+      "name": "Krisp",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号送 30 美元额度，有效期 12 个月",
+      "url": "https://developers.krisp.ai",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "landingai",
+      "name": "LandingAI",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "新账号送 1000 Credits（约 10 美元），90 天内有效",
+      "url": "https://ade.landing.ai/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新升级 Plus 含 1 个免费席位至 12 月 31 日（原价 39 美元/席位/月）；Engine 每月免费 1,000 LSU 至 12 月 31 日",
+      "url": "https://www.langchain.com/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "liberclaw",
+      "name": "LiberClaw",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费版：1 个智能体，每天约 30 条消息，500MB 存储",
+      "url": "https://app.liberclaw.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "lightvela",
+      "name": "LightVela",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "中国站新用户首单免费 1 个月启航 AI 套餐，每月含 4500 AI 积分（5 Bot、2 核 8 GB、50 GB 存储）",
+      "url": "https://lightvela.com/?ref=UPNYAUG42H",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "liveswap",
+      "name": "LiveSwap",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "新用户注册送 30 积分，X-Max 2.1 约 60 秒实时换脸",
+      "url": "https://liveswap.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "logicc",
+      "name": "Logicc",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "免费试用 7 天完整 Max 计划，到期自动结束不扣费",
+      "url": "https://app.logicc.com/register",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "loomy",
+      "name": "Loomy",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册领 5000 积分，邀请码再得永久 5000，每天登录再领 5000",
+      "url": "https://loomy.xunfei.cn/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "首次添加手机应用的那条消息最高免 20 Credits，每账号一次",
+      "url": "https://lovable.dev/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "mara",
+      "name": "MARA",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新账号送 $5 免费 API 额度，30 天内有效",
+      "url": "https://cloud.mara.com/plans",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "moss",
+      "name": "MOSS",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "注册送 30 积分，MOVA-1.1 限时免费",
+      "url": "https://platform.moss.cn/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "抢先体验期凭邀请码免费使用（官方未公布截止时间和之后的价格）",
+      "url": "https://cue.im",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "maritaca",
+      "name": "Maritaca",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "S5-free 限时免费，Token 零收费；每分钟 60 次请求，输入输出各 256K TPM",
+      "url": "https://plataforma.maritaca.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "maxlayer",
+      "name": "Maxlayer",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "新用户免费 100 美元平台额度，30 天内用完",
+      "url": "https://maxlayer.cloud/campaign/try-max",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "megaseek",
+      "name": "MegaSeek",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 1 亿 Token 免费，00:00 UTC 重置，免绑卡",
+      "url": "https://megaseek.dev/login",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "meshy",
+      "name": "Meshy",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费领 1000 积分，相当于 Pro 套餐一个月的额度",
+      "url": "https://www.meshy.ai/z-axis-awards",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每天签到领 400 积分，第 4、7 天 1000",
+      "url": "https://code.minimax.io/docs/code/account/usage",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "mistral-ai",
+      "name": "Mistral AI",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "Free mode 每月含免费用量，按模型限制每秒请求数和每分钟 Tokens（具体数值以控制台 Limits 页为准，官方未公开）",
+      "url": "https://console.mistral.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "Starter 套餐每月含 30 美元免费算力额度（含 CPU/GPU/内存，按秒计费），另含每月 1 TiB 免费网络流量",
+      "url": "https://modal.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "musicbuddy",
+      "name": "MusicBuddy",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "注册送 10000 积分，每日登录送 1000 积分",
+      "url": "https://www.musicbuddy.cn/?inviteCode=K2SMQ0",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nameocean",
+      "name": "NameOcean",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "1 核 1 GB 服务器免费 12 个月（每账号一次，须绑卡）",
+      "url": "https://www.nameocean.net/hosting/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "AI Cloud 25 美元 + Token Factory 25 美元 + Tavily 25 美元 + Toloka 50 美元额度",
+      "url": "https://dev.nebius.com/builders",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "100 个项目 × 每项目每月 100 CU 小时算力 + 1GB 存储（全账号 20GB 上限）",
+      "url": "https://neon.com/faqs/free-plan-limits-and-quotas",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "免费版每月 300 Credits，全花在 AI 调用约合 1.67 美元模型用量；不限量 Deploy Previews",
+      "url": "https://app.netlify.com/signup",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nodaroo",
+      "name": "Nodaroo",
+      "provider": "新用户免费活动",
+      "benefit": "免费云服务器：6GB 内存、50GB NVMe 硬盘",
+      "url": "https://free.nodaroo.com/invite/TYKRaL0Y3oZCHkz7MZEd-Q",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "northflank",
+      "name": "Northflank",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每月 20 美元资源",
+      "url": "https://northflank.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "学生和教师免费使用 Plus 计划（限 1 名成员）",
+      "url": "https://www.notion.com/signup",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nous-research",
+      "name": "Nous Research",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "Solar Mini 4.5 免费版输入输出免费",
+      "url": "https://portal.nousresearch.com/models",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "novita",
+      "name": "Novita",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号完成设置问卷领 100 美元促销额度；免费档默认 5 个并发沙箱（每个 2 vCPU / 4 GiB，单次最长 1 小时）",
+      "url": "https://novita.ai/console",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nscale",
+      "name": "Nscale",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户可领 $5 免费额度，按量抵扣无服务器推理调用费用；额度用完后需加卡购额续用",
+      "url": "https://console.nscale.com",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "numes",
+      "name": "Numes",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "7 款模型 $0 免费调用",
+      "url": "https://numes.ai/models",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "nutrient",
+      "name": "Nutrient",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费档每月 5 美元模型调用额度，按 Token 实际用量扣除",
+      "url": "https://www.nutrient.io/api/ai-gateway-api/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "首月 5 个席位全免，省 125 美元",
+      "url": "https://chatgpt.com/?promo_campaign=team-1-month-free#pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "openference",
+      "name": "Openference",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "GLM 免费至 12 月 4 日，DeepSeek 免费至 12 月 31 日",
+      "url": "https://www.openference.com/free-ai-api",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "oumi",
+      "name": "Oumi",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费版最高 50 美元额度，3 个月内用",
+      "url": "https://oumi.ai/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pc-place",
+      "name": "PC Place",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "每月 100 小时免费运行，1 GB 内存、10 GB 硬盘",
+      "url": "https://pc.place/free",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "parallel",
+      "name": "Parallel",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户注册送 20 美元额度，每月另有 5 美元免费额度",
+      "url": "https://platform.parallel.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "perfloop",
+      "name": "Perfloop",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "100 美元免费预算（首次连接代码托管平台后到账）",
+      "url": "https://app.perfloop.ai/signup",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "phanthywork",
+      "name": "PhanthyWork",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新用户注册送 3,000 积分，约 3 美元 Token 额度，30 天有效",
+      "url": "https://code.phanthy.com/work/activities",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "photon",
+      "name": "Photon",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号首个组织送 15 美元欢迎额度，不过期",
+      "url": "https://app.beta.photon.codes",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pirouter",
+      "name": "PiRouter",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "GPT-6.2 Sol 免费调用至 12 月 31 日，每日额度刷新",
+      "url": "https://pirouter.ai/zh/events/newyear",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费版每模型每月 1,000 万 tokens（原 500 万）",
+      "url": "https://www.pinecone.io/pricing/#plan-comparison-table",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pixai",
+      "name": "PixAI",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "每天免费生成 1 次 + 分享得 3000 Credits/天，贺卡分享一次性 30000 Credits",
+      "url": "https://pixai.art/event/christmas-2026",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "plivo",
+      "name": "Plivo",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "注册送 10 美元额度，免绑卡",
+      "url": "https://console.plivo.com/accounts/register/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pollinations",
+      "name": "Pollinations",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "完成 Quests 可赚取 Pollen；奖励额度按任务显示",
+      "url": "https://enter.pollinations.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "polyai",
+      "name": "PolyAI",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "开通按量付费送 20 美元入门额度，约可测 210 分钟通话",
+      "url": "https://poly.ai/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "prior-labs",
+      "name": "Prior Labs",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每日 500 万计算 Token；新账号前 14 天每月 2000 万，之后每月 500 万",
+      "url": "https://priorlabs.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "privatemode",
+      "name": "Privatemode",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "初始一次性 500 万 Tokens + 每月 100 万 Prompt / 100 万 Completion Tokens + 100 分钟/月语音",
+      "url": "https://portal.privatemode.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "prized",
+      "name": "Prized",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "新工作区送 30 美元额度，每人一次，免绑卡",
+      "url": "https://prized.dev",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "proofline",
+      "name": "Proofline",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新组织免费一个月托管代码评审，价值 $150",
+      "url": "https://proofline.sh/orgs/plan?offer=free_month",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "pydantic",
+      "name": "Pydantic",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每月 1000 万条 logs、spans 与 metrics（等值 20 美元）",
+      "url": "https://pydantic.dev/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "reducto",
+      "name": "Reducto",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新 Standard 账户送 $150 免费额度，约可解析 1.5 万页 r-1 或 15 万页 r-1 mini",
+      "url": "https://studio.reducto.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "regolo",
+      "name": "Regolo",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "30 天免费试用，每天 100 万 Tokens（合计约 3000 万 Tokens）",
+      "url": "https://regolo.ai/pricing/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "15 美元工作区额度（兑换后 2 个月有效）",
+      "url": "https://dashboard.render.com",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "replicas",
+      "name": "Replicas",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每个新组织 100 美元免费额度，免绑卡，无有效期",
+      "url": "https://replicas.dev/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "Pro 免费 2 个月，原价 100 美元/月",
+      "url": "https://replit.com/holiday-promo-2026",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "respan",
+      "name": "Respan",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Gemini 4 Carbon 与 Muse Ember 输入输出全免费；另有 9 款模型全免费；注册免费账号即可用，无需绑卡",
+      "url": "https://platform.respan.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "retell-ai",
+      "name": "Retell AI",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户注册送 10 美元额度，另含 20 路免费并发通话",
+      "url": "https://www.retellai.com/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "rikyu",
+      "name": "Rikyu",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册即送 3000 积分，无需绑卡（免费档仅限个人使用）",
+      "url": "https://rikyu.ai/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号注册赠送 $25 API 额度，一次性发放",
+      "url": "https://console.river.ai/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "runta",
+      "name": "Runta",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册送 50 美元试用额度，只抵用量",
+      "url": "https://runta.com/pricing/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sakana-ai",
+      "name": "Sakana AI",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "登录送 10 美元 Credits，先到先得 5,000 个账号，额度自发放起 1 个月有效",
+      "url": "https://sakana.ai/code/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sandbase",
+      "name": "SandBase",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每天 100 次免费 API 调用",
+      "url": "https://www.sandbase.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "scaledown",
+      "name": "ScaleDown",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "12 月 1 日至 31 日不限量免费；新账号另送 5000 万 tokens",
+      "url": "https://scaledown.ai/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sesame",
+      "name": "Sesame",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "移动预览版完全免费、无广告；语音会话单次上限 30 分钟，可立即重开续聊",
+      "url": "https://www.sesame.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "simular-box",
+      "name": "Simular box",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费 5,000 积分一次，约 50 小时云电脑，90 天有效",
+      "url": "https://box.simular.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "specstream",
+      "name": "SpecStream",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户 $10 额度，首 30 天可用",
+      "url": "https://specstream.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "speechmatics",
+      "name": "Speechmatics",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "100 美元免费额度，约 625 小时 Melia 1 转录",
+      "url": "https://www.speechmatics.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "Launch 免费版一次性送 30 美元额度，90 天内有效",
+      "url": "https://steel.dev",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "subquadratic",
+      "name": "Subquadratic",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "前 10,000 名用户免费送 1 亿输入 Token（价值 $5 额度，输入 $0.05/1M Tokens，输出免费）",
+      "url": "https://console.subq.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "substate",
+      "name": "Substate",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "内测期全部功能免费，前 200 个账号终身免费",
+      "url": "https://substate.dev/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "surething",
+      "name": "Surething",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "新用户 500 积分免绑卡，每月最多 5 次刷新余额至 150 积分",
+      "url": "https://surething.io/invitation?ref=M3EMY2E9&utm_source=invitation&utm_medium=copy_link&utm_campaign=copy_link",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sybil",
+      "name": "Sybil",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "全部开源模型网页对话与 API 免费至 2027 年 1 月 1 日",
+      "url": "https://sybil.com/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "systalyze",
+      "name": "Systalyze",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "注册送 $1，绑定信用卡再送 $50 API 额度，合计 $51",
+      "url": "https://console.systalyze.com/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "兑换码得 8000 积分，加免费 1000 共 9000 积分",
+      "url": "https://app.tavily.com",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "teale",
+      "name": "Teale",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "五项任务免费，原价每项 5 美元",
+      "url": "https://teale.com/scan-to-word/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "公测免费下载；模型自带，本地模型零 API 费",
+      "url": "https://macos.telegram.org/dictator",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "telnyx",
+      "name": "Telnyx",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户注册送 $25 AI 额度，可调用 Telnyx Inference 的开源模型，免绑卡",
+      "url": "https://telnyx.com/sign-up",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "thinking-machines",
+      "name": "Thinking Machines",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Inkling 2 Mini 训练与采样全免费，64K 上下文，限速",
+      "url": "https://thinkingmachines.ai/tinker",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "today-ai",
+      "name": "Today AI",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新用户注册送 3 亿 Tokens + 3 个月 Pro 权益，基础版永久免费",
+      "url": "https://todayai.cn/login?utm_source=invitation&utm_id=gtBRIuPItznp",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "token-harbor",
+      "name": "Token Harbor",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "免费档不用绑卡，DeepSeek 与 MiMo 模型免费调",
+      "url": "https://tokenharbor.ai/pricing",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ucloud-global",
+      "name": "UCloud Global",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "开发者试用送 $10 云额度，创业团队最高 $100，申请审核后到账",
+      "url": "https://www.ucloud-global.com/zh/promotion/cloud-credit-program",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "uppcoder",
+      "name": "Uppcoder",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费 1 个常驻应用 + 1 个数据库，2GB 内存，免卡不限时",
+      "url": "https://portal.uppcoder.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "upstash",
+      "name": "Upstash",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费版每月 5 小时活跃 CPU，最多 10 个并发 Box，免绑卡；内置 Claude Code、Codex、OpenCode、Cursor",
+      "url": "https://upstash.com/box",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "vlm-run",
+      "name": "VLM Run",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新账号 10 美元免费余额",
+      "url": "https://vlm.run/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "vmodel",
+      "name": "VModel",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户注册送 $3 免费调用额度",
+      "url": "https://vmodel.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "vaaya",
+      "name": "Vaaya",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 200,000 Token",
+      "url": "https://vaaya.ai/free-llm-api/key",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "valyu",
+      "name": "Valyu",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户 1,600 Credits（$10）；企业邮箱 3,200 Credits（$20）",
+      "url": "https://platform.valyu.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "隐身测试期内调用完全免费（$0/Token）；支持 1,048,576 Token 上下文与 131,072 输出上限，需绑卡激活",
+      "url": "https://vercel.com/ai-gateway/models/cat-jam",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "voyage-ai",
+      "name": "Voyage AI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每账号前 2 亿 tokens 免费：voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-3 文本嵌入，以及 rerank-3、rerank-3-lit…",
+      "url": "https://docs.voyageai.com/docs/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "wps",
+      "name": "WPS 灵犀",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每天签到领 100 智点，第 7 天起 200",
+      "url": "https://lingxi.wps.cn/signin",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "wabi",
+      "name": "Wabi",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "服务当前完全免费，无内购与订阅费；条款写明未来若推出付费功能会提前通知，目前未公布价格",
+      "url": "https://wabi.ai/download",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "wiro",
+      "name": "Wiro",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "最高 200 美元额度，一次性发放，12 个月有效",
+      "url": "https://wiro.ai/student",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "you-com",
+      "name": "You.com",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "注册先得 10 美元，确认身份后再给 90 美元（合计 100 美元）",
+      "url": "https://about.you.com/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "Professional 试用 14 天，含 1000 Tasks",
+      "url": "https://zapier.com",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "Zed Pro 免费 12 个月，含每月 10 美元 AI Token 额度、无限编辑预测与实时多人协作",
+      "url": "https://zed.dev/education",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "zro",
+      "name": "Zro",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费档每日 GLM-5.3 Flash 与 DeepSeek V4.1 Flash 额度；首月订阅 75 折",
+      "url": "https://zro.moonmath.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "agentastic",
+      "name": "agentastic",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费版 Mac IDE 加 Particle-1 免费编码",
+      "url": "https://www.agentastic.dev/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "agentphone",
+      "name": "agentphone",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新账号送 5 美元额度，够开一个号码首月加约 100 条短信",
+      "url": "https://agentphone.ai",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "antdigital",
+      "name": "antdigital",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "注册送 1000 Credits，邀请码再送 2000 Credits，共 3000",
+      "url": "https://maas.antdigital.com/invite/CWM6YUKM",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "blitz-cloud",
+      "name": "blitz.cloud",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "永久免费 5 个应用、512MB 共享内存、10GB 存储与 1 个托管数据库（含 7 天备份）",
+      "url": "https://blitz.cloud/pricing/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "bohrium",
+      "name": "bohrium",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "注册送 4000 光子，首次登录客户端再领 10,000 光子",
+      "url": "https://bohrium.com",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "daex",
+      "name": "daex",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费版每月 500 credits",
+      "url": "https://ade-app.dev/invite/VFP33EQ4",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "deapi",
+      "name": "deAPI",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户注册送 $5 免费额度，可调用 100+ 开源模型",
+      "url": "https://app.deapi.ai/register",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "defectly",
+      "name": "defectly",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "公开仓库扫描免费；新账号送 10 美元额度",
+      "url": "https://defectly.ai/pricing",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "dl",
+      "name": "dl.new",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "每周 1000 万 Tokens（按 95.5% 缓存命中折算）",
+      "url": "https://dl.new/free",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "fal",
+      "name": "fal",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "每天免登录生成 1 个 FLUX 3 Max 视频",
+      "url": "https://fal.ai/sandbox",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "freecode",
+      "name": "freecode",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "Gemini Helium 限时免费周额度，DeepSeek 4.1 Flash 每日额度",
+      "url": "https://freecode.sh",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "hey-momo",
+      "name": "hey-momo",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "登录送 5000 万 Token，报名通过再得 10 美元",
+      "url": "https://hey-momo.com/join/S3mXyu9GYzEQ06tAiYL-GmOEHMfO_N-YZqy0ajlmW68",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ima",
+      "name": "ima",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每天签到领 50 算力",
+      "url": "https://ima.qq.com/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "keenable",
+      "name": "keenable",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每月 100,000 次免费请求",
+      "url": "https://keenable.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "koigrid",
+      "name": "koigrid",
+      "provider": "API + 客户端 · 新用户免费活动",
+      "benefit": "注册送 $25 额度，7 天试用免费 2GB 内存",
+      "url": "https://koigrid.com/r/032d1bb0b7",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "lightning",
+      "name": "lightning",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "免费 4 核 16GB CPU Studio，绑卡再领 25 Credits",
+      "url": "https://platform.lightning.ai/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "openhands",
+      "name": "openhands",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "申请通过送 100 美元 OpenHands Cloud 额度",
+      "url": "https://www.openhands.dev/freetokens",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "openorange",
+      "name": "openorange",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "免费试用含模型与搜索额度",
+      "url": "https://app.openorange.ai/r/UUZVD9AP9H",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "runcomputer",
+      "name": "runcomputer",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "输入、输出每百万 Token 均为 0 美元",
+      "url": "https://runcomputer.id/models/deepseek-v4.1-flash-1214-free",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sim",
+      "name": "sim",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "Pro 14 天免费试用，绑卡开通，含 1000 到 2000 Credits",
+      "url": "https://www.sim.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "smol-machines",
+      "name": "smol machines",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "100 美元免费额度",
+      "url": "https://smolmachines.com/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "7 天 US$0；试用后每月 US$260",
+      "url": "https://x.ai/pricing",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "qiniu",
+      "name": "七牛云",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Kimi K3 Free 与 Nemotron 3 Ultra Free 输入、输出均 0 元；新用户另赠 300 万 Token 全模型资源包，一次性发放",
+      "url": "https://www.qiniu.com/ai/models",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "teleai",
+      "name": "中国电信 TeleAI",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "注册 3000 分＋每月登录 3000 分",
+      "url": "https://www.teleai.com.cn/product/teleagent",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "intern-ai-token-plan",
+      "name": "书生端砚",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "测试期间每月 10 墨点，按各模型输入、输出与缓存价格抵扣",
+      "url": "https://discovery.intern-ai.org.cn/token-plan",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "qwenwork-campaign",
+      "name": "千问办公",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "首月免费会员价值 28 元，电商认证送 98 元标准版或 2000 积分，邀请好友每人 200 积分最高 2000",
+      "url": "https://qwenwork.cn/campaign/referral/invite/DX6OCKXYGRKZHB7YN5JKMRW2BS?variant=general&utm_source=share",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "deveco-code",
+      "name": "华为 DevEco Code",
+      "provider": "客户端 / Web · 免费模型试用",
+      "benefit": "每天约 5 亿 Token 免费额度",
+      "url": "https://www.npmjs.com/package/@deveco/deveco-code",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "huaweicloud-officeace-html",
+      "name": "华为云",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册送 300 积分，免费版每天再领 50",
+      "url": "https://activity.huaweicloud.com/officeace.html",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "sensenova-token-plan",
+      "name": "商汤",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "通用积分池：5 小时窗口 12 万积分、每周窗口 120 万积分，公测免费",
+      "url": "https://www.sensenova.cn/token-plan",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "xiaohuanxiong",
+      "name": "商汤小浣熊",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册 3000＋客户端登录 3000 奖励积分；免费版每日自动发 300 积分，当天登录可保留 7 个自然日",
+      "url": "https://xiaohuanxiong.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "scnet-subject",
+      "name": "国家超算互联网",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "新用户免费领 1 亿 Tokens（默认 GLM-5.3-Flash），到账后 30 天有效",
+      "url": "https://www.scnet.cn/home/subject/double11/index.html",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "tokenrhythm-rf-tr-4s3tsh",
+      "name": "基元律动",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "￥18 Token 额度（注册实名赠送）",
+      "url": "https://tokenrhythm.studio/i/rf_tr_4S3TSH?share_id=2db48a54-f8de-40f0-94d8-ae0d1b49cdcf",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "qq-miniprogram",
+      "name": "微信云开发",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "10 亿 Token + 10 万张混元生图（申请成功后 6 个月有效，二期至 2026-12-31）",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "azure",
+      "name": "微软 Azure",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "$200，注册后 30 天内有效；另有 20+ 热门服务 12 个月免费额度、65+ 项服务长期免费",
+      "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0044p",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "autoclaw",
+      "name": "智谱 AutoClaw",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "升级并登录 2.2.0 自动得 5000 积分，约合 5000 万 Tokens，发放后 7 天内有效",
+      "url": "https://autoclaw.zhipuai.cn/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "youdao",
+      "name": "有道龙虾",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "注册 300 积分加邀请码加赠 1000，每日签到每月 3000 积分",
+      "url": "https://lobsterai.youdao.com",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "oracle",
+      "name": "甲骨文云",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "Ampere A1 Arm 每月 1,500 OCPU 小时与 9,000 GB 小时（约 2 核 12GB）；2 台 AMD 1/8 核 1GB 微型机；200GB 块存储；20GB 对象存储；2 个 Autonomous AI D…",
+      "url": "https://www.oracle.com/cloud/free/",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "baichuan-ai",
+      "name": "百川智能",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户注册送 80 元赠送金，约 1000 万 Baichuan2-Turbo Tokens，有效期 3 个月",
+      "url": "https://platform.baichuan-ai.com/",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "实名后每天 10000 次免费调用",
+      "url": "https://developer.zhihu.com/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "meoo",
+      "name": "秒悟",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "邀请好友送 5000 积分，注册再送 5000，每天登录送 2000",
+      "url": "https://meoo.com/?inviteCode=85bPUhBy",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "10086-portal",
+      "name": "移动云",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "首次领取 2500 万 Tokens，30 天内有效",
+      "url": "https://ecloud.10086.cn/portal/product/MaaS",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "longcat",
+      "name": "美团 LongCat",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "新用户实名领 1000 万 Tokens，老用户 500 万",
+      "url": "https://longcat.chat/platform/",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "cucloud-bwnnov-html",
+      "name": "联通云",
+      "provider": "客户端 / Web · 新用户免费活动",
+      "benefit": "AI 云桌面 4 核 8G + 80GB 系统盘，0 元试用 1 个月",
+      "url": "https://www.cucloud.cn/bwnnov.html",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ant-ling-open",
+      "name": "蚂蚁百灵",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新用户注册立即得 20 元 Token 消费券；历史账户完成新计费平台升级也可领一次，到账后 60 天内有效",
+      "url": "https://chat.ant-ling.com/open",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "xfyun-modelsquare",
+      "name": "讯飞",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费体验额度共 10 亿 Tokens",
+      "url": "https://maas.xfyun.cn/modelSquare/base/2628905721051136?platform=maas",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "google-prompts",
+      "name": "谷歌",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "免费版输入、输出、上下文缓存都免费，有速率限制；付费 1.50/7.50 美元每百万 Token",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-helium",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "google-expressmode",
+      "name": "谷歌云",
+      "provider": "API + 客户端 · 免费模型试用",
+      "benefit": "最长90天；Gemini 2.5系列最高10次请求/分钟，部分新模型动态限流",
+      "url": "https://console.cloud.google.com/expressmode",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "aliyun-benefit",
+      "name": "阿里云",
+      "provider": "开放 API · 新用户免费活动",
+      "benefit": "新客首购 10 元抵 20 元、50 元抵 100 元、250 元抵 500 元调用费",
+      "url": "https://www.aliyun.com/benefit/scene/ai-discount",
+      "tags": [
+        "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "modelbest-console",
+      "name": "面壁智能",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "两款模型输入输出均限时免费，不扣积分",
+      "url": "https://platform.modelbest.cn/console/docs/models",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "modelscope-register",
+      "name": "魔搭",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "CPU 环境 8 核 32G 长期免费；新用户另送 36 小时 GPU（24G 显存）",
+      "url": "https://modelscope.cn/register?inviteCode=何必呢5c31&invitorName=joneen",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "system-duo",
+      "name": "System Duo",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "每天 100 亿 Token",
+      "url": "https://app.vllm-sr.ai/keys",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
     }
   ]
 }
