@@ -1,12 +1,129 @@
 {
  "source": "jidan.si",
  "source_url": "https://jidan.si",
- "fetched_at": "2026-12-31T03:05:04Z",
- "count": 515,
- "active_count": 82,
+ "fetched_at": "2026-12-31T08:59:22Z",
+ "count": 519,
+ "active_count": 84,
  "expired_count": 0,
- "unknown_count": 433,
+ "unknown_count": 435,
  "items": [
+  {
+   "id": 682,
+   "slug": "682-opencode-crux-alpha-free",
+   "url": "https://jidan.si/free/682-opencode-crux-alpha-free",
+   "title": "OpenCode 匿名推理模型 Crux-Alpha 限时免费，1M 上下文支持图片输入",
+   "summary": "OpenCode 免费模型池新上匿名推理模型 Crux-Alpha Free，输入、输出与缓存读全免费，1M 上下文、支持图片输入和工具调用，在 OpenCode 客户端里直接选用。",
+   "benefit": "输入、输出与缓存读全免费；1M 上下文；限时免费、截止日未公布",
+   "platform": "OpenCode",
+   "category": "免费模型试用",
+   "platform_page": "https://jidan.si/p/OpenCode",
+   "offer_url": "https://opencode.ai/docs/zen/",
+   "citations": [
+    "https://opencode.ai/docs/zen/",
+    "https://opencode.ai/zen/v1/models"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "全球（美国不可用）",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球（美国不可用）"
+   ],
+   "published_at": "2026-12-31T05:00:00.000Z",
+   "updated_at": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 681,
+   "slug": "681-wechat-miniprogram-grow-phase3-1b-text-1-4b-video-tokens",
+   "url": "https://jidan.si/free/681-wechat-miniprogram-grow-phase3-1b-text-1-4b-video-tokens",
+   "title": "微信小程序成长计划三期元旦开启：10 亿 Token 加 14 亿视频 Token，DeepSeek-V4.1-Flash 可用",
+   "summary": "小程序成长计划三期 2027 年 1 月 1 日开启，文本 10 亿 Token、生图 10 万张之外新增视频模型 14 亿 Token，可用 DeepSeek-V4.1-Flash-1214 与混元 hy4，资源包申请成功后 6 个月有效。",
+   "benefit": "文本 10 亿 Token + 生图 10 万张 + 视频 14 亿 Token（申请成功后 6 个月有效）",
+   "platform": "微信云开发",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/%E5%BE%AE%E4%BF%A1%E4%BA%91%E5%BC%80%E5%8F%91",
+   "offer_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+   "citations": [
+    "https://docs.cloudbase.net/ai/ai-inspire-plan",
+    "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html"
+   ],
+   "deadline": "2027-06-30T23:59:59+08:00",
+   "expired": false,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "中国",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：中国"
+   ],
+   "published_at": "2026-12-31T05:00:00.000Z",
+   "updated_at": "2026-12-31T05:00:00.000Z"
+  },
+  {
+   "id": 680,
+   "slug": "680-system-duo-free-10b-tokens-daily-api-no-signup",
+   "url": "https://jidan.si/free/680-system-duo-free-10b-tokens-daily-api-no-signup",
+   "title": "System Duo 每天免费 100 亿 Token API，免注册免绑卡，Qwen4 35B 可用",
+   "summary": "System Duo 每天免费用 100 亿 Token 的模型 API，免注册免绑卡，Qwen4 35B 与 Muse Glimmer 1.5 30B。",
+   "benefit": "每天 100 亿 Token",
+   "platform": "System Duo",
+   "category": "免费模型试用",
+   "platform_page": "https://jidan.si/p/System%20Duo",
+   "offer_url": "https://app.vllm-sr.ai/keys",
+   "citations": [
+    "https://app.vllm-sr.ai/keys"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "开放 API",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：开放 API",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2026-12-31T03:35:00.000Z",
+   "updated_at": "2026-12-31T03:35:00.000Z"
+  },
+  {
+   "id": 679,
+   "slug": "679-workbuddy-cn-newyear-hy41-deepseek-glm53-flash-free",
+   "url": "https://jidan.si/free/679-workbuddy-cn-newyear-hy41-deepseek-glm53-flash-free",
+   "title": "WorkBuddy 中国版 Hy4.1 Flash 免费至 1 月 31 日，DeepSeek 与 GLM-5.3-Flash 至 1 月 14 日",
+   "summary": "WorkBuddy 中国版新年礼物：Hy4.1 Flash 免费至 2027 年 1 月 31 日，DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 免费至 1 月 14 日。",
+   "benefit": "3 个模型限时免费",
+   "platform": "WorkBuddy",
+   "category": "免费模型试用",
+   "platform_page": "https://jidan.si/p/WorkBuddy",
+   "offer_url": "https://www.workbuddy.cn/events/invitee/?inviteCode=v6k8jilqmd3g3fc&fromSource=invite_general",
+   "citations": [
+    "https://www.workbuddy.cn/"
+   ],
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "expired": false,
+   "bind_card": null,
+   "kind": "客户端 / Web",
+   "region": "中国",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "无需预充值",
+    "地区：中国"
+   ],
+   "published_at": "2026-12-31T03:34:00.000Z",
+   "updated_at": "2026-12-31T03:34:00.000Z"
+  },
   {
    "id": 678,
    "slug": "678-qiniu-conatus-free-extended-to-jan-31-2027",
@@ -13583,7 +13700,7 @@
    "platform": "Freestyle",
    "category": "免费试用额度",
    "platform_page": "https://jidan.si/p/Freestyle",
-   "offer_url": "https://www.freestyle.sh/pricing",
+   "offer_url": "https://dash.freestyle.sh/",
    "citations": [
     "https://www.freestyle.sh/pricing"
    ],
@@ -13598,7 +13715,7 @@
     "地区：全球"
    ],
    "published_at": "2026-10-09T13:42:06.000Z",
-   "updated_at": "2026-10-11T11:11:43.000Z"
+   "updated_at": "2026-12-31T03:46:00.000Z"
   },
   {
    "id": 57,
