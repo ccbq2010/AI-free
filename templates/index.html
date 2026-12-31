@@ -72,6 +72,27 @@
     .pf-link { display: inline-block; padding: 8px 18px; background: var(--text); color: var(--surface); font-size: .8rem; font-weight: 600; text-decoration: none; transition: background .15s, transform .15s, box-shadow .15s; border: 0; cursor: pointer; }
     .pf-link:hover { background: var(--accent); transform: translateX(2px); box-shadow: 0 2px 8px oklch(0 0 0 / .12); }
     .pf-link:visited, .platform-inner:visited .pf-link { opacity: .55; }
+    /* Events feed（优惠动态，数据源 jidan.si） */
+    .events { margin-top: clamp(28px, 4vw, 40px); }
+    .events-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--border-strong); }
+    .events-title { font-size: .95rem; font-weight: 700; letter-spacing: -.01em; }
+    .events-meta { font-size: .72rem; color: var(--text-dim); }
+    .events-meta a { color: var(--accent); text-decoration: none; }
+    .ev-list { list-style: none; display: flex; flex-direction: column; }
+    .ev { padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .ev:last-child { border-bottom: 0; }
+    .ev-title { display: block; font-size: .9rem; font-weight: 550; color: var(--text); text-decoration: none; line-height: 1.45; }
+    .ev-title:hover { color: var(--accent); text-decoration: underline; }
+    .ev-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; align-items: center; }
+    .ev-plat { font-size: .7rem; font-weight: 650; color: var(--text); }
+    .ev-tag { font-size: .68rem; color: var(--text-dim); border: 1px solid var(--border); padding: 1px 6px; white-space: nowrap; }
+    .ev-tag-ok { color: oklch(45% 0.12 150); border-color: oklch(70% 0.1 150); }
+    .ev-tag-warn { color: var(--warn); border-color: oklch(from var(--warn) 75% 0.08 h); }
+    .ev-dl { font-size: .68rem; font-weight: 650; color: var(--text-mid); margin-left: auto; white-space: nowrap; }
+    .ev-dl-urgent { color: var(--warn); }
+    .ev-more { margin-top: 12px; }
+    .ev-more summary { cursor: pointer; font-size: .78rem; color: var(--accent); padding: 8px 0; user-select: none; }
+    html[data-theme="dark"] .ev-tag-ok { color: oklch(75% 0.12 150); border-color: oklch(45% 0.08 150); }
     /* Empty state */
     .empty { padding: 40px 24px; text-align: center; color: var(--text-dim); }
     .empty-icon { font-size: 2.5rem; margin-bottom: 12px; }
@@ -134,6 +155,7 @@
   <main class="platforms" id="platformList" aria-label="平台列表">
     <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">所有平台</h2>
   </main>
+  $_events
   <noscript style="display:block;padding:24px;text-align:center;color:var(--text-mid);font-size:.9rem;border:1px dashed var(--border);margin-top:16px;">⚠️ 本页面需要 JavaScript 才能显示平台列表。请启用 JS 后刷新，或访问 <a href="qr.html" style="color:var(--accent)">分享版</a>。</noscript>
   <footer class="foot">
     <span>📌 本页更新于 $updated_at · PR via <a href="https://github.com/ccbq2010/AI-free">GitHub</a></span>

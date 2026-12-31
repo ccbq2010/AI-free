@@ -20,5 +20,8 @@ cloudflare-worker/.dev.vars
 data/expiry_report_v2.json
 data/last_scan_v2.json
 
+# 抓取缓存（jidan.si 原始页面快照，可重建）
+.cache/
+
 # WorkBuddy 助手工作区（内部状态，勿提交）
 .workbuddy/

@@ -4,7 +4,7 @@
 import json
 import html
 import argparse
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from string import Template
 
@@ -130,6 +130,98 @@ def _apply_highlights(text: str, highlights: list[str]) -> str:
     return escaped
 
 
+# ── 优惠动态（数据源：jidan.si，scripts/v2/jidan_crawl.py 每日同步） ──────
+JIDAN_FILE = ROOT / "data" / "jidan-offers.json"
+EVENT_PREVIEW = 30          # 首屏直接显示的条数，其余折叠
+CN_TZ = timezone(timedelta(hours=8))
+
+
+def _days_left(deadline_iso: str | None) -> int | None:
+    """按自然日（北京时间）算距截止还有几天；解析失败返回 None。"""
+    if not deadline_iso:
+        return None
+    try:
+        dt = datetime.fromisoformat(deadline_iso)
+    except (TypeError, ValueError):
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=CN_TZ)
+    return (dt.astimezone(CN_TZ).date() - datetime.now(CN_TZ).date()).days
+
+
+def _event_li(e: dict, days_left: int | None) -> str:
+    title = html.escape(e.get("title") or "")
+    url = html.escape(e.get("url") or "#")
+    meta = []
+    if e.get("platform"):
+        meta.append(f'<span class="ev-plat">{html.escape(e["platform"])}</span>')
+    if e.get("category"):
+        meta.append(f'<span class="ev-tag">{html.escape(e["category"])}</span>')
+    if e.get("kind"):
+        meta.append(f'<span class="ev-tag">{html.escape(e["kind"])}</span>')
+    bind = e.get("bind_card")
+    if bind == "none":
+        meta.append('<span class="ev-tag ev-tag-ok">免绑卡</span>')
+    elif bind == "required":
+        meta.append('<span class="ev-tag ev-tag-warn">需绑卡</span>')
+    if days_left is not None:
+        txt = "今天截止" if days_left == 0 else f"剩 {days_left} 天"
+        cls = "ev-dl ev-dl-urgent" if days_left <= 3 else "ev-dl"
+        meta.append(f'<span class="{cls}">{txt}</span>')
+    return (
+        f'<li class="ev"><a class="ev-title" href="{url}" target="_blank" rel="noopener">{title}</a>'
+        f'<div class="ev-meta">{"".join(meta)}</div></li>'
+    )
+
+
+def _live_events() -> list[tuple[dict, int | None]]:
+    """读取 jidan 数据，过滤过期，按发布时间倒序。"""
+    if not JIDAN_FILE.exists():
+        return []
+    try:
+        data = json.loads(JIDAN_FILE.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return []
+    live: list[tuple[dict, int | None]] = []
+    for e in data.get("items") or []:
+        if e.get("expired"):
+            continue
+        d = _days_left(e.get("deadline"))
+        if d is not None and d < 0:
+            continue
+        live.append((e, d))
+    live.sort(key=lambda t: (t[0].get("published_at") or "", t[0].get("id") or 0), reverse=True)
+    return live
+
+
+def build_events_html() -> str:
+    """渲染「最新优惠动态」区块。数据缺失时返回空字符串，不影响主站构建。"""
+    live = _live_events()
+    if not live:
+        return ""
+
+    head_li = "".join(_event_li(e, d) for e, d in live[:EVENT_PREVIEW])
+    rest = live[EVENT_PREVIEW:]
+    more = ""
+    if rest:
+        rest_li = "".join(_event_li(e, d) for e, d in rest)
+        more = (
+            f'<details class="ev-more"><summary>展开全部 {len(live)} 条优惠动态</summary>'
+            f'<ol class="ev-list">{rest_li}</ol></details>'
+        )
+    return (
+        '<section class="events" aria-label="最新优惠动态">'
+        '<div class="events-head">'
+        '<h2 class="events-title">最新优惠动态</h2>'
+        f'<span class="events-meta">共 <b>{len(live)}</b> 条 · 每日同步 · 数据源 '
+        '<a href="https://jidan.si/" target="_blank" rel="noopener">jidan.si</a></span>'
+        '</div>'
+        f'<ol class="ev-list">{head_li}</ol>'
+        f'{more}'
+        '</section>'
+    )
+
+
 def validate_referral_urls(platforms: list[dict]) -> list[str]:
     """检查含推荐码的平台，code 是否出现在 url 中。返回问题列表。"""
     from urllib.parse import unquote
@@ -172,6 +264,9 @@ def main():
     active = [p for p in platforms if p.get("status") == "active"]
     now = datetime.now().strftime("%Y年%m月%d日")
     subtitle = f"{len(active)} 个顶级 AI 平台免费额度 · 注册即领 · 每周验证更新"
+    ev_count = len(_live_events())
+    if ev_count:
+        subtitle += f" · 每日同步 {ev_count} 条优惠动态"
 
     # 推荐码一致性校验
     ref_issues = validate_referral_urls(platforms)
@@ -216,6 +311,7 @@ def main():
         subtitle=subtitle,
         _deadlines=deadlines_html,
         _featured="",  # JS-driven
+        _events=build_events_html(),
     )
     (ROOT / "index.html").write_text(html_out, encoding="utf-8")
 

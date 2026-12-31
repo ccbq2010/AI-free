@@ -157,6 +157,43 @@ jobs:
           echo "::error::活动页快照提交失败，基线未更新"
           exit 1
 
+      - name: Crawl jidan.si offers (daily)
+        if: always()
+        run: |
+          # 退出码约定：0=成功 2=运行错误（非零即失败，不再 continue-on-error）
+          set +e
+          python scripts/v2/jidan_crawl.py --workers 5 2>&1 | tee /tmp/jidan-crawl.log
+          code=${PIPESTATUS[0]}
+          if [ "$code" -ne 0 ]; then
+            echo "::error::jidan.si 优惠抓取失败（exit=$code），本轮沿用旧数据"
+            exit 1
+          fi
+          exit 0
+
+      - name: Commit jidan offers if changed
+        if: always()
+        run: |
+          git checkout main 2>/dev/null || git checkout -B main origin/main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain data/jidan-offers.json)" ]; then
+            echo "优惠数据无变化，跳过提交"
+            exit 0
+          fi
+          git add data/jidan-offers.json
+          git commit -m "chore(jidan): update offers feed [skip ci]"
+          for i in 1 2 3; do
+            if git fetch origin main && git rebase origin/main && git push origin main; then
+              echo "优惠数据已提交（第 ${i} 次尝试成功）"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "第 ${i} 次推送失败，5s 后重试"
+            sleep 5
+          done
+          echo "::error::优惠数据提交失败，本轮新数据未落地"
+          exit 1
+
       - name: Upload v2 scan report
         if: always()
         uses: actions/upload-artifact@v4
