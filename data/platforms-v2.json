@@ -5678,5 +5678,49 @@
     "verified_at": "2026-12-31",
     "tier": "normal",
     "source": "jidan"
+  },
+  {
+    "id": "bosagent",
+    "name": "BosAgent",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "合计 10500 积分",
+    "benefit_highlight": [],
+    "url": "https://bosagent.cn/i/VB48Z7D5",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": "2027-01-14",
+    "deadline_iso": "2027-01-14",
+    "deadline_kind": "date",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-01 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：BosAgent 跨年送 10000 积分可用 GPT-6.3 Astra，新人合计 10500 分｜详情 https://jidan.si/free/684-bosagent-newyear-10000-credits-gpt-6-3-astra",
+    "verified_at": "2027-01-01",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "provider": "开放 API · 免费模型试用",
+    "benefit": "Decider v1.3 与 Decider Flash v1.3 免费调用，输入输出均 $0",
+    "benefit_highlight": [],
+    "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+    "tags": [
+      "免费模型试用"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-01 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Perplexity Decider v1.3 判定模型上线，OpenRouter 免费调用｜详情 https://jidan.si/free/293-perplexity-decider-v13-free-openrouter-week",
+    "verified_at": "2027-01-01",
+    "tier": "normal",
+    "source": "jidan"
   }
 ]

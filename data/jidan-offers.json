@@ -1,12 +1,189 @@
 {
  "source": "jidan.si",
  "source_url": "https://jidan.si",
- "fetched_at": "2026-12-31T08:59:22Z",
- "count": 519,
- "active_count": 84,
+ "fetched_at": "2027-01-01T09:20:18Z",
+ "count": 477,
+ "active_count": 41,
  "expired_count": 0,
- "unknown_count": 435,
+ "unknown_count": 436,
  "items": [
+  {
+   "id": 688,
+   "slug": "688-perplexity-computer-github-verify-free-25-usd-pro-max-50-jan31",
+   "url": "https://jidan.si/free/688-perplexity-computer-github-verify-free-25-usd-pro-max-50-jan31",
+   "title": "Perplexity Computer 验证 GitHub 送额度：免费账号 25 美元、Pro/Max 50 美元，至 1 月 31 日",
+   "summary": "验证至少 90 天的 GitHub 账号领 Perplexity Computer 额度：免费账号得 25 美元（限 Light 模式），Pro/Max 订阅者得 50 美元，活动至 1 月 31 日。",
+   "benefit": "免费账号 25 美元；Pro/Max 50 美元",
+   "platform": "Perplexity",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/Perplexity",
+   "offer_url": "https://www.perplexity.ai/auth/computer/github-trial",
+   "citations": [
+    "https://x.com/perplexitydevs/status/2138692807464558655",
+    "https://x.com/perplexitydevs/status/2138692819573527014",
+    "https://x.com/AravSrinivas/status/2138695488929145283",
+    "https://www.perplexity.ai/auth/computer/github-trial"
+   ],
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "expired": false,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-01T08:01:16.000Z",
+   "updated_at": "2027-01-01T08:01:16.000Z"
+  },
+  {
+   "id": 687,
+   "slug": "687-huawei-codearts-daily-checkin-50-register-300-credits-feb-2027",
+   "url": "https://jidan.si/free/687-huawei-codearts-daily-checkin-50-register-300-credits-feb-2027",
+   "title": "华为云码道 CodeArts 免费版每日签到 50 积分延期至 2 月 28 日，新用户注册送 300 积分",
+   "summary": "华为云码道 CodeArts 每日签到和新用户注册积分活动延期至 2027 年 2 月 28 日：免费体验版每天签到 50 积分，新用户注册送 300 积分，可跑 GLM-5.3、DeepSeek-V4.1-Flash 等模型。",
+   "benefit": "免费体验版每日签到 50 积分；新用户注册 300 积分，活动至 2 月 28 日",
+   "platform": "华为云",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/%E5%8D%8E%E4%B8%BA%E4%BA%91",
+   "offer_url": "https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&sourcead=dmzntgwlb1&invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c",
+   "citations": [
+    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
+   ],
+   "deadline": "2027-02-28T23:59:59+08:00",
+   "expired": false,
+   "bind_card": null,
+   "kind": "客户端 / Web",
+   "region": "华为云国内站",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "地区：华为云国内站"
+   ],
+   "published_at": "2027-01-01T05:00:38.000Z",
+   "updated_at": "2027-01-01T05:00:38.000Z"
+  },
+  {
+   "id": 686,
+   "slug": "686-google-skills-gear-35-monthly-learning-credits",
+   "url": "https://jidan.si/free/686-google-skills-gear-35-monthly-learning-credits",
+   "title": "谷歌 Google Skills 每月免费 35 学分做 AI 与云实训实验，加入 GEAR 自动到账",
+   "summary": "加入谷歌 GEAR 计划或开通 Google Skills 免费 Starter 套餐，每月自动到账 35 学分，可免费启动课程与实训实验。",
+   "benefit": "每月 35 学分",
+   "platform": "谷歌",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/%E8%B0%B7%E6%AD%8C",
+   "offer_url": "https://developers.google.com/program/gear",
+   "citations": [
+    "https://developers.google.com/program/gear",
+    "https://support.google.com/qwiklabs/answer/9139481"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2026-12-31T17:00:00.000Z",
+   "updated_at": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "id": 685,
+   "slug": "685-workbuddy-international-newyear-flash-models-daily-free",
+   "url": "https://jidan.si/free/685-workbuddy-international-newyear-flash-models-daily-free",
+   "title": "WorkBuddy 国际版 Hy4.1 Flash 免费至 1 月 31 日，DeepSeek 与 GLM-5.3-Flash 每日免费额度至 1 月 14 日",
+   "summary": "WorkBuddy 国际版新年福利：Hy4.1 Flash 每日免费额度至 2027 年 1 月 31 日，DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 至 1 月 14 日。",
+   "benefit": "3 个模型每日免费额度",
+   "platform": "WorkBuddy",
+   "category": "免费模型试用",
+   "platform_page": "https://jidan.si/p/WorkBuddy",
+   "offer_url": "https://www.workbuddy.ai/",
+   "citations": [
+    "https://x.com/WorkBuddy_AI/status/2138551462989082697",
+    "https://www.workbuddy.ai/"
+   ],
+   "deadline": "2027-01-31T23:59:59+08:00",
+   "expired": false,
+   "bind_card": null,
+   "kind": "客户端 / Web",
+   "region": "全球（国际版）",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "无需预充值",
+    "地区：全球（国际版）"
+   ],
+   "published_at": "2026-12-31T17:00:00.000Z",
+   "updated_at": "2026-12-31T17:00:00.000Z"
+  },
+  {
+   "id": 684,
+   "slug": "684-bosagent-newyear-10000-credits-gpt-6-3-astra",
+   "url": "https://jidan.si/free/684-bosagent-newyear-10000-credits-gpt-6-3-astra",
+   "title": "BosAgent 跨年送 10000 积分可用 GPT-6.3 Astra，新人合计 10500 分",
+   "summary": "BosAgent 跨年送 10000 积分可用 GPT-6.3 Astra，新人绑定 500 分合计 10500 分，1 月 14 日截止。",
+   "benefit": "合计 10500 积分",
+   "platform": "BosAgent",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/BosAgent",
+   "offer_url": "https://bosagent.cn/i/VB48Z7D5",
+   "citations": [
+    "https://bosagent.cn/i/VB48Z7D5"
+   ],
+   "deadline": "2027-01-14T23:59:59+08:00",
+   "expired": false,
+   "bind_card": null,
+   "kind": "客户端 / Web",
+   "region": "中国",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "无需预充值",
+    "地区：中国"
+   ],
+   "published_at": "2026-12-31T12:05:00.000Z",
+   "updated_at": "2026-12-31T12:05:00.000Z"
+  },
+  {
+   "id": 683,
+   "slug": "683-zcode-newyear-100m-glm-5-4-tokens-1231",
+   "url": "https://jidan.si/free/683-zcode-newyear-100m-glm-5-4-tokens-1231",
+   "title": "ZCode 新年送 1 亿 GLM-5.4 Token，12 月 31 日 21 点应用内领取",
+   "summary": "ZCode 新年送 1 亿 GLM-5.4 Token：北京时间 12 月 31 日 21:00 应用内弹窗领取，领完为止，1 月 4 日 9:00 前使用。",
+   "benefit": "1 亿 GLM-5.4 Token",
+   "platform": "智谱",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/%E6%99%BA%E8%B0%B1",
+   "offer_url": "https://zcode.z.ai",
+   "citations": [
+    "https://x.com/ZCode_ai/status/2138565307786830105",
+    "https://zcode.z.ai"
+   ],
+   "deadline": "2027-01-04T23:59:59+08:00",
+   "expired": false,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2026-12-31T11:50:00.000Z",
+   "updated_at": "2026-12-31T11:50:00.000Z"
+  },
   {
    "id": 682,
    "slug": "682-opencode-crux-alpha-free",
@@ -330,36 +507,6 @@
    "updated_at": "2026-12-30T05:00:00.000Z"
   },
   {
-   "id": 671,
-   "slug": "671-pirouter-newyear-gpt-62-sol-free-dec2026",
-   "url": "https://jidan.si/free/671-pirouter-newyear-gpt-62-sol-free-dec2026",
-   "title": "PiRouter 新年免费三天：GPT-6.2 Sol 零余额免费调 API 至 12 月 31 日",
-   "summary": "PiRouter 新年活动：12 月 29 日至 31 日 GPT-6.2 Sol 对所有登录用户免费开放，零余额可调，640K 上下文，每日额度刷新。",
-   "benefit": "GPT-6.2 Sol 免费调用至 12 月 31 日，每日额度刷新",
-   "platform": "PiRouter",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/PiRouter",
-   "offer_url": "https://pirouter.ai/zh/events/newyear",
-   "citations": [
-    "https://pirouter.ai/zh/events/newyear",
-    "https://pirouter.ai/zh/models/openai/gpt-6.2-sol-free"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-30T02:02:00.000Z",
-   "updated_at": "2026-12-30T02:02:00.000Z"
-  },
-  {
    "id": 670,
    "slug": "670-openai-codex-fifth-holiday-quota-reset-dec2026",
    "url": "https://jidan.si/free/670-openai-codex-fifth-holiday-quota-reset-dec2026",
@@ -386,32 +533,6 @@
    ],
    "published_at": "2026-12-30T02:02:00.000Z",
    "updated_at": "2026-12-30T02:02:00.000Z"
-  },
-  {
-   "id": 669,
-   "slug": "669-alibabacloud-global-token-plan-newuser-half-price",
-   "url": "https://jidan.si/free/669-alibabacloud-global-token-plan-newuser-half-price",
-   "title": "阿里云国际站 Token Plan 新客半价，Lite 3 美元调 Qwen4-Max",
-   "summary": "阿里云国际站 Token Plan 个人版新客半价：Lite 每月 3 美元给 2 万 Credits，Essential 每月 5 美元给 4.5 万 Credits，可调 Qwen4-Max、DeepSeek V4.1 Flash 与 GLM-5.4，优惠至北京时间 2027 年 1 月 1 日 00:00。",
-   "benefit": "新客 Lite 3 美元/月、Essential 5 美元/月（原价 6/10 美元）",
-   "platform": "阿里云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E9%98%BF%E9%87%8C%E4%BA%91",
-   "offer_url": "https://modelstudio.console.alibabacloud.com/ap-southeast-1/subscription/token-plan/personal",
-   "citations": [
-    "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "新加坡地域（全球部署）",
-   "chips": [
-    "方式：开放 API",
-    "地区：新加坡地域（全球部署）"
-   ],
-   "published_at": "2026-12-29T20:00:00.000Z",
-   "updated_at": "2026-12-29T20:00:00.000Z"
   },
   {
    "id": 668,
@@ -1275,34 +1396,6 @@
    "updated_at": "2026-12-25T14:05:00.000Z"
   },
   {
-   "id": 638,
-   "slug": "638-zapier-december-free-account-professional-trial-14-day",
-   "url": "https://jidan.si/free/638-zapier-december-free-account-professional-trial-14-day",
-   "title": "Zapier 免费账号 12 月登录送 Professional 试用 14 天，含 1000 Tasks",
-   "summary": "2026 年 12 月，Zapier 每个免费账号登录即自动开启 Professional 试用：12 月 17 日至 31 日开始的试用为 14 天、含 1000 Tasks，免绑卡，结束自动回免费版不扣费。",
-   "benefit": "Professional 试用 14 天，含 1000 Tasks",
-   "platform": "Zapier",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/Zapier",
-   "offer_url": "https://zapier.com",
-   "citations": [
-    "https://help.zapier.com/hc/en-us/articles/8496197192461-Get-started-with-your-free-Zapier-trial"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-25T14:05:00.000Z",
-   "updated_at": "2026-12-25T14:05:00.000Z"
-  },
-  {
    "id": 636,
    "slug": "636-chatgpt-business-free-trial-one-month-promo-code",
    "url": "https://jidan.si/free/636-chatgpt-business-free-trial-one-month-promo-code",
@@ -1358,64 +1451,6 @@
    ],
    "published_at": "2026-12-25T11:05:00.000Z",
    "updated_at": "2026-12-25T11:05:00.000Z"
-  },
-  {
-   "id": 634,
-   "slug": "634-lovable-mobile-app-first-message-20-free-credits-dec2026",
-   "url": "https://jidan.si/free/634-lovable-mobile-app-first-message-20-free-credits-dec2026",
-   "title": "Lovable 首次给项目加手机应用最高免 20 Credits，免费版可用至 12 月 31 日",
-   "summary": "Lovable 12 月活动：第一次让它给项目加上原生手机应用的那条消息最高免 20 Credits，免费版也能用，每账号一次，至 12 月 31 日 23:59（中欧时间）。",
-   "benefit": "首次添加手机应用的那条消息最高免 20 Credits，每账号一次",
-   "platform": "Lovable",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/Lovable",
-   "offer_url": "https://lovable.dev/",
-   "citations": [
-    "https://docs.lovable.dev/promotions/mobile-app-promo-december",
-    "https://lovable.dev/pricing"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-25T10:54:24.000Z",
-   "updated_at": "2026-12-25T10:54:24.000Z"
-  },
-  {
-   "id": 633,
-   "slug": "633-pixai-christmas-daily-free-generation-share-credits-2026",
-   "url": "https://jidan.si/free/633-pixai-christmas-daily-free-generation-share-credits-2026",
-   "title": "PixAI 圣诞活动每天免费生成 1 次，分享作品每天得 3000 Credits",
-   "summary": "PixAI 圣诞活动到 12 月 31 日：每天用圣诞模板免费生成 1 次，当天首次分享作品得 3000 Credits，发布并分享圣诞贺卡再一次性得 30000 Credits。",
-   "benefit": "每天免费生成 1 次 + 分享得 3000 Credits/天，贺卡分享一次性 30000 Credits",
-   "platform": "PixAI",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/PixAI",
-   "offer_url": "https://pixai.art/event/christmas-2026",
-   "citations": [
-    "https://blog.pixai.art/en/pixai-christmas-2026-how-to-play/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-25T05:00:00.000Z",
-   "updated_at": "2026-12-25T05:00:00.000Z"
   },
   {
    "id": 632,
@@ -1503,34 +1538,6 @@
    ],
    "published_at": "2026-12-24T23:05:00.000Z",
    "updated_at": "2026-12-24T23:05:00.000Z"
-  },
-  {
-   "id": 629,
-   "slug": "629-h-company-hover-free-until-dec-31",
-   "url": "https://jidan.si/free/629-h-company-hover-free-until-dec-31",
-   "title": "H Company Hover 限时免费至 12 月 31 日：语音操控 Mac 的 Holo4 27B 桌面助手",
-   "summary": "H Company 开源桌面助手 Hover 限时免费至 12 月 31 日，注册账号即可在 Apple Silicon Mac 上用语音或文字让 Holo4 27B 看屏幕、点击和输入，跨应用完成重复操作。",
-   "benefit": "限时免费至 2026-12-31",
-   "platform": "H Company",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/H%20Company",
-   "offer_url": "https://platform.hcompany.ai",
-   "citations": [
-    "https://hcompany.ai/hover",
-    "https://github.com/hcompai/hover"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "全球（Apple Silicon Mac）",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "地区：全球（Apple Silicon Mac）"
-   ],
-   "published_at": "2026-12-24T14:05:00.000Z",
-   "updated_at": "2026-12-24T14:05:00.000Z"
   },
   {
    "id": 628,
@@ -1711,35 +1718,6 @@
    "updated_at": "2026-12-23T22:48:42.000Z"
   },
   {
-   "id": 621,
-   "slug": "621-openrouter-inworld-realtime-tts-stt-free-dec31",
-   "url": "https://jidan.si/free/621-openrouter-inworld-realtime-tts-stt-free-dec31",
-   "title": "OpenRouter 限时免费 Inworld 实时语音 API：TTS-2 与 STT-1.5 至 12 月 31 日",
-   "summary": "Inworld 的三个实时语音模型在 OpenRouter 限时免费：TTS-2 与 TTS-2 Flash 流式合成语音，STT-1.5 流式转写。免费到 12 月 31 日，走 Realtime WebSocket 接入。",
-   "benefit": "三个实时语音模型免费调用至 12 月 31 日",
-   "platform": "OpenRouter",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/OpenRouter",
-   "offer_url": "https://openrouter.ai/inworld",
-   "citations": [
-    "https://openrouter.ai/inworld",
-    "https://openrouter.ai/inworld/inworld-stt-1.5-realtime:free",
-    "https://openrouter.ai/docs/guides/overview/multimodal/realtime"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "全球（EU 区域内路由暂不支持）",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "地区：全球（EU 区域内路由暂不支持）"
-   ],
-   "published_at": "2026-12-23T17:00:24.000Z",
-   "updated_at": "2026-12-23T17:00:24.000Z"
-  },
-  {
    "id": 620,
    "slug": "620-antinuous-pro-1-week-free-trial",
    "url": "https://jidan.si/free/620-antinuous-pro-1-week-free-trial",
@@ -1912,35 +1890,6 @@
    "updated_at": "2026-12-22T03:05:00.000Z"
   },
   {
-   "id": 612,
-   "slug": "612-kiro-holiday-10000-bonus-credits-dec31",
-   "url": "https://jidan.si/free/612-kiro-holiday-10000-bonus-credits-dec31",
-   "title": "Kiro 圣诞送 10000 积分：订阅付费套餐即得，值 400 美元",
-   "summary": "亚马逊 Kiro 圣诞福利：12 月 31 日前订阅付费套餐送 10000 积分，值 400 美元，可调 Opus 5.5；中国大陆、香港、新加坡等地区排除。",
-   "benefit": "订阅付费套餐送 10000 积分，值 400 美元",
-   "platform": "Kiro",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/Kiro",
-   "offer_url": "https://kiro.dev/pricing/",
-   "citations": [
-    "https://kiro.dev/2026/holiday-terms/",
-    "https://kiro.dev/pricing/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "部分地区（中国大陆、香港、新加坡等排除）",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：部分地区（中国大陆、香港、新加坡等排除）"
-   ],
-   "published_at": "2026-12-22T00:39:00.000Z",
-   "updated_at": "2026-12-22T00:39:00.000Z"
-  },
-  {
    "id": 611,
    "slug": "611-openhands-cloud-100-usd-credits-apply",
    "url": "https://jidan.si/free/611-openhands-cloud-100-usd-credits-apply",
@@ -2088,34 +2037,6 @@
    "updated_at": "2026-12-21T08:08:00.000Z"
   },
   {
-   "id": 605,
-   "slug": "605-chatgpt-business-buy-one-get-one-free-hubspot-startups",
-   "url": "https://jidan.si/free/605-chatgpt-business-buy-one-get-one-free-hubspot-startups",
-   "title": "ChatGPT Business 年付买一送一：免费席位送满 12 个月",
-   "summary": "OpenAI 与 HubSpot 联合套餐：免费完成两步注册通过 HubSpot for Startups 资格，ChatGPT Business 年付标准席位买一送一，免费席位送满 12 个月，12 月 31 日前领取。",
-   "benefit": "年付标准席位买一送一送 12 个月，HubSpot 两步注册免费",
-   "platform": "OpenAI",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/OpenAI",
-   "offer_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
-   "citations": [
-    "https://offers.hubspot.com/gtm-tech-stack-2026"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-21T06:01:00.000Z",
-   "updated_at": "2026-12-21T06:22:00.000Z"
-  },
-  {
    "id": 604,
    "slug": "604-lightning-ai-free-cpu-studio-25-credits",
    "url": "https://jidan.si/free/604-lightning-ai-free-cpu-studio-25-credits",
@@ -2144,34 +2065,6 @@
    ],
    "published_at": "2026-12-21T05:55:00.000Z",
    "updated_at": "2026-12-21T05:55:00.000Z"
-  },
-  {
-   "id": 603,
-   "slug": "603-hubspot-christmas-ai-gtm-stack-startups",
-   "url": "https://jidan.si/free/603-hubspot-christmas-ai-gtm-stack-startups",
-   "title": "HubSpot 圣诞 AI 套餐包：创业公司领 ElevenLabs 12 个月免费加 AWS 5000 美元",
-   "summary": "HubSpot 圣诞 AI GTM 套餐包：两步免费注册通过 HubSpot for Startups 资格，即可领 ElevenLabs 12 个月免费、AWS 5000 美元、ChatGPT Business 买一送一等一整包权益，12 月 31 日前申请，不用绑卡。",
-   "benefit": "HubSpot 一折加最高 10000 Credits，含 ElevenLabs 12 个月免费、AWS 5000 美元等",
-   "platform": "hubspot",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/hubspot",
-   "offer_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
-   "citations": [
-    "https://offers.hubspot.com/gtm-tech-stack-2026"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-21T05:39:00.000Z",
-   "updated_at": "2026-12-21T06:22:00.000Z"
   },
   {
    "id": 602,
@@ -2920,63 +2813,6 @@
    "updated_at": "2026-12-17T05:00:00.000Z"
   },
   {
-   "id": 573,
-   "slug": "573-scnet-maas-newuser-first-order-100m-tokens-dec31",
-   "url": "https://jidan.si/free/573-scnet-maas-newuser-first-order-100m-tokens-dec31",
-   "title": "国家超算互联网新客首单 0.1 元秒 DeepSeek V4.1 Flash 1 亿 Token，注册再送 1000 万",
-   "summary": "国家超算互联网 MaaS 特惠专场首单包扩至 6 款：新注册用户免费领 1000 万 GLM-5.3-Flash Token，首单 0.1 元可选 DeepSeek-V4.1-Flash-1017 或 261214 版 1 亿 Token 量包，活动至 12 月 31 日，Token 到账后 30 天有效。",
-   "benefit": "注册送 1000 万 Token；首单 0.1 元购最高 1 亿 Token（原价 ¥25.00）",
-   "platform": "国家超算互联网",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E5%9B%BD%E5%AE%B6%E8%B6%85%E7%AE%97%E4%BA%92%E8%81%94%E7%BD%91",
-   "offer_url": "https://www.scnet.cn/home/subject/maas/index.html",
-   "citations": [
-    "https://www.scnet.cn/home/subject/maas/index.html",
-    "https://www.scnet.cn/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "中国大陆",
-   "chips": [
-    "方式：开放 API",
-    "无需预充值",
-    "地区：中国大陆"
-   ],
-   "published_at": "2026-12-17T02:00:00.000Z",
-   "updated_at": "2026-12-17T02:00:00.000Z"
-  },
-  {
-   "id": 572,
-   "slug": "572-replit-pro-two-months-free-business-email",
-   "url": "https://jidan.si/free/572-replit-pro-two-months-free-business-email",
-   "title": "Replit Pro 企业邮箱新注册免费 2 个月，免绑卡至 12 月 31 日",
-   "summary": "Replit 节日活动：12 月 31 日前用企业邮箱新注册并验证，Pro 免费 2 个月（原价每月 100 美元），免绑卡，含 10 个并行 Agent 任务和 15 位协作者。",
-   "benefit": "Pro 免费 2 个月，原价 100 美元/月",
-   "platform": "Replit",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/Replit",
-   "offer_url": "https://replit.com/holiday-promo-2026",
-   "citations": [
-    "https://replit.com/holiday-promo-2026",
-    "https://docs.replit.com/help/pricing-and-plans"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-16T19:58:00.000Z",
-   "updated_at": "2026-12-16T19:58:00.000Z"
-  },
-  {
    "id": 571,
    "slug": "571-volcengine-ecs-ai-app-first-year-89",
    "url": "https://jidan.si/free/571-volcengine-ecs-ai-app-first-year-89",
@@ -3116,34 +2952,6 @@
    "updated_at": "2026-12-16T05:02:00.000Z"
   },
   {
-   "id": 565,
-   "slug": "565-huawei-codearts-daily-checkin-50-register-300-credits",
-   "url": "https://jidan.si/free/565-huawei-codearts-daily-checkin-50-register-300-credits",
-   "title": "华为云码道 CodeArts 免费版每日签到 50 积分，新用户注册送 300 积分至 12 月 31 日",
-   "summary": "华为云码道 CodeArts 新规则：免费体验版每日签到 50 积分，新用户注册送 300 积分，活动至 12 月 31 日。",
-   "benefit": "免费体验版每日签到 50 积分；新用户注册 300 积分",
-   "platform": "华为云",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E5%8D%8E%E4%B8%BA%E4%BA%91",
-   "offer_url": "https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&sourcead=dmzntgwlb1&invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c",
-   "citations": [
-    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "华为云国内站",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "地区：华为云国内站"
-   ],
-   "published_at": "2026-12-16T01:50:01.000Z",
-   "updated_at": "2026-12-16T01:50:01.000Z"
-  },
-  {
    "id": 564,
    "slug": "564-devin-swe-21-pro-max-teams-free",
    "url": "https://jidan.si/free/564-devin-swe-21-pro-max-teams-free",
@@ -3202,32 +3010,6 @@
    ],
    "published_at": "2026-12-15T20:05:00.000Z",
    "updated_at": "2026-12-15T20:05:00.000Z"
-  },
-  {
-   "id": 561,
-   "slug": "561-github-copilot-automatic-adaptive-code-review-30-off-dec2026",
-   "url": "https://jidan.si/free/561-github-copilot-automatic-adaptive-code-review-30-off-dec2026",
-   "title": "GitHub Copilot 自动代码审查 7 折：Adaptive 级别用量减免 30% 至年底",
-   "summary": "2026 年 12 月 31 日前，GitHub Copilot 自动触发的 Adaptive 级别代码审查，用量先减 30% 再计费，无需报名、自动生效。",
-   "benefit": "自动 Adaptive 审查用量 7 折（减免 30%）",
-   "platform": "GitHub",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/GitHub",
-   "offer_url": "https://github.com/settings/copilot/code_review",
-   "citations": [
-    "https://docs.github.com/en/site-policy/promotional-discount-terms/copilot-code-review-holiday-promotion-2026"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-15T17:15:00.000Z",
-   "updated_at": "2026-12-15T17:15:00.000Z"
   },
   {
    "id": 560,
@@ -3289,65 +3071,6 @@
    ],
    "published_at": "2026-12-15T12:37:29.000Z",
    "updated_at": "2026-12-15T12:37:29.000Z"
-  },
-  {
-   "id": 558,
-   "slug": "558-langsmith-plus-free-seat-engine-1000-lsu-year-end",
-   "url": "https://jidan.si/free/558-langsmith-plus-free-seat-engine-1000-lsu-year-end",
-   "title": "LangSmith Plus 新用户免费用到年底，Engine 每月免费 1,000 LSU",
-   "summary": "LangSmith 新用户活动：新升级 Plus 含 1 个免费席位至 12 月 31 日（原价 39 美元/月），Engine 每月再免费 1,000 LSU，可试用 Agent 追踪、评测与自动排查。",
-   "benefit": "新升级 Plus 含 1 个免费席位至 12 月 31 日（原价 39 美元/席位/月）；Engine 每月免费 1,000 LSU 至 12 月 31 日",
-   "platform": "LangChain",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/LangChain",
-   "offer_url": "https://www.langchain.com/pricing",
-   "citations": [
-    "https://www.langchain.com/blog/langsmith-managed-agents",
-    "https://docs.langchain.com/langsmith/changelog",
-    "https://www.langchain.com/pricing"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-15T05:02:00.000Z",
-   "updated_at": "2026-12-15T05:02:00.000Z"
-  },
-  {
-   "id": 556,
-   "slug": "556-workbuddy-deepseek-v41-flash-1214-free-dec-31",
-   "url": "https://jidan.si/free/556-workbuddy-deepseek-v41-flash-1214-free-dec-31",
-   "title": "WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 版免费至 12 月 31 日",
-   "summary": "WorkBuddy 国际版 DeepSeek-V4.1-Flash-1214 免费期延长至 12 月 31 日，登录后在模型列表选用即可。",
-   "benefit": "DeepSeek V4.1 Flash 1214 版免费至 12 月 31 日",
-   "platform": "WorkBuddy",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/WorkBuddy",
-   "offer_url": "https://www.workbuddy.ai/",
-   "citations": [
-    "https://x.com/WorkBuddy_AI/status/2132550219271479469",
-    "https://www.workbuddy.ai/",
-    "https://api-docs.deepseek.com/zh-cn/news/news261214/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-14T23:00:14.000Z",
-   "updated_at": "2026-12-14T23:00:14.000Z"
   },
   {
    "id": 555,
@@ -3938,36 +3661,6 @@
    ],
    "published_at": "2026-12-11T08:10:00.000Z",
    "updated_at": "2026-12-11T08:10:00.000Z"
-  },
-  {
-   "id": 533,
-   "slug": "533-asari-ai-new-user-20-usd-free-credits",
-   "url": "https://jidan.si/free/533-asari-ai-new-user-20-usd-free-credits",
-   "title": "Asari AI 新用户送 20 美元额度：500+ Tokens/秒调 DeepSeek V4.1 Flash",
-   "summary": "Asari AI 新用户注册送 20 美元推理额度，Google 邮箱登录免绑卡，12 月 31 日前可领，可调 500+ Tokens/秒的 DeepSeek V4.1 Flash。",
-   "benefit": "20 美元免费推理额度，约 1400 万输出 Tokens",
-   "platform": "Asari AI",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/Asari%20AI",
-   "offer_url": "https://platform.asari.ai",
-   "citations": [
-    "https://asari.ai/",
-    "https://asari.ai/pricing"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-11T06:50:41.000Z",
-   "updated_at": "2026-12-11T06:50:41.000Z"
   },
   {
    "id": 532,
@@ -4571,34 +4264,6 @@
    "updated_at": "2026-12-08T06:57:26.000Z"
   },
   {
-   "id": 508,
-   "slug": "508-aws-quick-plus-sellers-free-12-months",
-   "url": "https://jidan.si/free/508-aws-quick-plus-sellers-free-12-months",
-   "title": "AWS Quick Plus 免费 12 个月：亚马逊卖家主账号可领，含 10 个成员名额",
-   "summary": "亚马逊卖家主账号免费领 12 个月 AWS Quick Plus，含 10 个成员名额，最高价值 2640 美元，2026 年 12 月 31 日前领取。",
-   "benefit": "Quick Plus 免费 12 个月，最高价值 2640 美元",
-   "platform": "AWS",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/AWS",
-   "offer_url": "https://quick.aws.com/sn?offer_type=sp-quick-promo",
-   "citations": [
-    "https://aws.amazon.com/cn/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "全球（亚马逊卖家主账号）",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：全球（亚马逊卖家主账号）"
-   ],
-   "published_at": "2026-12-08T05:06:13.000Z",
-   "updated_at": "2026-12-08T05:06:13.000Z"
-  },
-  {
    "id": 503,
    "slug": "503-conductor-muse-ember-free-local-workspace",
    "url": "https://jidan.si/free/503-conductor-muse-ember-free-local-workspace",
@@ -4979,34 +4644,6 @@
    "updated_at": "2026-12-05T19:59:00.000Z"
   },
   {
-   "id": 487,
-   "slug": "487-aliyun-wanxiaozhi-ai-website-newuser-15yuan",
-   "url": "https://jidan.si/free/487-aliyun-wanxiaozhi-ai-website-newuser-15yuan",
-   "title": "阿里云万小智 AI 建站新客首月 15 元，送一年 .CN 域名",
-   "summary": "阿里云万小智 AI 建站轻量版新客首月 15 元，含标配云资源、2000 灵感值和一年 .CN 域名：一句话生成网站并部署上线，适合先低成本做展示型官网。",
-   "benefit": "新客首月 15 元（日常价 30 元/月），送一年 .CN 域名",
-   "platform": "阿里云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E9%98%BF%E9%87%8C%E4%BA%91",
-   "offer_url": "https://wanwang.aliyun.com/newactivity/benefits",
-   "citations": [
-    "https://wanwang.aliyun.com/newactivity/benefits",
-    "https://wanwang.aliyun.com/website/xiaozhi"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "中国",
-   "chips": [
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：中国"
-   ],
-   "published_at": "2026-12-05T14:04:00.000Z",
-   "updated_at": "2026-12-05T14:04:00.000Z"
-  },
-  {
    "id": 486,
    "slug": "486-openrouter-tinsel-alpha-free-api",
    "url": "https://jidan.si/free/486-openrouter-tinsel-alpha-free-api",
@@ -5326,65 +4963,6 @@
    "updated_at": "2026-12-03T03:13:51.000Z"
   },
   {
-   "id": 469,
-   "slug": "469-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro-free",
-   "url": "https://jidan.si/free/469-vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro-free",
-   "title": "Vercel AI 网关免费开放 Fish Audio S3 Pro 与 Transcribe 2 Pro 至 12 月 31 日",
-   "summary": "Vercel AI 网关已免费开放 Fish Audio 的 S3 Pro 语音合成与 Transcribe 2 Pro 语音转文字，免费至 12 月 31 日，一个网关 Key 即可调用，无需再注册 Fish Audio 账号。",
-   "benefit": "S3 Pro 语音合成与 Transcribe 2 Pro 语音转文字免费至 12 月 31 日",
-   "platform": "Vercel",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/Vercel",
-   "offer_url": "https://vercel.com/ai-gateway/models",
-   "citations": [
-    "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
-    "https://vercel.com/ai-gateway/models"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-03T02:05:00.000Z",
-   "updated_at": "2026-12-03T02:05:00.000Z"
-  },
-  {
-   "id": 468,
-   "slug": "468-chatgpt-business-fast-mode-standard-rate-dec31",
-   "url": "https://jidan.si/free/468-chatgpt-business-fast-mode-standard-rate-dec31",
-   "title": "ChatGPT Business Fast 模式 12 月 31 日前按标准倍率扣用量",
-   "summary": "ChatGPT Business 的 Standard 与 Premium 席位在 12 月 31 日前使用 Fast 模式时按标准速度倍率扣用量，速度更快但不多耗额度；12 月 7 日前新建的工作区还可享双倍周用量至 12 月 31 日。",
-   "benefit": "Fast 模式至 12 月 31 日按标准倍率扣用量；12 月 7 日前新建工作区双倍周用量至 12 月 31 日",
-   "platform": "OpenAI",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/OpenAI",
-   "offer_url": "https://chatgpt.com/pricing",
-   "citations": [
-    "https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits",
-    "https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-03T02:05:00.000Z",
-   "updated_at": "2026-12-03T02:05:00.000Z"
-  },
-  {
    "id": 467,
    "slug": "467-openrouter-flint-1-1-free-api",
    "url": "https://jidan.si/free/467-openrouter-flint-1-1-free-api",
@@ -5440,35 +5018,6 @@
    ],
    "published_at": "2026-12-02T23:34:20.000Z",
    "updated_at": "2026-12-02T23:34:20.000Z"
-  },
-  {
-   "id": 465,
-   "slug": "465-opencognit-pro-launch-price-39-33-eur",
-   "url": "https://jidan.si/free/465-opencognit-pro-launch-price-39-33-eur",
-   "title": "OpenCognit 编程工作台 Pro 版首发价 39.33 欧元买断，原价 69 欧元",
-   "summary": "OpenCognit 多智能体编程工作台 Pro 版首发价 39.33 欧元一次买断，原价 69 欧元，省约 43%。可在同一窗口并排运行 Claude Code、Codex、Gemini CLI、Kimi 与 Hermes，含 12 个月更新，买到的版本可永久使用。",
-   "benefit": "Pro 版 39.33 欧元一次买断（原价 69 欧元），含 12 个月更新",
-   "platform": "OpenCognit",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/OpenCognit",
-   "offer_url": "https://opencognit.com/#pricing",
-   "citations": [
-    "https://opencognit.com/docs/en/license/",
-    "https://opencognit.com/#pricing"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-02T14:08:00.000Z",
-   "updated_at": "2026-12-02T14:08:00.000Z"
   },
   {
    "id": 464,
@@ -5557,36 +5106,6 @@
    ],
    "published_at": "2026-12-01T23:50:42.000Z",
    "updated_at": "2026-12-01T23:50:42.000Z"
-  },
-  {
-   "id": 459,
-   "slug": "459-scaledown-december-unlimited-free-api",
-   "url": "https://jidan.si/free/459-scaledown-december-unlimited-free-api",
-   "title": "ScaleDown 12 月 API 不限量免费：Compress、Summarize、Extract、Classify、Toolcall 五个模型全免",
-   "summary": "ScaleDown 的五个任务型模型在 2026 年 12 月不限量免费调用，注册建 API Key 即可用，免绑卡。活动外新账号送 5000 万 tokens，之后每百万 tokens 0.05 美元。",
-   "benefit": "12 月 1 日至 31 日不限量免费；新账号另送 5000 万 tokens",
-   "platform": "ScaleDown",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/ScaleDown",
-   "offer_url": "https://scaledown.ai/",
-   "citations": [
-    "https://docs.scaledown.ai/",
-    "https://scaledown.ai/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-01T20:05:38.000Z",
-   "updated_at": "2026-12-01T20:05:38.000Z"
   },
   {
    "id": 458,
@@ -5732,34 +5251,6 @@
    ],
    "published_at": "2026-12-01T02:05:30.000Z",
    "updated_at": "2026-12-01T02:05:30.000Z"
-  },
-  {
-   "id": 451,
-   "slug": "451-tencent-lighthouse-workbuddy-expert-free-month-2c2g",
-   "url": "https://jidan.si/free/451-tencent-lighthouse-workbuddy-expert-free-month-2c2g",
-   "title": "腾讯云轻量服务器免费领 1 个月：WorkBuddy 召唤专家得 2核2G4M",
-   "summary": "WorkBuddy 个人版用户召唤腾讯轻量云专家并完成授权与一次对话，可 0 元领取腾讯云入门型 2核2G4M 轻量服务器 1 个月，每日限量 900 台，活动至 2026 年 12 月 31 日。",
-   "benefit": "0 元新购入门型 2核2G4M 轻量服务器 1 个月，每日限量 900 台",
-   "platform": "腾讯云",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E8%85%BE%E8%AE%AF%E4%BA%91",
-   "offer_url": "https://cloud.tencent.com/act/pro/lighthouseagent#zhuanjia",
-   "citations": [
-    "https://cloud.tencent.com/developer/article/2727729",
-    "https://cloud.tencent.com/act/pro/lighthouseagent#zhuanjia"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "中国大陆（北京、上海、广州）",
-   "chips": [
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：中国大陆（北京、上海、广州）"
-   ],
-   "published_at": "2026-11-30T14:06:32.000Z",
-   "updated_at": "2026-11-30T14:06:32.000Z"
   },
   {
    "id": 450,
@@ -5968,37 +5459,6 @@
    "updated_at": "2026-11-30T02:06:00.000Z"
   },
   {
-   "id": 442,
-   "slug": "442-huawei-codearts-register-300-student-4000-credits",
-   "url": "https://jidan.si/free/442-huawei-codearts-register-300-student-4000-credits",
-   "title": "华为云码道 CodeArts 客户端注册送 300 积分，学生认证送 4000 积分",
-   "summary": "华为云码道 CodeArts 积分口径更新：新用户注册送 300 积分（30 天有效），完成学生认证送 4000 积分（90 天有效），免费体验版每日签到 50 积分。积分可用于 Kimi-K3.1-Pro、GLM-5.3-Flash、DeepSeek-V4.1-Flash 等模型，活动至 2026 年 12 月 31 日。",
-   "benefit": "注册 300 积分；学生认证 4000 积分；体验版每日签到 50 积分",
-   "platform": "华为云",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E5%8D%8E%E4%B8%BA%E4%BA%91",
-   "offer_url": "https://codearts.huaweicloud.com/",
-   "citations": [
-    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
-    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0003.html",
-    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html",
-    "https://codearts.huaweicloud.com/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "华为云国内站",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "地区：华为云国内站"
-   ],
-   "published_at": "2026-11-30T02:06:00.000Z",
-   "updated_at": "2026-11-30T02:06:00.000Z"
-  },
-  {
    "id": 441,
    "slug": "441-hark-pro-free-opus-5-5-personal-assistant",
    "url": "https://jidan.si/free/441-hark-pro-free-opus-5-5-personal-assistant",
@@ -6081,35 +5541,6 @@
    "chips": [
     "免费",
     "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-29T02:02:00.000Z",
-   "updated_at": "2026-11-29T02:02:00.000Z"
-  },
-  {
-   "id": 437,
-   "slug": "437-qiniu-conatus-free-extended-to-dec-31",
-   "url": "https://jidan.si/free/437-qiniu-conatus-free-extended-to-dec-31",
-   "title": "七牛云 Conatus 免费模型 API 延期至 12 月 31 日：已认证每日 1 亿 Token 免费",
-   "summary": "七牛云 Conatus 免费模型活动已延期：已实名认证用户每日可免费调用 1 亿 Token，活动至 2026 年 12 月 31 日 23:59（北京时间），免绑卡。",
-   "benefit": "每日 1 亿 Token 免费（已实名认证）；单笔大于 100 元且已到账的充值后每日 10 亿 Token；活动延至 12 月 31 日",
-   "platform": "七牛云",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/%E4%B8%83%E7%89%9B%E4%BA%91",
-   "offer_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
-   "citations": [
-    "https://www.qiniu.com/ai/free-models/conatus-2026"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
     "免绑卡",
     "无需预充值",
     "地区：全球"
@@ -6444,94 +5875,6 @@
    "updated_at": "2026-11-26T02:13:55.000Z"
   },
   {
-   "id": 419,
-   "slug": "419-replicate-minimax-h3-lite-highspeed-half-off",
-   "url": "https://jidan.si/free/419-replicate-minimax-h3-lite-highspeed-half-off",
-   "title": "Replicate MiniMax H3 Lite 视频 API 5 折：480P 每秒 0.0125 美元",
-   "summary": "2026 年 12 月 31 日前，Replicate 上 MiniMax H3 Lite 与 H3 Highspeed 视频 API 5 折：H3 Lite 480P 每秒 0.0125 美元、768P 每秒 0.02 美元，H3 Highspeed 768P 每秒 0.03 美元。",
-   "benefit": "H3 Lite 480P 0.0125 美元/秒（原 0.025）",
-   "platform": "Replicate",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/Replicate",
-   "offer_url": "https://replicate.com/minimax/h3-lite",
-   "citations": [
-    "https://replicate.com/minimax/h3-lite",
-    "https://replicate.com/minimax/h3-highspeed",
-    "https://replicate.com/blog/which-minimax-h3-model"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "方式：开放 API",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-26T02:07:34.000Z",
-   "updated_at": "2026-11-26T13:31:09.000Z"
-  },
-  {
-   "id": 418,
-   "slug": "418-github-copilot-fusion-30-off-dec2026",
-   "url": "https://jidan.si/free/418-github-copilot-fusion-30-off-dec2026",
-   "title": "GitHub Copilot 订阅 Fusion 模型费 7 折：付费套餐减免 30% 至年底",
-   "summary": "2026 年 12 月 31 日前，GitHub Copilot 付费套餐使用 Copilot Fusion 时模型费用 7 折。Pro 每月 10 美元含 15 美元 AI Credits，Fusion 用量按标准价的 70% 计费。",
-   "benefit": "Fusion 模型费用 7 折（减免 30%）",
-   "platform": "GitHub",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/GitHub",
-   "offer_url": "https://github.com/features/copilot/plans",
-   "citations": [
-    "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
-    "https://github.com/features/copilot/plans",
-    "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-26T02:07:34.000Z",
-   "updated_at": "2026-11-26T13:31:09.000Z"
-  },
-  {
-   "id": 417,
-   "slug": "417-pinecone-double-embedding-tokens-dec2026",
-   "url": "https://jidan.si/free/417-pinecone-double-embedding-tokens-dec2026",
-   "title": "Pinecone 嵌入 API 年底翻倍：免费版每模型每月 1000 万 tokens",
-   "summary": "2026 年 12 月 31 日前，Pinecone Starter 免费版与 Builder 套餐的内置嵌入额度翻倍：text-embedding-3-large、text-embedding-3-small 等模型免费版每模型每月 1,000 万 tokens，Builder 每模型每月 2,000 万 tokens。",
-   "benefit": "免费版每模型每月 1,000 万 tokens（原 500 万）",
-   "platform": "Pinecone",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/Pinecone",
-   "offer_url": "https://www.pinecone.io/pricing/#plan-comparison-table",
-   "citations": [
-    "https://docs.pinecone.io/release-notes/2026",
-    "https://www.pinecone.io/pricing/#plan-comparison-table",
-    "https://www.pinecone.io/blog/integrated-embedding-openai/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-26T02:07:34.000Z",
-   "updated_at": "2026-11-26T13:31:09.000Z"
-  },
-  {
    "id": 416,
    "slug": "416-zapier-mcp-free-tool-calls-jan2027",
    "url": "https://jidan.si/free/416-zapier-mcp-free-tool-calls-jan2027",
@@ -6682,35 +6025,6 @@
    "updated_at": "2026-11-24T23:10:59.000Z"
   },
   {
-   "id": 410,
-   "slug": "410-chatgpt-business-banked-reset-fast-mode-dec2026",
-   "url": "https://jidan.si/free/410-chatgpt-business-banked-reset-fast-mode-dec2026",
-   "title": "ChatGPT Business 现有团队：免费额度重置卡，极速模式免费至 12 月 31 日",
-   "summary": "OpenAI Codex 负责人 Tibo 11 月 24 日宣布：现有 ChatGPT Business 团队免费领一张额度重置卡，用量见底不用等每周重置，极速模式免费开到 12 月 31 日。",
-   "benefit": "免费额度重置卡一张 + 极速模式免费至 12 月 31 日",
-   "platform": "OpenAI",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/OpenAI",
-   "offer_url": "https://x.com/thsottiaux/status/2125299248782778588",
-   "citations": [
-    "https://x.com/thsottiaux/status/2125299248782778588"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-24T20:10:24.000Z",
-   "updated_at": "2026-11-24T20:10:24.000Z"
-  },
-  {
    "id": 409,
    "slug": "409-qwenwork-desktop-first-activation-30d-basic",
    "url": "https://jidan.si/free/409-qwenwork-desktop-first-activation-30d-basic",
@@ -6739,37 +6053,6 @@
    ],
    "published_at": "2026-11-24T20:10:24.000Z",
    "updated_at": "2026-11-24T20:10:24.000Z"
-  },
-  {
-   "id": 408,
-   "slug": "408-openference-free-glm-deepseek-api",
-   "url": "https://jidan.si/free/408-openference-free-glm-deepseek-api",
-   "title": "Openference 免费 API：GLM、DeepSeek 免费调",
-   "summary": "Openference 免费 API：GLM-5.3-Flash-Free 免费到 12 月 4 日，DeepSeek-V4.1-Flash-1017-Free 免费到 12 月 31 日，1M 上下文，支持视觉与工具调用。注册免费账号、建个 API Key 就能调，不用绑卡，零余额也能用。",
-   "benefit": "GLM 免费至 12 月 4 日，DeepSeek 免费至 12 月 31 日",
-   "platform": "Openference",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/Openference",
-   "offer_url": "https://www.openference.com/free-ai-api",
-   "citations": [
-    "https://www.openference.com/free-ai-api",
-    "https://docs.openference.com/billing/plans",
-    "https://docs.openference.com/api-reference/models"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-24T15:01:55.000Z",
-   "updated_at": "2026-11-26T08:34:40.000Z"
   },
   {
    "id": 407,
@@ -7438,35 +6721,6 @@
    "updated_at": "2026-11-20T14:03:00.000Z"
   },
   {
-   "id": 371,
-   "slug": "371-moma-25m-tokens-free-trial",
-   "url": "https://jidan.si/free/371-moma-25m-tokens-free-trial",
-   "title": "移动云 MoMA 新用户送 2500 万 Tokens，30 天免费试用",
-   "summary": "移动云 MoMA 给首次领取的用户送 2500 万 Tokens，30 天内可通过 API、智能体或工作流调用部分自营模型，活动到 12 月 31 日。",
-   "benefit": "首次领取 2500 万 Tokens，30 天内有效",
-   "platform": "移动云",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E7%A7%BB%E5%8A%A8%E4%BA%91",
-   "offer_url": "https://ecloud.10086.cn/portal/product/MaaS",
-   "citations": [
-    "https://ecloud.10086.cn/op-help-center/doc/article/92837"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "中国大陆",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：中国大陆"
-   ],
-   "published_at": "2026-11-20T02:29:40.000Z",
-   "updated_at": "2026-11-20T02:29:40.000Z"
-  },
-  {
    "id": 370,
    "slug": "370-ironhosting-black-friday-35-off-kvm-vps",
    "url": "https://jidan.si/free/370-ironhosting-black-friday-35-off-kvm-vps",
@@ -7982,33 +7236,6 @@
    ],
    "published_at": "2026-11-17T02:10:00.000Z",
    "updated_at": "2026-11-17T02:10:00.000Z"
-  },
-  {
-   "id": 342,
-   "slug": "342-tencent-tokenhub-hy4-api-50-off",
-   "url": "https://jidan.si/free/342-tencent-tokenhub-hy4-api-50-off",
-   "title": "腾讯云 TokenHub Hy4 与 Hy4 flash API 限时五折",
-   "summary": "腾讯云 TokenHub 上 Hy4 与 Hy4 flash 的 API 调用均限时五折：Hy4 输入 3 元、输出 9 元/百万 Token，至 12 月 31 日；Hy4 flash 输入 0.25 元、输出 1 元，至 11 月 30 日中午。旗舰跑复杂推理，Flash 做日常批量任务。",
-   "benefit": "Hy4 与 Hy4 flash API 限时五折，输入分别为 3 元与 0.25 元/百万 Token",
-   "platform": "腾讯云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E8%85%BE%E8%AE%AF%E4%BA%91",
-   "offer_url": "https://console.cloud.tencent.com/tokenhub/",
-   "citations": [
-    "https://cloud.tencent.com/document/product/1823/130055",
-    "https://hunyuan.tencent.com/research/hy4-flash"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "适用地域以 TokenHub 控制台为准",
-   "chips": [
-    "方式：开放 API",
-    "地区：适用地域以 TokenHub 控制台为准"
-   ],
-   "published_at": "2026-11-16T11:10:00.000Z",
-   "updated_at": "2026-11-16T11:46:02.000Z"
   },
   {
    "id": 338,
@@ -9361,37 +8588,6 @@
    "updated_at": "2026-11-11T23:48:05.000Z"
   },
   {
-   "id": 281,
-   "slug": "281-jetbrains-junie-lite-free-coding-agent",
-   "url": "https://jidan.si/free/281-jetbrains-junie-lite-free-coding-agent",
-   "title": "JetBrains Junie Lite 免费编程智能体，GPT-6 Luna 驱动几乎不限量",
-   "summary": "JetBrains 把编程智能体 Junie 的 Lite 档免费开放给所有 JetBrains 账号，由 GPT-6 Luna 驱动，日常使用几乎不限量，无需订阅、无需绑卡，在 IDE 2026.3 的 Air 或 Junie CLI 里登录账号即用。",
-   "benefit": "免费编程智能体 Junie Lite：GPT-6 Luna 驱动，几乎不限量",
-   "platform": "JetBrains",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/JetBrains",
-   "offer_url": "https://www.jetbrains.com/junie/",
-   "citations": [
-    "https://junie.jetbrains.com/blog/junie-lite/",
-    "https://junie.jetbrains.com/docs/junie-lite.html",
-    "https://blog.jetbrains.com/ai/2026/11/air-in-jetbrains-ides-ga/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-11T17:08:00.000Z",
-   "updated_at": "2026-11-26T01:07:02.000Z"
-  },
-  {
    "id": 280,
    "slug": "280-qianwen-go-double11-membership-discount",
    "url": "https://jidan.si/free/280-qianwen-go-double11-membership-discount",
@@ -9451,60 +8647,6 @@
    ],
    "published_at": "2026-11-11T08:34:41.000Z",
    "updated_at": "2026-11-11T08:45:27.000Z"
-  },
-  {
-   "id": 278,
-   "slug": "278-cucloud-ecs-2c4g-11-11-yuan-6mo",
-   "url": "https://jidan.si/free/278-cucloud-ecs-2c4g-11-11-yuan-6mo",
-   "title": "联通云 ECS 2 核 4G 只要 11.11 元/6 个月，新客户限购 2 台",
-   "summary": "联通云双 11：通用型 ECS 2 核 4G、3M 带宽、50GB 系统盘，11.11 元用 6 个月，原价 1473.54 元，新客户限购 2 台。",
-   "benefit": "通用型 2 核 4G、3M 带宽、50GB 系统盘，11.11 元/6 个月（原价 1473.54 元）",
-   "platform": "联通云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E8%81%94%E9%80%9A%E4%BA%91",
-   "offer_url": "https://www.cucloud.cn/bwnnov.html",
-   "citations": [
-    "https://www.cucloud.cn/bwnnov.html"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "中国",
-   "chips": [
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：中国"
-   ],
-   "published_at": "2026-11-11T08:18:17.000Z",
-   "updated_at": "2026-11-26T08:34:40.000Z"
-  },
-  {
-   "id": 277,
-   "slug": "277-cucloud-ai-desktop-free-trial-1mo",
-   "url": "https://jidan.si/free/277-cucloud-ai-desktop-free-trial-1mo",
-   "title": "联通云 AI 云桌面 0 元试用 1 个月：4 核 8G 预置千问办公智能体",
-   "summary": "联通云双 11：AI 云桌面组合套餐 0 元试用 1 个月，4 核 8G、80GB 系统盘，预置千问办公智能体并附送 Token Plan Lite，新客户专享。",
-   "benefit": "AI 云桌面 4 核 8G + 80GB 系统盘，0 元试用 1 个月",
-   "platform": "联通云",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E8%81%94%E9%80%9A%E4%BA%91",
-   "offer_url": "https://www.cucloud.cn/bwnnov.html",
-   "citations": [
-    "https://www.cucloud.cn/bwnnov.html"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "中国",
-   "chips": [
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：中国"
-   ],
-   "published_at": "2026-11-11T08:18:17.000Z",
-   "updated_at": "2026-11-11T08:18:17.000Z"
   },
   {
    "id": 276,
@@ -9644,62 +8786,6 @@
    ],
    "published_at": "2026-11-10T14:26:36.000Z",
    "updated_at": "2026-11-10T14:30:07.000Z"
-  },
-  {
-   "id": 261,
-   "slug": "261-scnet-maas-newuser-extended-2026-12-31",
-   "url": "https://jidan.si/free/261-scnet-maas-newuser-extended-2026-12-31",
-   "title": "国家超算互联网 MaaS 特惠专场延至 12 月 31 日：新客仍领 1000 万 Token，首单 0.1 元秒 5000 万",
-   "summary": "国家超算互联网 MaaS 特惠专场延期至 12 月 31 日：新注册用户仍可免费领 1000 万 GLM-5.3-Flash Token，首单再以 0.1 元抢 DeepSeek V4.1 Flash 5000 万 Token 量包，Token 到账后 30 天有效。",
-   "benefit": "注册送 1000 万 Token；首单 0.1 元购 5000 万 Token（原价 ¥20.50）",
-   "platform": "国家超算互联网",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E5%9B%BD%E5%AE%B6%E8%B6%85%E7%AE%97%E4%BA%92%E8%81%94%E7%BD%91",
-   "offer_url": "https://www.scnet.cn/home/subject/maas/index.html",
-   "citations": [
-    "https://www.scnet.cn/home/subject/maas/index.html",
-    "https://www.scnet.cn/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "中国大陆",
-   "chips": [
-    "方式：开放 API",
-    "无需预充值",
-    "地区：中国大陆"
-   ],
-   "published_at": "2026-11-10T11:04:00.000Z",
-   "updated_at": "2026-11-10T11:04:00.000Z"
-  },
-  {
-   "id": 260,
-   "slug": "260-scnet-double11-newuser-100m-tokens",
-   "url": "https://jidan.si/free/260-scnet-double11-newuser-100m-tokens",
-   "title": "国家超算互联网 11.11 新人礼：新用户免费领 1 亿 GLM-5.3-Flash Tokens",
-   "summary": "国家超算互联网 11.11 年终钜惠新人礼：活动期间新注册用户在客户端「新人专享」入口免费领 1 亿 Tokens，默认 GLM-5.3-Flash，到账后 30 天内有效，活动至 12 月 31 日。",
-   "benefit": "新用户免费领 1 亿 Tokens（默认 GLM-5.3-Flash），到账后 30 天有效",
-   "platform": "国家超算互联网",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E5%9B%BD%E5%AE%B6%E8%B6%85%E7%AE%97%E4%BA%92%E8%81%94%E7%BD%91",
-   "offer_url": "https://www.scnet.cn/home/subject/double11/index.html",
-   "citations": [
-    "https://www.scnet.cn/home/subject/double11/index.html"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "中国大陆",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "无需预充值",
-    "地区：中国大陆"
-   ],
-   "published_at": "2026-11-10T11:04:00.000Z",
-   "updated_at": "2026-11-10T11:04:00.000Z"
   },
   {
    "id": 259,
@@ -10166,35 +9252,6 @@
    "updated_at": "2026-11-09T12:39:47.000Z"
   },
   {
-   "id": 239,
-   "slug": "239-siliconflow-realname-16-yuan-voucher",
-   "url": "https://jidan.si/free/239-siliconflow-realname-16-yuan-voucher",
-   "title": "硅基流动实名认证送 16 元代金券：全平台通用，含 Pro 模型",
-   "summary": "硅基流动完成实名认证送 16 元通用代金券，全平台通用，API 调用、批量推理、微调训练都能用，连 Pro 模型和高速模型也能用。",
-   "benefit": "实名认证送 16 元通用代金券",
-   "platform": "硅基流动",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E7%A1%85%E5%9F%BA%E6%B5%81%E5%8A%A8",
-   "offer_url": "https://www.siliconflow.cn/",
-   "citations": [
-    "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "开放 API",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-11-07T12:26:26.000Z",
-   "updated_at": "2026-11-09T12:26:26.000Z"
-  },
-  {
    "id": 236,
    "slug": "236-ling-3-2-flash-free-two-weeks",
    "url": "https://jidan.si/free/236-ling-3-2-flash-free-two-weeks",
@@ -10370,34 +9427,6 @@
    ],
    "published_at": "2026-11-07T23:04:13.000Z",
    "updated_at": "2026-11-07T23:04:13.000Z"
-  },
-  {
-   "id": 227,
-   "slug": "227-scnet-maas-newuser-0-1-cny-50m-tokens-dec31",
-   "url": "https://jidan.si/free/227-scnet-maas-newuser-0-1-cny-50m-tokens-dec31",
-   "title": "SCNet MaaS 特惠延至 12 月 31 日，新客 0.1 元购 5000 万 Token",
-   "summary": "国家超算互联网 MaaS 特惠专场延期至 12 月 31 日：新注册用户免费领 1000 万 GLM-5.3-Flash Token，首单再以 0.1 元抢 DeepSeek V4.1 Flash 5000 万 Token 量包，Token 到账后 30 天有效。",
-   "benefit": "注册送 1000 万 Token；首单 0.1 元购 5000 万 Token（原价 ¥20.50）",
-   "platform": "国家超算互联网",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E5%9B%BD%E5%AE%B6%E8%B6%85%E7%AE%97%E4%BA%92%E8%81%94%E7%BD%91",
-   "offer_url": "https://www.scnet.cn/home/subject/maas/index.html",
-   "citations": [
-    "https://www.scnet.cn/home/subject/maas/index.html",
-    "https://www.scnet.cn/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "中国大陆",
-   "chips": [
-    "方式：开放 API",
-    "无需预充值",
-    "地区：中国大陆"
-   ],
-   "published_at": "2026-11-07T20:05:00.000Z",
-   "updated_at": "2026-11-07T20:05:00.000Z"
   },
   {
    "id": 226,
@@ -11104,66 +10133,6 @@
    "updated_at": "2026-11-06T02:49:21.000Z"
   },
   {
-   "id": 187,
-   "slug": "187-huaweicloud-1111-2c2g2m-server-36yuan-codearts-4000-credits",
-   "url": "https://jidan.si/free/187-huaweicloud-1111-2c2g2m-server-36yuan-codearts-4000-credits",
-   "title": "华为云双11大促：2核2G服务器 36 元/年（可备案），码道送 4000 积分",
-   "summary": "华为云开启 11.11 限时大促：V0 新客专享 2核2G2M Flexus L实例 1 年仅 36 元，支持国内网站与 App 备案，每月限 100G 流量适合轻量主页；主会场同时联动码道代码智能体（CodeArts Snap）新客送 4000 积分福利。",
-   "benefit": "Flexus 2核2G 实例 36 元/年，码道代码智能体首注送 4000 积分",
-   "platform": "华为云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E5%8D%8E%E4%B8%BA%E4%BA%91",
-   "offer_url": "https://activity.huaweicloud.com/1111_promotion/index.html",
-   "citations": [
-    "https://activity.huaweicloud.com/1111_promotion/index.html",
-    "https://devcloud.cn-north-4.huaweicloud.com/chat/home"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "API + 客户端",
-   "region": "中国",
-   "chips": [
-    "方式：API + 客户端",
-    "免绑卡",
-    "无需预充值",
-    "地区：中国"
-   ],
-   "published_at": "2026-11-02T01:21:01.000Z",
-   "updated_at": "2026-11-02T01:21:01.000Z"
-  },
-  {
-   "id": 185,
-   "slug": "185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash",
-   "url": "https://jidan.si/free/185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash",
-   "title": "微信小程序成长计划送 10 亿 Token：可用 DeepSeek-V4.1-Flash，限小程序与云开发抵扣",
-   "summary": "微信公众平台上线「小程序成长计划」二期活动：小程序开发者报名可免费获得 10 亿 Token 与 10 万张图片生成资源包（自申请起 6 个月有效），支持免绑卡调用 DeepSeek-V4.1-Flash、hy4-preview 等模型；额度仅限小程序前端及云开发服务端（云函数/云托管）抵扣，严禁外部第三方工具直接调用。",
-   "benefit": "10 亿 Token + 10 万张混元生图（申请成功后 6 个月有效，二期至 2026-12-31）",
-   "platform": "微信云开发",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E5%BE%AE%E4%BF%A1%E4%BA%91%E5%BC%80%E5%8F%91",
-   "offer_url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
-   "citations": [
-    "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
-    "https://docs.cloudbase.net/ai/ai-inspire-plan-guide",
-    "https://docs.cloudbase.net/ai/ai-inspire-plan-rules"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "中国",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：中国"
-   ],
-   "published_at": "2026-11-01T13:20:02.000Z",
-   "updated_at": "2026-11-01T13:20:02.000Z"
-  },
-  {
    "id": 184,
    "slug": "184-articul8-bivia-1b-tokens-first-10000",
    "url": "https://jidan.si/free/184-articul8-bivia-1b-tokens-first-10000",
@@ -11820,38 +10789,6 @@
    "updated_at": "2026-10-27T06:33:20.000Z"
   },
   {
-   "id": 150,
-   "slug": "150-huawei-codearts-register-4000-daily-1000-credits",
-   "url": "https://jidan.si/free/150-huawei-codearts-register-4000-daily-1000-credits",
-   "title": "华为云码道 CodeArts 注册送 4000 积分，免费版每日签到领 100",
-   "summary": "新用户注册码道 CodeArts 送 4000 积分，有效 30 天；免费个人体验版每天在「活动福利」手动领取 100 积分，当日有效。可用于 Kimi-K3.1-Pro、GLM-5.3-Flash、DeepSeek-V4.1-Flash 等模型。每日签到活动至北京时间 2026 年 12 月 31 日 23:59:59，注册赠分则至当日 00:00 截止。",
-   "benefit": "注册 4000 积分；个人体验版每日手动签到 100 积分，当日有效",
-   "platform": "华为云",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E5%8D%8E%E4%B8%BA%E4%BA%91",
-   "offer_url": "https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&sourcead=dmzntgwlb1&invitecode=INV-xGdQNd8qdXG7pMcvqGawQkZyw59mqyWYxhQk_WX0M4A7vN6o0p8e65XGiNECKYos9fP6dBoKHKNNTnPFqd4CL3gHjEEESqpEP4xJUNcGVrmXHSzBXcmqOVr_gXMmAfozgviiopY261sYE9c",
-   "citations": [
-    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
-    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
-    "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html",
-    "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0002.html",
-    "https://codearts.huaweicloud.com/",
-    "https://github.com/magpie-community/plugins/blob/main/packages/codearts/README.md"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "客户端 / Web",
-   "region": "华为云国内站",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "地区：华为云国内站"
-   ],
-   "published_at": "2026-10-26T14:43:00.000Z",
-   "updated_at": "2026-11-09T10:18:03.000Z"
-  },
-  {
    "id": 148,
    "slug": "148-qoder-daily-100-credits-kimi-k3-1-pro",
    "url": "https://jidan.si/free/148-qoder-daily-100-credits-kimi-k3-1-pro",
@@ -11966,34 +10903,6 @@
    ],
    "published_at": "2026-10-25T11:53:09.000Z",
    "updated_at": "2026-11-26T08:34:40.000Z"
-  },
-  {
-   "id": 139,
-   "slug": "139-tencent-cloud-lighthouse-1024-seckill",
-   "url": "https://jidan.si/free/139-tencent-cloud-lighthouse-1024-seckill",
-   "title": "腾讯云轻量服务器 1024 秒杀：2核2G 58 元/年起低至约 1 折，不限新老每小时整点开抢",
-   "summary": "腾讯云轻量应用服务器 Lighthouse 1024 秒杀：每小时整点开抢，上海 2核2G5M 一年 58 元（约 0.9 折）、2核4G 88 元、4核8G 298 元，3 年款 199 元起；硅谷 2核2G20M 一年 99 元起。不限新老用户，实名认证即可参与，适合部署个人站点、轻量应用与 AI 小项目。",
-   "benefit": "上海 2核2G 58 元/年、2核4G 88 元/年、4核8G 298 元/年（约 1 折）；硅谷 2核2G 99 元/年起",
-   "platform": "腾讯云",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/%E8%85%BE%E8%AE%AF%E4%BA%91",
-   "offer_url": "https://cloud.tencent.com/act/pro/lhgroup",
-   "citations": [
-    "https://cloud.tencent.com/act/pro/lhgroup"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "腾讯云国内站账号；机房位于上海与硅谷",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "无需预充值",
-    "地区：腾讯云国内站账号；机房位于上海与硅谷"
-   ],
-   "published_at": "2026-10-23T23:35:04.000Z",
-   "updated_at": "2026-10-23T23:38:44.000Z"
   },
   {
    "id": 138,
@@ -12795,35 +11704,6 @@
    ],
    "published_at": "2026-10-19T14:47:43.000Z",
    "updated_at": "2026-10-19T14:47:43.000Z"
-  },
-  {
-   "id": 104,
-   "slug": "104-alibabacloud-200-credits-ai-workloads",
-   "url": "https://jidan.si/free/104-alibabacloud-200-credits-ai-workloads",
-   "title": "阿里云国际版首购赠 $200 算力金：支持百炼 Qwen 与 Wan 免费 Token",
-   "summary": "阿里云国际版推出 AI 算力与中小企业专项补贴。2025 年 4 月后注册且无历史付费订单的新用户，提交项目或业务需求经审核后可获赠 $200 算力抵扣金（60 天有效、无最低消费门槛），同时享受百炼国际版 Model Studio 免费 Qwen 与 Wan 模型 Token。额度支持预付费与按量计费，可用于大模型 API、PAI 算力平台、ECS 与 Milvus 向量检索等核心产品。",
-   "benefit": "$200 首购算力金（60 天有效）+ 通义千问/万相免费 Token + 最高 3 个月消费返还",
-   "platform": "阿里云",
-   "category": "免费试用额度",
-   "platform_page": "https://jidan.si/p/%E9%98%BF%E9%87%8C%E4%BA%91",
-   "offer_url": "https://www.alibabacloud.com/en/campaign/smb-coupon?_p_lc=1",
-   "citations": [
-    "https://www.alibabacloud.com/en/campaign/smb-coupon?_p_lc=1",
-    "https://page-intl.aliyun.com/form/act1940285320/index.htm"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "API + 客户端",
-   "region": "全球（阿里云国际版）",
-   "chips": [
-    "免费",
-    "方式：API + 客户端",
-    "无需预充值",
-    "地区：全球（阿里云国际版）"
-   ],
-   "published_at": "2026-10-19T08:33:08.000Z",
-   "updated_at": "2026-10-19T08:33:08.000Z"
   },
   {
    "id": 100,
@@ -13800,34 +12680,6 @@
    "updated_at": "2026-10-11T11:11:43.000Z"
   },
   {
-   "id": 54,
-   "slug": "54-google-ai-students-1yr",
-   "url": "https://jidan.si/free/54-google-ai-students-1yr",
-   "title": "谷歌 Google 学生免费领1年 AI Pro或Plus：Gemini学习工具",
-   "summary": "符合资格的大学生可免费领取1年 Google AI 学生方案，用 Gemini 整理讲义、练习题与辅助研究；美国提供 AI Pro，台湾提供 AI Plus。需验证学生身份并提供付款方式，2026年12月31日前领取，期满自动续费。",
-   "benefit": "免费12个月；美国 AI Pro、台湾 AI Plus",
-   "platform": "谷歌",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/%E8%B0%B7%E6%AD%8C",
-   "offer_url": "https://gemini.google/students/",
-   "citations": [
-    "https://blog.google/intl/zh-tw/products/explore-get-answers/back-to-school-2026/",
-    "https://gemini.google/students/"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "required",
-   "kind": "客户端 / Web",
-   "region": "美国、台湾及官方学生计划开放地区；方案与资格因地区而异",
-   "chips": [
-    "方式：客户端 / Web",
-    "需绑卡",
-    "地区：美国、台湾及官方学生计划开放地区；方案与资格因地区而异"
-   ],
-   "published_at": "2026-09-25T13:18:00.000Z",
-   "updated_at": "2026-10-19T00:08:00.000Z"
-  },
-  {
    "id": 53,
    "slug": "53-github-student-pack",
    "url": "https://jidan.si/free/53-github-student-pack",
@@ -14552,62 +13404,6 @@
    ],
    "published_at": "2026-10-08T10:27:48.000Z",
    "updated_at": "2026-10-18T13:53:37.000Z"
-  },
-  {
-   "id": 20,
-   "slug": "20-tencent-tokenhub-vision-quota",
-   "url": "https://jidan.si/free/20-tencent-tokenhub-vision-quota",
-   "title": "腾讯云 TokenHub 多模态体验：3D 100 积分、视频 50 积分",
-   "summary": "腾讯云 TokenHub 新人体验包覆盖 3D、视频和多模态理解，官方分别列示 100 积分、50 积分和 100 万 Tokens，领取后 1 年有效。需实名认证，支持 API 调用；额度分配看领取弹窗，不按模型数量累加。",
-   "benefit": "混元 3D 100 积分、视频 50 积分、多模态理解 100 万 Tokens；领取后 1 年有效",
-   "platform": "腾讯云",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E8%85%BE%E8%AE%AF%E4%BA%91",
-   "offer_url": "https://console.cloud.tencent.com/tokenhub/",
-   "citations": [
-    "https://cloud.tencent.com/document/product/1823/130053",
-    "https://cloud.tencent.com/document/product/1823/130058"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "适用地域以 TokenHub 控制台为准",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "地区：适用地域以 TokenHub 控制台为准"
-   ],
-   "published_at": "2026-10-08T10:27:48.000Z",
-   "updated_at": "2026-10-11T11:09:09.000Z"
-  },
-  {
-   "id": 19,
-   "slug": "19-tencent-tokenhub-text-quota",
-   "url": "https://jidan.si/free/19-tencent-tokenhub-text-quota",
-   "title": "腾讯云 TokenHub 新人体验：100 万 Tokens，领取后 1 年有效",
-   "summary": "腾讯云 TokenHub 新人可领语言模型体验包，官方列示 100 万 Tokens、领取后 1 年有效，支持 OpenAI 兼容 API 调用。需实名认证，本期领取截止 2026-12-31；模型间额度分配以控制台为准。",
-   "benefit": "语言模型体验额度 100 万 Tokens，领取后 1 年有效；分配以控制台为准",
-   "platform": "腾讯云",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/%E8%85%BE%E8%AE%AF%E4%BA%91",
-   "offer_url": "https://console.cloud.tencent.com/tokenhub/",
-   "citations": [
-    "https://cloud.tencent.com/document/product/1823/130053",
-    "https://cloud.tencent.com/document/product/1823/130058"
-   ],
-   "deadline": "2026-12-31T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "开放 API",
-   "region": "适用地域以 TokenHub 控制台为准",
-   "chips": [
-    "免费",
-    "方式：开放 API",
-    "地区：适用地域以 TokenHub 控制台为准"
-   ],
-   "published_at": "2026-10-08T10:27:48.000Z",
-   "updated_at": "2026-10-11T11:09:09.000Z"
   },
   {
    "id": 18,
