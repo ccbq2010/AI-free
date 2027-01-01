@@ -5,18 +5,18 @@
     "excerpt": "--- agent: instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown. endpoint: https://docs.bigmodel.cn/.well-known/search?q={query} method: GET documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/ --- > ## Documentation Index > Fetch "
   },
   "https://zcode.z.ai/changelog": {
-    "hash": "89a42f79c767f2344f1b0c710267963b9e645855117509b82e0803f27e3f21ac",
-    "updated": "2026-12-30",
+    "hash": "18e92d99e715e0b0e3e64130999ed75834628597f5d3e969aad9b214c0cf4886",
+    "updated": "2027-01-01",
     "excerpt": "文档 更新日志 提交漏洞 社区 EN 登录 版本发布与更新 ZCode 各版本的更新说明与桌面端下载。 4.2.4 发布于 2026年12月30日 下载 Release v4.2.4 问题修复 修复了远程控制的相关问题 4.2.3 发布于 2026年12月29日 Release v4.2.3 新功能 在消息或目标任意位置输入 /workflow 即可启用工作流。 会话操作支持撤销与重做，远程和 WSL 会话同样适用。 待办任务显示完成进度，点击可固定清单预览。 多个文件预览自动排成卡片网格，布局自适应。 输入框光标移动更平滑，中文输入时保持可见。 额度不足提示条新增「不再提示」，各窗口同步生效。 新增静默轮提醒开关，默认开启，可在设置中关闭。 界面加载与状态切换新增平滑动画，长文字自动收起。 发给 AI 的图片更清晰了，截图和文档里的小字也更容易看清。 第三方工具返回的图片现在会直接展示给"
   },
   "https://www.siliconflow.cn/news": {
-    "hash": "65a5e18190e7a6833f2ac2ad35a10c98a341ecc26627919f762876c42fb04422",
-    "updated": "2026-12-29",
-    "excerpt": "2026 年 12 月 9 日 20 点前创建的旧版 API Key 将于 2027 年 1 月 1 日 0 点失效，请在此前创建新 Key 并轮换。 详见平台公告 产品 模型 价格 文档 客户案例 生态合作 关于 登录 登录 产品 模型 价格 文档 客户案例 生态合作 关于 公司介绍 品牌理念 企业动态 开发者说 媒体报道 企业动态 硅基流动上线高速版 Kimi K2.7 Code “想得更少、写得更好”：能看会做，既能理解录屏中的操作流程，也能一口气完成跨文件的项目开发。 模型上新 2026-06-19 查看更多 硅基流动上线高速版 Hy4.1 flash 硅基流动上线腾讯混元开源模型 Hy4.1 flash。相较Hy4 flash，新模型扩大后训练规模，提升办公、前端与自动电脑操作表现：引入 WorkBuddy Harness 强化学习并扩充 PPT 、Word 、表格训练数据，前端"
+    "hash": "01ac60e86a1e68c00b1bd5b66dfecf5362b2b238dbbe0d10e069d0cf6909b7ae",
+    "updated": "2027-01-01",
+    "excerpt": "产品 模型 价格 文档 客户案例 生态合作 关于 登录 登录 产品 模型 价格 文档 客户案例 生态合作 关于 公司介绍 品牌理念 企业动态 开发者说 媒体报道 企业动态 硅基流动上线高速版 Kimi K2.7 Code “想得更少、写得更好”：能看会做，既能理解录屏中的操作流程，也能一口气完成跨文件的项目开发。 模型上新 2026-06-19 查看更多 硅基流动上线高速版 Hy4.1 flash 硅基流动上线腾讯混元开源模型 Hy4.1 flash。相较Hy4 flash，新模型扩大后训练规模，提升办公、前端与自动电脑操作表现：引入 WorkBuddy Harness 强化学习并扩充 PPT 、Word 、表格训练数据，前端编程在 SVG 、2D 动画等任务上改善； OSWorld 2.1 任务成功率 74.9% ，提升 6.8 个百分点。 模型上新 2026-12-28 硅基流动上线 "
   },
   "https://www.trae.cn/pricing": {
-    "hash": "760e819e55f1948a841290a6e3dc05894c17cd091cb81f1f5b8ef0737cceea93",
-    "updated": "2026-12-28",
+    "hash": "4eb9eb5606469a6ae76a214667ff0ebb6b8e82ea5eace5b7ca1f0a07bb0ac894",
+    "updated": "2027-01-01",
     "excerpt": "产品 企业版 定价 文档 更新日志 社区 登录 下载中心 个人方案与定价 企业版选型与咨询， 前往豆包工作 ↗ 免费 Free ¥ 0 每月 500 积分 所有功能均可免费使用 支持 2 个云端任务同时执行 免费使用 会员 Lite 首月优惠 低至 ¥ 39 /月 ¥49 包含免费版功能与积分，以及 2,000 积分/月 会员签到多得 3000 积分 模型折扣：Seed 2.1 模型 2.5 折、Deepseek-V4.1模型闲时5折 高峰期优先响应 2个云端任务同时执行 立即升级 会员 Pro 首月优惠 低至 ¥ 69 /月 ¥99 包含免费版功能与积分，以及 4,000 积分/月 会员签到多得 3000 积分 模型折扣：Seed 2.1 模型 2.5 折、Deepseek-V4.1模型闲时5折 高峰期优先响应 10个云端任务同时执行 立即升级 会员 Pro+ 低至 ¥ 219 /月 ¥"
   },
   "https://kiro.dev/pricing/": {
