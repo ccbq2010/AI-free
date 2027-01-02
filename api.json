@@ -1,7 +1,7 @@
 {
   "site": "https://ccbq2010.github.io/AI-free",
-  "updated_at": "2027-01-01",
-  "count": 252,
+  "updated_at": "2027-01-02",
+  "count": 254,
   "platforms": [
     {
       "id": "workbuddy",
@@ -2770,6 +2770,28 @@
       "provider": "开放 API · 免费模型试用",
       "benefit": "每天 100 亿 Token",
       "url": "https://app.vllm-sr.ai/keys",
+      "tags": [
+        "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "bosagent",
+      "name": "BosAgent",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "合计 10500 积分",
+      "url": "https://bosagent.cn/i/VB48Z7D5",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "provider": "开放 API · 免费模型试用",
+      "benefit": "Decider v1.3 与 Decider Flash v1.3 免费调用，输入输出均 $0",
+      "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
       "tags": [
         "免费模型试用"
       ],
