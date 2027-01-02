@@ -1,12 +1,186 @@
 {
  "source": "jidan.si",
  "source_url": "https://jidan.si",
- "fetched_at": "2027-01-01T09:20:18Z",
- "count": 477,
- "active_count": 41,
+ "fetched_at": "2027-01-02T08:50:01Z",
+ "count": 480,
+ "active_count": 38,
  "expired_count": 0,
- "unknown_count": 436,
+ "unknown_count": 442,
  "items": [
+  {
+   "id": 694,
+   "slug": "694-ultralytics-platform-signup-5-usd-work-email-25-usd",
+   "url": "https://jidan.si/free/694-ultralytics-platform-signup-5-usd-work-email-25-usd",
+   "title": "Ultralytics Platform 注册送 5 美元，验证工作邮箱共 25 美元 YOLO 云训练额度",
+   "summary": "Ultralytics Platform 免费版注册送 5 美元 credits，验证公司或工作邮箱后共 25 美元、不过期，不用绑卡，可用于 YOLO 云训练和模型部署，另含 100GB 存储和 3 个并发云训练。",
+   "benefit": "注册送 5 美元，验证工作邮箱共 25 美元，不过期",
+   "platform": "Ultralytics",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/Ultralytics",
+   "offer_url": "https://www.ultralytics.com/pricing",
+   "citations": [
+    "https://www.ultralytics.com/pricing",
+    "https://docs.ultralytics.com/platform/account/billing"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "API + 客户端",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：API + 客户端",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-02T05:00:00.000Z",
+   "updated_at": "2027-01-02T05:00:00.000Z"
+  },
+  {
+   "id": 693,
+   "slug": "693-codspeed-hobby-free-50-usd-monthly-credits",
+   "url": "https://jidan.si/free/693-codspeed-hobby-free-50-usd-monthly-credits",
+   "title": "CodSpeed Hobby 免费版每月 50 美元 credits 免绑卡，跑性能基准和 AI 性能 Agent",
+   "summary": "CodSpeed Hobby 免费版每月给 50 美元 credits、无需绑卡，私有仓库也能用，credits 用来在裸金属机器上跑性能基准和让 AI 性能 Agent 审查优化代码。",
+   "benefit": "每月 50 美元 credits，不滚存",
+   "platform": "CodSpeed",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/CodSpeed",
+   "offer_url": "https://codspeed.io/pricing",
+   "citations": [
+    "https://codspeed.io/pricing",
+    "https://codspeed.io/docs/features/plans-and-billing"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "客户端 / Web",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-02T05:00:00.000Z",
+   "updated_at": "2027-01-02T05:00:00.000Z"
+  },
+  {
+   "id": 692,
+   "slug": "692-rime-free-50-usd-monthly-prism-mist-coda",
+   "url": "https://jidan.si/free/692-rime-free-50-usd-monthly-prism-mist-coda",
+   "title": "Rime 免费版每月 50 美元用量免绑卡，Prism、Mist v3、Coda v2 语音模型都能用",
+   "summary": "Rime 免费版每月给 50 美元用量、无需绑卡，Prism、Mist v3、Coda v2 和 Rime STT 四个语音模型都能调用，按 Flex 价约够 1000 分钟 Coda v2 语音合成。",
+   "benefit": "每月 50 美元用量，按月续期，不滚存",
+   "platform": "Rime",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/Rime",
+   "offer_url": "https://www.rime.ai/pricing",
+   "citations": [
+    "https://www.rime.ai/pricing"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "开放 API",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：开放 API",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-02T05:00:00.000Z",
+   "updated_at": "2027-01-02T05:00:00.000Z"
+  },
+  {
+   "id": 691,
+   "slug": "691-xai-grok-5-beta-api-half-price-apply",
+   "url": "https://jidan.si/free/691-xai-grok-5-beta-api-half-price-apply",
+   "title": "xAI Grok 5 Beta 申请开放，API 五折：输入每百万 Token 1 美元、输出 3 美元",
+   "summary": "xAI 新前沿模型 Grok 5 开放 Beta 申请，申请加入后 Beta 期 API 五折、用量上限大幅提高，折后输入每百万 Token 1 美元、输出 3 美元，适合写代码和跑工程与知识工作任务。",
+   "benefit": "Beta 期 API 五折，输入 1 美元、输出 3 美元、缓存 0.1 美元（每百万 Token）",
+   "platform": "xAI",
+   "category": "付费折扣",
+   "platform_page": "https://jidan.si/p/xAI",
+   "offer_url": "https://grok.com/grok-5-beta",
+   "citations": [
+    "https://x.ai/news/grok-5",
+    "https://grok.com/grok-5-beta"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": null,
+   "kind": "开放 API",
+   "region": "官方未限定地区",
+   "chips": [
+    "方式：开放 API",
+    "地区：官方未限定地区"
+   ],
+   "published_at": "2027-01-02T02:00:41.000Z",
+   "updated_at": "2027-01-02T02:00:41.000Z"
+  },
+  {
+   "id": 690,
+   "slug": "690-antigravity-newyear-gemini-quota-reset-jan2027",
+   "url": "https://jidan.si/free/690-antigravity-newyear-gemini-quota-reset-jan2027",
+   "title": "Antigravity 应用新年重置全部 Gemini 用量限额，打开即恢复",
+   "summary": "Antigravity 新年重置全部 Gemini 用量限额，打开应用登录即恢复，之前用满的额度可以继续用来写代码和跑 Agent 任务。",
+   "benefit": "Gemini 用量限额重置",
+   "platform": "Google Antigravity",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/Google%20Antigravity",
+   "offer_url": "https://antigravity.google/",
+   "citations": [
+    "https://x.com/_mohansolo/status/2139131737057951781",
+    "https://antigravity.google/"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": null,
+   "kind": "客户端 / Web",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：客户端 / Web",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-02T01:23:00.000Z",
+   "updated_at": "2027-01-02T01:23:00.000Z"
+  },
+  {
+   "id": 689,
+   "slug": "689-mobilerun-free-cloud-phone-residential-ip-60-minutes-500-ai-credits",
+   "url": "https://jidan.si/free/689-mobilerun-free-cloud-phone-residential-ip-60-minutes-500-ai-credits",
+   "title": "mobilerun 免费版云手机：每月 60 分钟 Android + 1 GB 住宅 IP 流量免绑卡",
+   "summary": "mobilerun 免费版每月送 60 分钟 Android 云手机（或 20 分钟 iPhone）、500 AI credits 和 1 GB 住宅 IP 流量，免绑卡，注册就能开一台带住宅 IP 出口的测试云手机给 Agent 跑 App。",
+   "benefit": "每月 60 分钟 Android 云手机 + 500 AI credits + 1 GB 住宅流量",
+   "platform": "mobilerun",
+   "category": "免费试用额度",
+   "platform_page": "https://jidan.si/p/mobilerun",
+   "offer_url": "https://cloud.mobilerun.ai/sign-in?ref=DB2A65Y6",
+   "citations": [
+    "https://mobilerun.ai/pricing/"
+   ],
+   "deadline": null,
+   "expired": null,
+   "bind_card": "none",
+   "kind": "API + 客户端",
+   "region": "全球",
+   "chips": [
+    "免费",
+    "方式：API + 客户端",
+    "免绑卡",
+    "无需预充值",
+    "地区：全球"
+   ],
+   "published_at": "2027-01-01T22:38:41.000Z",
+   "updated_at": "2027-01-01T22:38:41.000Z"
+  },
   {
    "id": 688,
    "slug": "688-perplexity-computer-github-verify-free-25-usd-pro-max-50-jan31",
@@ -1280,36 +1454,6 @@
    "updated_at": "2026-12-26T00:38:00.000Z"
   },
   {
-   "id": 642,
-   "slug": "642-botkeep-christmas-free-hosting-3-months-christmas2026",
-   "url": "https://jidan.si/free/642-botkeep-christmas-free-hosting-3-months-christmas2026",
-   "title": "Botkeep 圣诞免费托管 3 个月，3 个服务席位 1.5 GB 内存免绑卡",
-   "summary": "Botkeep 圣诞活动用码 CHRISTMAS2026 免费托管 3 个月，3 个服务席位共用 1.5 GB 内存、1 vCore、1 GB 存储，免绑卡，2027 年 1 月 1 日前兑换。",
-   "benefit": "免费托管 3 个月，3 席位 / 1.5 GB 内存",
-   "platform": "Botkeep",
-   "category": "新用户免费活动",
-   "platform_page": "https://jidan.si/p/Botkeep",
-   "offer_url": "https://botkeep.cloud/christmas-free",
-   "citations": [
-    "https://botkeep.cloud/christmas-free",
-    "https://botkeep.cloud/terms"
-   ],
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "expired": false,
-   "bind_card": "none",
-   "kind": "客户端 / Web",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：客户端 / Web",
-    "免绑卡",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-25T20:02:00.000Z",
-   "updated_at": "2026-12-25T20:02:00.000Z"
-  },
-  {
    "id": 641,
    "slug": "641-openai-codex-christmas-quota-reset-dec2026",
    "url": "https://jidan.si/free/641-openai-codex-christmas-quota-reset-dec2026",
@@ -1422,35 +1566,6 @@
    ],
    "published_at": "2026-12-25T13:59:00.000Z",
    "updated_at": "2026-12-25T14:03:00.000Z"
-  },
-  {
-   "id": 635,
-   "slug": "635-sybil-all-open-models-free-chat-api-jan2027",
-   "url": "https://jidan.si/free/635-sybil-all-open-models-free-chat-api-jan2027",
-   "title": "Sybil DeepSeek V4.1 Flash、GLM 5.3 Flash 等全部模型免费，API 0 元至 1 月 1 日",
-   "summary": "Sybil 全平台开源模型限时免费：DeepSeek V4.1 Flash 1214、GLM 5.3 Flash 等网页对话与 API 调用全部 0 元，不扣套餐额度，至 2027 年 1 月 1 日。",
-   "benefit": "全部开源模型网页对话与 API 免费至 2027 年 1 月 1 日",
-   "platform": "Sybil",
-   "category": "免费模型试用",
-   "platform_page": "https://jidan.si/p/Sybil",
-   "offer_url": "https://sybil.com/",
-   "citations": [
-    "https://docs.sybil.com/guides/billing",
-    "https://sybil.com/"
-   ],
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "API + 客户端",
-   "region": "全球",
-   "chips": [
-    "免费",
-    "方式：API + 客户端",
-    "无需预充值",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-25T11:05:00.000Z",
-   "updated_at": "2026-12-25T11:05:00.000Z"
   },
   {
    "id": 632,
@@ -2587,32 +2702,6 @@
    ],
    "published_at": "2026-12-19T00:05:00.000Z",
    "updated_at": "2026-12-19T00:05:00.000Z"
-  },
-  {
-   "id": 583,
-   "slug": "583-fal-muse-video-2-half-price-until-jan1",
-   "url": "https://jidan.si/free/583-fal-muse-video-2-half-price-until-jan1",
-   "title": "fal 上 Meta Muse Video 2 五折，每秒 0.04 美元至 1 月 1 日",
-   "summary": "fal 上 Meta 的视频模型 Muse Video 2 限时五折：每秒 0.04 美元，原价 0.08 美元，按量付费、无最低消费无订阅，至太平洋时间 2027 年 1 月 1 日午夜。",
-   "benefit": "每秒 0.04 美元，原价 0.08 美元，五折至 1 月 1 日",
-   "platform": "fal",
-   "category": "付费折扣",
-   "platform_page": "https://jidan.si/p/fal",
-   "offer_url": "https://fal.ai/muse-video-2",
-   "citations": [
-    "https://fal.ai/muse-video-2"
-   ],
-   "deadline": "2027-01-01T23:59:59+08:00",
-   "expired": false,
-   "bind_card": null,
-   "kind": "API + 客户端",
-   "region": "全球",
-   "chips": [
-    "方式：API + 客户端",
-    "地区：全球"
-   ],
-   "published_at": "2026-12-18T23:00:26.000Z",
-   "updated_at": "2026-12-18T23:00:26.000Z"
   },
   {
    "id": 581,
@@ -7152,8 +7241,8 @@
    "id": 347,
    "slug": "347-numes-free-models",
    "url": "https://jidan.si/free/347-numes-free-models",
-   "title": "Numes 7 款模型免费调用：DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3 均 $0",
-   "summary": "Numes 免费开放 7 款模型 API 调用：DeepSeek V4.1 Flash、Kimi K3.1 Pro、GLM-5.3 等均为 $0，注册后创建 API Key 即可按 OpenAI 格式调用，无需充值。",
+   "title": "Numes 免费调用 DeepSeek V4.1 Flash：deepseek/deepseek-v4.1-flash:free 实测 5 路并发全成功",
+   "summary": "Numes 的 deepseek/deepseek-v4.1-flash:free 现在可免费调用，2027-01-02 实测 cost 为 0、5 路并发全部成功，10 路起开始掉请求。注册创建 API Key 后用 OpenAI 格式即可接入，无需充值。",
    "benefit": "7 款模型 $0 免费调用",
    "platform": "Numes",
    "category": "免费模型试用",
@@ -7177,7 +7266,7 @@
     "地区：全球"
    ],
    "published_at": "2026-11-17T05:00:56.000Z",
-   "updated_at": "2026-11-17T05:21:44.000Z"
+   "updated_at": "2027-01-01T23:03:20.000Z"
   },
   {
    "id": 346,
@@ -12628,15 +12717,17 @@
    "id": 56,
    "slug": "56-vertex-express-90d",
    "url": "https://jidan.si/free/56-vertex-express-90d",
-   "title": "谷歌云 Google Cloud 新用户免绑卡试用90天 Gemini API",
-   "summary": "首次使用Google Cloud的开发者，可通过Express Mode获得最长90天Gemini API免费试用，也能在控制台测试提示词。Gmail账号即可开通，无需结算信息；调用受模型配额限制，主动启用结算后转付费。",
-   "benefit": "最长90天；Gemini 2.5系列最高10次请求/分钟，部分新模型动态限流",
+   "title": "谷歌 Gemini Express Mode API：Gmail 新用户免绑卡免费 90 天可用 Gemini 3.1 Pro",
+   "summary": "符合条件的 @gmail.com 新用户开通 Gemini Express Mode，不用绑卡就能免费用 Gemini API 最长 90 天，可在 Studio 调提示词，也能拿 API key 接入自己的应用。",
+   "benefit": "最长 90 天免费；Gemini 2.5 系列最高 10 次请求/分钟，新模型动态限流",
    "platform": "谷歌云",
    "category": "免费模型试用",
    "platform_page": "https://jidan.si/p/%E8%B0%B7%E6%AD%8C%E4%BA%91",
    "offer_url": "https://console.cloud.google.com/expressmode",
    "citations": [
-    "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+    "https://docs.cloud.google.com/gemini/platform/models/start/express-mode",
+    "https://cloud.google.com/terms/google-cloud-express",
+    "https://console.cloud.google.com/expressmode"
    ],
    "deadline": null,
    "expired": null,
@@ -12650,7 +12741,7 @@
     "地区：Google Cloud Express Mode 支持地区"
    ],
    "published_at": "2026-10-03T14:32:00.000Z",
-   "updated_at": "2026-10-11T11:11:43.000Z"
+   "updated_at": "2027-01-01T13:56:37.000Z"
   },
   {
    "id": 55,

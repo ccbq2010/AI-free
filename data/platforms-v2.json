@@ -5722,5 +5722,93 @@
     "verified_at": "2027-01-01",
     "tier": "normal",
     "source": "jidan"
+  },
+  {
+    "id": "codspeed",
+    "name": "CodSpeed",
+    "provider": "客户端 / Web · 免费试用额度",
+    "benefit": "每月 50 美元 credits，不滚存",
+    "benefit_highlight": [],
+    "url": "https://codspeed.io/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-02 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：CodSpeed Hobby 免费版每月 50 美元 credits 免绑卡，跑性能基准和 AI 性能 Agent｜详情 https://jidan.si/free/693-codspeed-hobby-free-50-usd-monthly-credits",
+    "verified_at": "2027-01-02",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "rime",
+    "name": "Rime",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "每月 50 美元用量，按月续期，不滚存",
+    "benefit_highlight": [],
+    "url": "https://www.rime.ai/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-02 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Rime 免费版每月 50 美元用量免绑卡，Prism、Mist v3、Coda v2 语音模型都能用｜详情 https://jidan.si/free/692-rime-free-50-usd-monthly-prism-mist-coda",
+    "verified_at": "2027-01-02",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "ultralytics",
+    "name": "Ultralytics",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "注册送 5 美元，验证工作邮箱共 25 美元，不过期",
+    "benefit_highlight": [],
+    "url": "https://www.ultralytics.com/pricing",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-02 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Ultralytics Platform 注册送 5 美元，验证工作邮箱共 25 美元 YOLO 云训练额度｜详情 https://jidan.si/free/694-ultralytics-platform-signup-5-usd-work-email-25-usd",
+    "verified_at": "2027-01-02",
+    "tier": "normal",
+    "source": "jidan"
+  },
+  {
+    "id": "mobilerun",
+    "name": "mobilerun",
+    "provider": "API + 客户端 · 免费试用额度",
+    "benefit": "每月 60 分钟 Android 云手机 + 500 AI credits + 1 GB 住宅流量",
+    "benefit_highlight": [],
+    "url": "https://cloud.mobilerun.ai/sign-in?ref=DB2A65Y6",
+    "tags": [
+      "免费试用额度"
+    ],
+    "deadline": null,
+    "deadline_iso": null,
+    "deadline_kind": "long_term",
+    "referral": {
+      "type": "none"
+    },
+    "status": "active",
+    "note": "2027-01-02 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：mobilerun 免费版云手机：每月 60 分钟 Android + 1 GB 住宅 IP 流量免绑卡｜详情 https://jidan.si/free/689-mobilerun-free-cloud-phone-residential-ip-60-minutes-500-ai-credits",
+    "verified_at": "2027-01-02",
+    "tier": "normal",
+    "source": "jidan"
   }
 ]
