@@ -1,7 +1,7 @@
 {
   "site": "https://ccbq2010.github.io/AI-free",
   "updated_at": "2027-01-02",
-  "count": 239,
+  "count": 241,
   "platforms": [
     {
       "id": "workbuddy",
@@ -2027,6 +2027,17 @@
       "tier": "normal"
     },
     {
+      "id": "zapier",
+      "name": "Zapier",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "免费版每天 250 次 MCP 调用不消耗 Tasks",
+      "url": "https://mcp.zapier.com",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
       "id": "zed",
       "name": "Zed",
       "provider": "客户端 / Web · 新用户免费活动",
@@ -2386,6 +2397,17 @@
       "url": "https://tokenrhythm.studio/i/rf_tr_4S3TSH?share_id=2db48a54-f8de-40f0-94d8-ae0d1b49cdcf",
       "tags": [
         "新用户免费活动"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "qq-miniprogram",
+      "name": "微信云开发",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "文本 10 亿 Token + 生图 10 万张 + 视频 14 亿 Token（申请成功后 6 个月有效）",
+      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "tags": [
+        "免费试用额度"
       ],
       "tier": "normal"
     },

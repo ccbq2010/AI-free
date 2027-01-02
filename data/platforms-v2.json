@@ -4524,26 +4524,24 @@
   {
     "id": "zapier",
     "name": "Zapier",
-    "provider": "客户端 / Web · 免费试用额度",
-    "benefit": "Professional 试用 14 天，含 1000 Tasks",
+    "provider": "开放 API · 免费试用额度",
+    "benefit": "免费版每天 250 次 MCP 调用不消耗 Tasks",
     "benefit_highlight": [],
-    "url": "https://zapier.com",
+    "url": "https://mcp.zapier.com",
     "tags": [
       "免费试用额度"
     ],
-    "deadline": "2026-12-31",
-    "deadline_iso": "2026-12-31",
+    "deadline": "2027-01-05",
+    "deadline_iso": "2027-01-05",
     "deadline_kind": "date",
     "referral": {
       "type": "none"
     },
-    "status": "expired",
-    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Zapier 免费账号 12 月登录送 Professional 试用 14 天，含 1000 Tasks｜详情 https://jidan.si/free/638-zapier-december-free-account-professional-trial-14-day",
-    "verified_at": "2026-12-31",
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Zapier 免费账号 12 月登录送 Professional 试用 14 天，含 1000 Tasks｜详情 https://jidan.si/free/638-zapier-december-free-account-professional-trial-14-day ｜ 2027-01-02 复活：jidan 出现新的在架免费优惠（Zapier MCP 工具调用限时免费：免费版每天 250 次不消耗 Tasks｜详情 https://jidan.si/free/416-zapier-mcp-free-tool-calls-jan2027），原截止 2026-12-31（2027-01-02 自动置 expired），状态改回 active，字段按新优惠重写。",
+    "verified_at": "2027-01-02",
     "tier": "normal",
-    "source": "jidan",
-    "expired_at": "2027-01-02",
-    "expired_reason": "deadline_passed"
+    "source": "jidan"
   },
   {
     "id": "zed",
@@ -5299,25 +5297,23 @@
     "id": "qq-miniprogram",
     "name": "微信云开发",
     "provider": "客户端 / Web · 免费试用额度",
-    "benefit": "10 亿 Token + 10 万张混元生图（申请成功后 6 个月有效，二期至 2026-12-31）",
+    "benefit": "文本 10 亿 Token + 生图 10 万张 + 视频 14 亿 Token（申请成功后 6 个月有效）",
     "benefit_highlight": [],
-    "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
+    "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
     "tags": [
       "免费试用额度"
     ],
-    "deadline": "2026-12-31",
-    "deadline_iso": "2026-12-31",
+    "deadline": "2027-06-30",
+    "deadline_iso": "2027-06-30",
     "deadline_kind": "date",
     "referral": {
       "type": "none"
     },
-    "status": "expired",
-    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：微信小程序成长计划送 10 亿 Token：可用 DeepSeek-V4.1-Flash，限小程序与云开发抵扣｜详情 https://jidan.si/free/185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash",
-    "verified_at": "2026-12-31",
+    "status": "active",
+    "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：微信小程序成长计划送 10 亿 Token：可用 DeepSeek-V4.1-Flash，限小程序与云开发抵扣｜详情 https://jidan.si/free/185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash ｜ 2027-01-02 复活：jidan 出现新的在架免费优惠（微信小程序成长计划三期元旦开启：10 亿 Token 加 14 亿视频 Token，DeepSeek-V4.1-Flash 可用｜详情 https://jidan.si/free/681-wechat-miniprogram-grow-phase3-1b-text-1-4b-video-tokens），原截止 2026-12-31（2027-01-02 自动置 expired），状态改回 active，字段按新优惠重写。",
+    "verified_at": "2027-01-02",
     "tier": "normal",
-    "source": "jidan",
-    "expired_at": "2027-01-02",
-    "expired_reason": "deadline_passed"
+    "source": "jidan"
   },
   {
     "id": "azure",
