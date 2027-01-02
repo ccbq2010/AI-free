@@ -551,9 +551,11 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
-    "note": "2026-11-10 人工核验收录（源自 PR #72 自动候选，已按官方文档重写）。官方依据：腾讯云文档《新人免费体验包》（tencentcloud.com/zh/document/product/1300/80423）原文「TokenHub 当前为每个主账号提供一次免费体验额度……所有语言模型均提供 100 万 Tokens 的免费体验额度，有效期 1 年」「本期活动时间截至 2026 年 12 月 31 日」。⚠️ 两个必须提醒的坑：① **每个模型要预冻结 10 美元**——「每领取一个模型的免费资源包或开启一个模型的后付费服务，将自动冻结您账户中 10 美金」，余额/授信不足会领取失败；解冻需在「在线推理」页删除该模型的所有 endpoint（默认 endpoint 要联系客服），删除后该模型服务即不可用，别乱删。② 额度按主账号维度、全模型共享，每个账号每个模型只能领一次，未用部分到期自动失效，建议只领近期真要用的模型。计费顺序：先扣免费额度，额度用尽且未开按量付费则服务直接停止（不会自动扣费）。地域差异：国际站文档明确覆盖上述模型清单，中国站（cloud.tencent.com）模型清单与「100 万/模型」口径基本一致，具体以控制台展示为准。",
-    "verified_at": "2026-11-10"
+    "status": "expired",
+    "note": "2026-11-10 人工核验收录（源自 PR #72 自动候选，已按官方文档重写）。官方依据：腾讯云文档《新人免费体验包》（tencentcloud.com/zh/document/product/1300/80423）原文「TokenHub 当前为每个主账号提供一次免费体验额度……所有语言模型均提供 100 万 Tokens 的免费体验额度，有效期 1 年」「本期活动时间截至 2026 年 12 月 31 日」。⚠️ 两个必须提醒的坑：① **每个模型要预冻结 10 美元**——「每领取一个模型的免费资源包或开启一个模型的后付费服务，将自动冻结您账户中 10 美金」，余额/授信不足会领取失败；解冻需在「在线推理」页删除该模型的所有 endpoint（默认 endpoint 要联系客服），删除后该模型服务即不可用，别乱删。② 额度按主账号维度、全模型共享，每个账号每个模型只能领一次，未用部分到期自动失效，建议只领近期真要用的模型。计费顺序：先扣免费额度，额度用尽且未开按量付费则服务直接停止（不会自动扣费）。地域差异：国际站文档明确覆盖上述模型清单，中国站（cloud.tencent.com）模型清单与「100 万/模型」口径基本一致，具体以控制台展示为准。 ⑦ 2027-01-02 复核（过期检测命中 deadline 2026-12-31）：官方文档（tencentcloud.com/zh/document/product/1300/80423，最后更新 2026-12-02）原文仍为「本期活动时间截至 2026 年 12 月 31 日，后续安排将根据运营情况延续或调整，具体以页面展示或平台公告为准」，未检索到延期公告，故按截止日置 status=expired（手工条目不做自动下架，仍由过期检测报出、由人判断是延期还是结束）。已领取的免费额度不受影响：有效期 1 年、自领取时起算。若控制台/模型广场仍显示「新用户福利免费体验」可领，把 status 改回 active 并更新 deadline 即可。",
+    "verified_at": "2026-11-10",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "50x",
@@ -813,11 +815,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Asari AI 新用户送 20 美元额度：500+ Tokens/秒调 DeepSeek V4.1 Flash｜详情 https://jidan.si/free/533-asari-ai-new-user-20-usd-free-credits",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "botkeep",
@@ -835,11 +839,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Botkeep 圣诞免费托管 3 个月，3 个服务席位 1.5 GB 内存免绑卡｜详情 https://jidan.si/free/642-botkeep-christmas-free-hosting-3-months-christmas2026",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "ccode",
@@ -1869,11 +1875,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：H Company Hover 限时免费至 12 月 31 日：语音操控 Mac 的 Holo4 27B 桌面助手｜详情 https://jidan.si/free/629-h-company-hover-free-until-dec-31",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "hpc-ai",
@@ -2265,11 +2273,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：JetBrains Junie Lite 免费编程智能体，GPT-6 Luna 驱动几乎不限量｜详情 https://jidan.si/free/281-jetbrains-junie-lite-free-coding-agent",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "jina-ai",
@@ -2485,11 +2495,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：LangSmith Plus 新用户免费用到年底，Engine 每月免费 1,000 LSU｜详情 https://jidan.si/free/558-langsmith-plus-free-seat-engine-1000-lsu-year-end",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "liberclaw",
@@ -2617,11 +2629,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Lovable 首次给项目加手机应用最高免 20 Credits，免费版可用至 12 月 31 日｜详情 https://jidan.si/free/634-lovable-mobile-app-first-message-20-free-credits-dec2026",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "mara",
@@ -3167,11 +3181,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Openference 免费 API：GLM、DeepSeek 免费调｜详情 https://jidan.si/free/408-openference-free-glm-deepseek-api",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "oumi",
@@ -3321,11 +3337,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：PiRouter 新年免费三天：GPT-6.2 Sol 零余额免费调 API 至 12 月 31 日｜详情 https://jidan.si/free/671-pirouter-newyear-gpt-62-sol-free-dec2026",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "pinecone",
@@ -3343,11 +3361,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Pinecone 嵌入 API 年底翻倍：免费版每模型每月 1000 万 tokens｜详情 https://jidan.si/free/417-pinecone-double-embedding-tokens-dec2026",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "pixai",
@@ -3365,11 +3385,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：PixAI 圣诞活动每天免费生成 1 次，分享作品每天得 3000 Credits｜详情 https://jidan.si/free/633-pixai-christmas-daily-free-generation-share-credits-2026",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "plivo",
@@ -3651,11 +3673,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Replit Pro 企业邮箱新注册免费 2 个月，免绑卡至 12 月 31 日｜详情 https://jidan.si/free/572-replit-pro-two-months-free-business-email",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "respan",
@@ -3827,11 +3851,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：ScaleDown 12 月 API 不限量免费：Compress、Summarize、Extract、Classify、Toolcall 五个模型全免｜详情 https://jidan.si/free/459-scaledown-december-unlimited-free-api",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "sesame",
@@ -4025,11 +4051,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：Sybil DeepSeek V4.1 Flash、GLM 5.3 Flash 等全部模型免费，API 0 元至 1 月 1 日｜详情 https://jidan.si/free/635-sybil-all-open-models-free-chat-api-jan2027",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "systalyze",
@@ -4509,11 +4537,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 2 条相关优惠）：Zapier 免费账号 12 月登录送 Professional 试用 14 天，含 1000 Tasks｜详情 https://jidan.si/free/638-zapier-december-free-account-professional-trial-14-day",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "zed",
@@ -5235,11 +5265,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：国家超算互联网 11.11 新人礼：新用户免费领 1 亿 GLM-5.3-Flash Tokens｜详情 https://jidan.si/free/260-scnet-double11-newuser-100m-tokens",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "tokenrhythm-rf-tr-4s3tsh",
@@ -5279,11 +5311,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：微信小程序成长计划送 10 亿 Token：可用 DeepSeek-V4.1-Flash，限小程序与云开发抵扣｜详情 https://jidan.si/free/185-wechat-miniprogram-grow-1b-tokens-deepseek-v41-flash",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "azure",
@@ -5455,11 +5489,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：移动云 MoMA 新用户送 2500 万 Tokens，30 天免费试用｜详情 https://jidan.si/free/371-moma-25m-tokens-free-trial",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "longcat",
@@ -5499,11 +5535,13 @@
     "referral": {
       "type": "none"
     },
-    "status": "active",
+    "status": "expired",
     "note": "2026-12-31 自 jidan.si 优惠动态自动收录（该平台共 1 条相关优惠）：联通云 AI 云桌面 0 元试用 1 个月：4 核 8G 预置千问办公智能体｜详情 https://jidan.si/free/277-cucloud-ai-desktop-free-trial-1mo",
     "verified_at": "2026-12-31",
     "tier": "normal",
-    "source": "jidan"
+    "source": "jidan",
+    "expired_at": "2027-01-02",
+    "expired_reason": "deadline_passed"
   },
   {
     "id": "ant-ling-open",

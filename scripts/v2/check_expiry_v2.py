@@ -5,7 +5,11 @@
 页面过期标记 / 推荐码一致性），仅替换输入与报告输出路径。
 每日随 check-sources-v2.yml 一起运行。
 
-输出：data/expiry_report_v2.json
+另含一步自动下架：source=="jidan" 的自动收录条目不设人工复核，deadline_iso
+已过就在本脚本里直接置 status=expired 并写回 data/platforms-v2.json（见
+_auto_expire_jidan）；手工条目仍只报警、由人判断是延期还是结束。
+
+输出：data/expiry_report_v2.json（并可能改写 data/platforms-v2.json）
 """
 
 from __future__ import annotations
@@ -77,6 +81,36 @@ def _check_deadline_v2(platform: dict) -> str | None:
     return None
 
 
+def _auto_expire_jidan(data: list[dict]) -> list[dict]:
+    """把 jidan 自动收录条目里 deadline_iso 已过的 status 置为 expired（幂等）。
+
+    只处理 source=="jidan"：手工条目不自动下架——它们常常是「活动延期」而不是
+    真结束（WorkBuddy 限免延期 7 次、Qoder CN 限免延期过），仍需
+    _check_deadline_v2 报出来给人审。jidan 条目量大（200+）、来自第三方聚合，
+    到期即下架，否则站点上挂一堆死卡、过期 Issue 天天刷。
+
+    写回字段：status="expired"、expired_at、expired_reason。
+    """
+    today = date.today()
+    flipped: list[dict] = []
+    for p in data:
+        if p.get("source") != "jidan" or p.get("status") != "active":
+            continue
+        iso = p.get("deadline_iso")
+        if not iso:
+            continue
+        try:
+            d = date.fromisoformat(str(iso)[:10])
+        except ValueError:
+            continue
+        if d < today:
+            p["status"] = "expired"
+            p["expired_at"] = today.isoformat()
+            p["expired_reason"] = "deadline_passed"
+            flipped.append(p)
+    return flipped
+
+
 def _stale_entries(data: list[dict]) -> list[dict]:
     """active 条目里 verified_at 缺失或过旧的清单（只报告，不建 Issue）。"""
     today = date.today()
@@ -125,6 +159,18 @@ def main() -> None:
     # URL 探活/正文扫描：v1 scan_all 逐条 HEAD+GET 约 2.5s/条，250+ 条就是
     # 10 分钟级；且这些外链来自第三方聚合，误报噪音大。它们只做 deadline 判定。
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+
+    # 先把 jidan 自动收录里已过 deadline 的卡片置为 expired 并写回，再做检测：
+    # 否则同一次运行会先把它们报成 deadline_passed、开出一张过期 Issue，
+    # 几分钟后又自动下架，白开一张单（2026-11 曾因幂等逻辑留下死单 #85）。
+    expired_now = _auto_expire_jidan(data)
+    if expired_now:
+        DATA_FILE.write_text(
+            json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"  [AUTO-EXPIRE] {len(expired_now)} 条 jidan 自动收录平台 deadline 已过 → status=expired:")
+        for p in expired_now:
+            print(f"    - {p.get('id')}（{p.get('name')}）deadline {p.get('deadline_iso')}")
+
     auto = [p for p in data if p.get("source") == "jidan"]
     core = [p for p in data if p.get("source") != "jidan"]
     with tempfile.TemporaryDirectory() as _td:
@@ -133,6 +179,9 @@ def main() -> None:
         _v1.DATA_FILE = _core_file
         issues = _v1.scan_all()
     for p in auto:
+        # 已下架（含上面刚自动下架的）不再报 deadline_passed
+        if p.get("status") != "active":
+            continue
         dl_issue = _check_deadline_v2(p)
         if dl_issue:
             issues.append({"id": p.get("id", ""), "name": p.get("name", ""),

@@ -1,7 +1,7 @@
 {
   "site": "https://ccbq2010.github.io/AI-free",
   "updated_at": "2027-01-02",
-  "count": 258,
+  "count": 239,
   "platforms": [
     {
       "id": "workbuddy",
@@ -201,20 +201,6 @@
       "tier": "hidden_gem"
     },
     {
-      "id": "tokenhub",
-      "name": "腾讯云 TokenHub（大模型服务平台）",
-      "provider": "腾讯云 · 大模型服务平台（多模型聚合 API）",
-      "benefit": "新用户每个主账号一次性领取免费体验包：**所有语言模型各赠 100 万 Tokens，有效期 1 年**（覆盖混元 Hy4、DeepSeek-V4.1-Flash-1017、Kimi K3.1 Pro、GLM-5.3-Flash、MiniMax-M3.1-Flash、MiMo-V2.6-Pro 等）；视觉理解与 3D 生成模型另有独立额度。在模型广场「新用户福利免费体验」手动领取，或首次调用时自动领取",
-      "url": "https://www.tencentcloud.com/zh/document/product/1300/80423",
-      "tags": [
-        "100万 Tokens",
-        "腾讯云",
-        "多模型聚合",
-        "Hy4"
-      ],
-      "tier": "hidden_gem"
-    },
-    {
       "id": "50x",
       "name": "50X",
       "provider": "开放 API · 免费试用额度",
@@ -332,28 +318,6 @@
       "url": "https://articul8.ai/bivia",
       "tags": [
         "免费模型试用"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "asari-ai",
-      "name": "Asari AI",
-      "provider": "开放 API · 免费试用额度",
-      "benefit": "20 美元免费推理额度，约 1400 万输出 Tokens",
-      "url": "https://platform.asari.ai",
-      "tags": [
-        "免费试用额度"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "botkeep",
-      "name": "Botkeep",
-      "provider": "客户端 / Web · 新用户免费活动",
-      "benefit": "免费托管 3 个月，3 席位 / 1.5 GB 内存",
-      "url": "https://botkeep.cloud/christmas-free",
-      "tags": [
-        "新用户免费活动"
       ],
       "tier": "normal"
     },
@@ -864,17 +828,6 @@
       "tier": "normal"
     },
     {
-      "id": "h-company",
-      "name": "H Company",
-      "provider": "客户端 / Web · 免费模型试用",
-      "benefit": "限时免费至 2026-12-31",
-      "url": "https://platform.hcompany.ai",
-      "tags": [
-        "免费模型试用"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "hpc-ai",
       "name": "HPC-AI",
       "provider": "开放 API · 免费试用额度",
@@ -1062,17 +1015,6 @@
       "tier": "normal"
     },
     {
-      "id": "jetbrains",
-      "name": "JetBrains",
-      "provider": "客户端 / Web · 免费模型试用",
-      "benefit": "免费编程智能体 Junie Lite：GPT-6 Luna 驱动，几乎不限量",
-      "url": "https://www.jetbrains.com/junie/",
-      "tags": [
-        "免费模型试用"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "jina-ai",
       "name": "Jina AI",
       "provider": "开放 API · 免费试用额度",
@@ -1172,17 +1114,6 @@
       "tier": "normal"
     },
     {
-      "id": "langchain",
-      "name": "LangChain",
-      "provider": "客户端 / Web · 新用户免费活动",
-      "benefit": "新升级 Plus 含 1 个免费席位至 12 月 31 日（原价 39 美元/席位/月）；Engine 每月免费 1,000 LSU 至 12 月 31 日",
-      "url": "https://www.langchain.com/pricing",
-      "tags": [
-        "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "liberclaw",
       "name": "LiberClaw",
       "provider": "客户端 / Web · 免费试用额度",
@@ -1234,17 +1165,6 @@
       "url": "https://loomy.xunfei.cn/",
       "tags": [
         "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "lovable",
-      "name": "Lovable",
-      "provider": "客户端 / Web · 免费试用额度",
-      "benefit": "首次添加手机应用的那条消息最高免 20 Credits，每账号一次",
-      "url": "https://lovable.dev/",
-      "tags": [
-        "免费试用额度"
       ],
       "tier": "normal"
     },
@@ -1513,17 +1433,6 @@
       "tier": "normal"
     },
     {
-      "id": "openference",
-      "name": "Openference",
-      "provider": "开放 API · 免费模型试用",
-      "benefit": "GLM 免费至 12 月 4 日，DeepSeek 免费至 12 月 31 日",
-      "url": "https://www.openference.com/free-ai-api",
-      "tags": [
-        "免费模型试用"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "oumi",
       "name": "Oumi",
       "provider": "客户端 / Web · 新用户免费活动",
@@ -1586,39 +1495,6 @@
       "url": "https://app.beta.photon.codes",
       "tags": [
         "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "pirouter",
-      "name": "PiRouter",
-      "provider": "开放 API · 免费模型试用",
-      "benefit": "GPT-6.2 Sol 免费调用至 12 月 31 日，每日额度刷新",
-      "url": "https://pirouter.ai/zh/events/newyear",
-      "tags": [
-        "免费模型试用"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "pinecone",
-      "name": "Pinecone",
-      "provider": "开放 API · 免费试用额度",
-      "benefit": "免费版每模型每月 1,000 万 tokens（原 500 万）",
-      "url": "https://www.pinecone.io/pricing/#plan-comparison-table",
-      "tags": [
-        "免费试用额度"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "pixai",
-      "name": "PixAI",
-      "provider": "客户端 / Web · 免费模型试用",
-      "benefit": "每天免费生成 1 次 + 分享得 3000 Credits/天，贺卡分享一次性 30000 Credits",
-      "url": "https://pixai.art/event/christmas-2026",
-      "tags": [
-        "免费模型试用"
       ],
       "tier": "normal"
     },
@@ -1755,17 +1631,6 @@
       "tier": "normal"
     },
     {
-      "id": "replit",
-      "name": "Replit",
-      "provider": "客户端 / Web · 新用户免费活动",
-      "benefit": "Pro 免费 2 个月，原价 100 美元/月",
-      "url": "https://replit.com/holiday-promo-2026",
-      "tags": [
-        "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "respan",
       "name": "Respan",
       "provider": "开放 API · 免费模型试用",
@@ -1839,17 +1704,6 @@
       "url": "https://www.sandbase.ai/",
       "tags": [
         "免费试用额度"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "scaledown",
-      "name": "ScaleDown",
-      "provider": "开放 API · 免费模型试用",
-      "benefit": "12 月 1 日至 31 日不限量免费；新账号另送 5000 万 tokens",
-      "url": "https://scaledown.ai/",
-      "tags": [
-        "免费模型试用"
       ],
       "tier": "normal"
     },
@@ -1938,17 +1792,6 @@
       "url": "https://surething.io/invitation?ref=M3EMY2E9&utm_source=invitation&utm_medium=copy_link&utm_campaign=copy_link",
       "tags": [
         "免费试用额度"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "sybil",
-      "name": "Sybil",
-      "provider": "API + 客户端 · 免费模型试用",
-      "benefit": "全部开源模型网页对话与 API 免费至 2027 年 1 月 1 日",
-      "url": "https://sybil.com/",
-      "tags": [
-        "免费模型试用"
       ],
       "tier": "normal"
     },
@@ -2180,17 +2023,6 @@
       "url": "https://about.you.com/pricing",
       "tags": [
         "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "zapier",
-      "name": "Zapier",
-      "provider": "客户端 / Web · 免费试用额度",
-      "benefit": "Professional 试用 14 天，含 1000 Tasks",
-      "url": "https://zapier.com",
-      "tags": [
-        "免费试用额度"
       ],
       "tier": "normal"
     },
@@ -2547,17 +2379,6 @@
       "tier": "normal"
     },
     {
-      "id": "scnet-subject",
-      "name": "国家超算互联网",
-      "provider": "客户端 / Web · 新用户免费活动",
-      "benefit": "新用户免费领 1 亿 Tokens（默认 GLM-5.3-Flash），到账后 30 天有效",
-      "url": "https://www.scnet.cn/home/subject/double11/index.html",
-      "tags": [
-        "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "tokenrhythm-rf-tr-4s3tsh",
       "name": "基元律动",
       "provider": "开放 API · 新用户免费活动",
@@ -2565,17 +2386,6 @@
       "url": "https://tokenrhythm.studio/i/rf_tr_4S3TSH?share_id=2db48a54-f8de-40f0-94d8-ae0d1b49cdcf",
       "tags": [
         "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "qq-miniprogram",
-      "name": "微信云开发",
-      "provider": "客户端 / Web · 免费试用额度",
-      "benefit": "10 亿 Token + 10 万张混元生图（申请成功后 6 个月有效，二期至 2026-12-31）",
-      "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
-      "tags": [
-        "免费试用额度"
       ],
       "tier": "normal"
     },
@@ -2657,17 +2467,6 @@
       "tier": "normal"
     },
     {
-      "id": "10086-portal",
-      "name": "移动云",
-      "provider": "开放 API · 新用户免费活动",
-      "benefit": "首次领取 2500 万 Tokens，30 天内有效",
-      "url": "https://ecloud.10086.cn/portal/product/MaaS",
-      "tags": [
-        "新用户免费活动"
-      ],
-      "tier": "normal"
-    },
-    {
       "id": "longcat",
       "name": "美团 LongCat",
       "provider": "开放 API · 免费试用额度",
@@ -2675,17 +2474,6 @@
       "url": "https://longcat.chat/platform/",
       "tags": [
         "免费试用额度"
-      ],
-      "tier": "normal"
-    },
-    {
-      "id": "cucloud-bwnnov-html",
-      "name": "联通云",
-      "provider": "客户端 / Web · 新用户免费活动",
-      "benefit": "AI 云桌面 4 核 8G + 80GB 系统盘，0 元试用 1 个月",
-      "url": "https://www.cucloud.cn/bwnnov.html",
-      "tags": [
-        "新用户免费活动"
       ],
       "tier": "normal"
     },
