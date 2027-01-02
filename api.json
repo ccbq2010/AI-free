@@ -1,16 +1,18 @@
 {
   "site": "https://ccbq2010.github.io/AI-free",
   "updated_at": "2027-01-02",
-  "count": 254,
+  "count": 258,
   "platforms": [
     {
       "id": "workbuddy",
       "name": "WorkBuddy",
       "provider": "腾讯 · CodeBuddy 云端 IDE",
-      "benefit": "注册礼 2,000 积分（走邀请链接）· 混元 Hy3 限免延至 2026-11-15 23:59（0.00x，全天可用，纯语言任务不扣积分）· Hy4 正式版同窗口免费（2026-11-04 至 11-15，官方标注「一定额度」）· 每日签到（Buddy 加油站）与免费版每月 500 积分 · 新人 30 天内首次付费，双方各 +500 积分",
+      "benefit": "新用户首次登录领 2,000 积分（走邀请链接绑邀请码）· 邀请人每位好友最多 650 积分（注册并使用 50 + 活跃满 3 天 100 + 首次付费升级 500）· 每日签到（Buddy 加油站）与免费版每月 500 积分 · 限时免费：Hy4.1 Flash 至 2027-01-31，DeepSeek-V4.1-Flash、GLM-5.3-Flash 至 2027-01-14（每日赠送额度）",
       "url": "https://www.codebuddy.cn/events/invite?inviteCode=vjeubjv5g",
       "tags": [
-        "GLM-5.2"
+        "Hy4.1-Flash",
+        "DeepSeek-V4.1-Flash",
+        "GLM-5.3-Flash"
       ],
       "tier": "hidden_gem"
     },
@@ -2794,6 +2796,50 @@
       "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
       "tags": [
         "免费模型试用"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "codspeed",
+      "name": "CodSpeed",
+      "provider": "客户端 / Web · 免费试用额度",
+      "benefit": "每月 50 美元 credits，不滚存",
+      "url": "https://codspeed.io/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "rime",
+      "name": "Rime",
+      "provider": "开放 API · 免费试用额度",
+      "benefit": "每月 50 美元用量，按月续期，不滚存",
+      "url": "https://www.rime.ai/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "ultralytics",
+      "name": "Ultralytics",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "注册送 5 美元，验证工作邮箱共 25 美元，不过期",
+      "url": "https://www.ultralytics.com/pricing",
+      "tags": [
+        "免费试用额度"
+      ],
+      "tier": "normal"
+    },
+    {
+      "id": "mobilerun",
+      "name": "mobilerun",
+      "provider": "API + 客户端 · 免费试用额度",
+      "benefit": "每月 60 分钟 Android 云手机 + 500 AI credits + 1 GB 住宅流量",
+      "url": "https://cloud.mobilerun.ai/sign-in?ref=DB2A65Y6",
+      "tags": [
+        "免费试用额度"
       ],
       "tier": "normal"
     }
